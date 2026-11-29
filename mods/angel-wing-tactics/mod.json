@@ -4,6 +4,7 @@
   "package": "Memoria",
   "requiresExplicitEnable": true,
   "description": {
-    "en": "Makes Angel Wing choose spells that can help or hurt, prioritizes the least-resisted new enemy status, and blocks incoming Invincible while active. Double and Triple add situational spells. Enable it in Mods after installing."
+    "en": "Angel Wing favors the highest total damage. Double and Triple add distinct spells, prioritizing new enemy debuffs with the lowest resistance. Triple also adds useful ally support. Angel Wing blocks incoming Invincible. Enable it in Mods after installing.",
+    "ru": "Под действием «Ангельского крыла» Риноа выбирает атаки с наибольшим суммарным уроном. Двойная и тройная магия добавляют разные заклинания и дают приоритет ещё не наложенным ослаблениям, которым противник сопротивляется меньше всего. Тройная магия также позволяет поддерживать союзников. Пока действует «Ангельское крыло», на Риноа нельзя наложить «Неуязвимость». После установки включите его в меню «Моды»."
   }
 }
