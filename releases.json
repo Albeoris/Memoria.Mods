@@ -1,4 +1,8 @@
 {
+  "memoria-angel-wing-tactics": {
+    "engineVersionRange": "[0.9.29,)",
+    "releaseNotes": "Adds opt-in Angel Wing tactics, prioritizing the least-resisted applicable enemy debuff and avoiding fully protected elemental targets."
+  },
   "memoria-girl-next-door": {
     "engineVersionRange": "[0.8.12,)",
     "releaseNotes": "Use a globally namespaced mod ID while preserving installed settings. Update Memoria to 0.8.12 first."

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "sequences": [
+      { "requiredStatuses": [], "slots": ["Attack"] },
+      { "requiredStatuses": ["Double"], "slots": ["EnemyUtility", "Attack"], "fillMissingUtility": true },
+      { "requiredStatuses": ["Triple"], "slots": ["EnemyUtility", "AllyUtility", "Attack"], "fillMissingUtility": true },
+      { "requiredStatuses": ["Double", "Triple"], "slots": ["EnemyUtility", "AllyUtility", "ElementalAttack", "ElementalAttack", "ElementalAttack", "Attack"] }
+    ],
+    "elements": ["Fire", "Ice", "Lightning"],
+    "enemyStatusResistanceBelowPercent": 100,
+    "allyMissingHpAbovePercent": 20,
+    "preferDifferentEnemies": true,
+    "blockedIncomingStatuses": ["Invincible"]
+  }
+}

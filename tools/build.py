@@ -117,6 +117,8 @@ def validate_catalog_component(component, component_id):
             f"{component_id}: expected a downloadable native mod")
     expected_activation = "languageOffers" not in component and "nativeVariants" not in component
     require(component.get("defaultEnabled") is expected_activation, f"{component_id}: defaultEnabled must be {str(expected_activation).lower()}")
+    require("requiresExplicitEnable" not in component or expected_activation and isinstance(component["requiresExplicitEnable"], bool),
+            f"{component_id}: requiresExplicitEnable must be a boolean on an ordinary package")
     validate_path(component["runtimePackageId"])
     require(component["runtimePackageId"].startswith("Memoria/") and component["runtimePackageId"].count("/") == 1,
             f"{component_id}: runtime package must be a direct child of Memoria")
@@ -197,7 +199,8 @@ def read_descriptor(folder):
         else:
             validate_native_variants(descriptor["nativeVariants"], descriptor["id"])
     else:
-        require(descriptor.keys() == DESCRIPTOR_FIELDS, f"{path}: ordinary descriptor must declare exactly id, name, package and description")
+        require(descriptor.keys() <= DESCRIPTOR_FIELDS | {"requiresExplicitEnable"}, f"{path}: ordinary descriptor must declare id, name, package and description with optional requiresExplicitEnable")
+        require(isinstance(descriptor.get("requiresExplicitEnable", False), bool), f"{path}: requiresExplicitEnable must be a boolean")
     component_id = descriptor["id"]
     require(isinstance(component_id, str) and len(component_id) <= 80 and COMPONENT_ID.fullmatch(component_id),
             f"{path}: invalid descriptor ID")
@@ -228,6 +231,8 @@ def catalog_metadata(descriptor):
     elif descriptor.get("kind") == "dependency":
         variants = descriptor["nativeVariants"]
         component.update(groupId="Memoria", defaultEnabled=False, target=variant_target(variants), nativeVariants=variants)
+    elif descriptor.get("requiresExplicitEnable", False):
+        component["requiresExplicitEnable"] = True
     return component
 
 

@@ -67,6 +67,7 @@
         "format": { "const": "memoria-native" },
         "delivery": { "const": "download" },
         "defaultEnabled": { "type": "boolean" },
+        "requiresExplicitEnable": { "type": "boolean" },
         "target": { "$ref": "#/$defs/target" },
         "latest": { "$ref": "#/$defs/release" }
       }

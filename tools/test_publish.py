@@ -182,6 +182,18 @@ class PublicationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "descriptor must declare"):
             read_descriptor(folder)
 
+    def test_opt_in_descriptor_preserves_catalog_v1_default_field(self):
+        folder = self.create_mod("tactics")
+        descriptor = read_descriptor(folder)
+        descriptor["requiresExplicitEnable"] = True
+        (folder / "mod.json").write_bytes(json_bytes(descriptor))
+        descriptor = read_descriptor(folder)
+        archive, component = build(folder, self.root / "archive", descriptor, "1.0.0", "[0.9.29,)")
+        self.assertTrue(component["requiresExplicitEnable"])
+        self.assertTrue(component["defaultEnabled"])
+        with ZipFile(archive) as package:
+            self.assertTrue(json.loads(package.read("payload/mod.json"))["requiresExplicitEnable"])
+
     def test_package_item_overrides_and_image_paths(self):
         folder = self.create_mod("artwork")
         (folder / "items" / "nested").mkdir(parents=True)
