@@ -1,9 +1,43 @@
 {
   "schemaVersion": 1,
   "sourceId": "memoria-official",
-  "revision": 7,
-  "publishedAt": "2026-11-19T21:18:45Z",
+  "revision": 8,
+  "publishedAt": "2026-11-29T17:16:16Z",
   "components": [
+    {
+      "id": "memoria-angel-wing-tactics",
+      "groupId": "Memoria",
+      "runtimePackageId": "Memoria/memoria-angel-wing-tactics",
+      "settingsKey": "memoria-angel-wing-tactics",
+      "name": "Angel Wing Tactics",
+      "description": "Angel Wing favors the highest total damage. Double and Triple add distinct spells, prioritizing new enemy debuffs with the lowest resistance. Triple also adds useful ally support. Angel Wing blocks incoming Invincible. Enable it in Mods after installing.",
+      "category": "Memoria",
+      "format": "memoria-native",
+      "delivery": "download",
+      "defaultEnabled": true,
+      "target": {
+        "game": "FFVIII",
+        "editions": [
+          "Classic"
+        ],
+        "languages": [
+          "*"
+        ]
+      },
+      "requiresExplicitEnable": true,
+      "latest": {
+        "version": "1.0.0",
+        "engineVersionRange": "[0.9.29,)",
+        "releaseTag": "memoria-angel-wing-tactics-v1.0.0",
+        "releaseNotes": "Adds opt-in Angel Wing tactics, prioritizing the least-resisted applicable enemy debuff and avoiding fully protected elemental targets.",
+        "artifact": {
+          "url": "https://github.com/Albeoris/Memoria.Mods/releases/download/memoria-angel-wing-tactics-v1.0.0/memoria-angel-wing-tactics-1.0.0.zip",
+          "size": 3001,
+          "unpackedSize": 2621,
+          "sha256": "df75a6494888fda0d7490af49025b9adcec2e6e087ee05d0458121eb1dc99354"
+        }
+      }
+    },
     {
       "id": "memoria-boost-damage-limit",
       "groupId": "Memoria",
