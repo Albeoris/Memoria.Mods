@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceId": "memoria-official",
-  "revision": 8,
-  "publishedAt": "2026-11-29T17:16:16Z",
+  "revision": 9,
+  "publishedAt": "2026-11-30T03:20:32Z",
   "components": [
     {
       "id": "memoria-angel-wing-tactics",
@@ -10,7 +10,7 @@
       "runtimePackageId": "Memoria/memoria-angel-wing-tactics",
       "settingsKey": "memoria-angel-wing-tactics",
       "name": "Angel Wing Tactics",
-      "description": "Angel Wing favors the highest total damage. Double and Triple add distinct spells, prioritizing new enemy debuffs with the lowest resistance. Triple also adds useful ally support. Angel Wing blocks incoming Invincible. Enable it in Mods after installing.",
+      "description": "Double lets Rinoa cast up to two distinct spells under Angel Wing. Triple raises the limit to three, including when Double is active. She opens with useful healing, a debuff or a buff when available, then uses her strongest attacks. Activating Angel Wing removes Invincible and prevents it from being reapplied. Enable the mod in Mods after installing.",
       "category": "Memoria",
       "format": "memoria-native",
       "delivery": "download",
@@ -26,15 +26,15 @@
       },
       "requiresExplicitEnable": true,
       "latest": {
-        "version": "1.0.0",
-        "engineVersionRange": "[0.9.29,)",
-        "releaseTag": "memoria-angel-wing-tactics-v1.0.0",
-        "releaseNotes": "Adds opt-in Angel Wing tactics, prioritizing the least-resisted applicable enemy debuff and avoiding fully protected elemental targets.",
+        "version": "1.0.1",
+        "engineVersionRange": "[0.9.30,)",
+        "releaseTag": "memoria-angel-wing-tactics-v1.0.1",
+        "releaseNotes": "Double and Triple allow up to two and three distinct spells, respectively. Angel Wing opens with useful support or a debuff, then picks the strongest attacks. Activating Angel Wing clears Invincible.",
         "artifact": {
-          "url": "https://github.com/Albeoris/Memoria.Mods/releases/download/memoria-angel-wing-tactics-v1.0.0/memoria-angel-wing-tactics-1.0.0.zip",
-          "size": 3001,
-          "unpackedSize": 2621,
-          "sha256": "df75a6494888fda0d7490af49025b9adcec2e6e087ee05d0458121eb1dc99354"
+          "url": "https://github.com/Albeoris/Memoria.Mods/releases/download/memoria-angel-wing-tactics-v1.0.1/memoria-angel-wing-tactics-1.0.1.zip",
+          "size": 2959,
+          "unpackedSize": 2579,
+          "sha256": "9cceee69f5674bfc3f7afdf0c704a9d7fd58da5c9f3b8cfec64f892f788080da"
         }
       }
     },
