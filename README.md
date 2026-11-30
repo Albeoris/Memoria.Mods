@@ -6,7 +6,7 @@ Meltdown uses the same two-file status definition as the bundled mod and require
 
 [Boost Damage Limit](mods/boost-damage-limit/gameplay/gf-rules.json) requires Memoria FFVIII 0.8.15 or later. Boost costs 200 AP. A GF can exceed the 9,999 summon damage limit after learning Boost.
 
-[Angel Wing Tactics](mods/angel-wing-tactics/gameplay/angel-wing.json) requires Memoria FFVIII 0.9.29 or later. Rinoa uses offensive magic under Angel Wing. Double and Triple add situational spells, including the least-resisted new enemy status, ally support and distinct elemental attacks against targets they can damage. Enable the package in Mods after installing.
+[Angel Wing Tactics](mods/angel-wing-tactics/gameplay/angel-wing.json) requires Memoria FFVIII 0.9.30 or later. Rinoa uses offensive magic under Angel Wing. Double and Triple let her open with a useful heal, debuff or buff and follow with her strongest distinct attacks. Enable the package in Mods after installing.
 
 [FFRTT Russian 3.20.6](mods/russian-ffrtt) is available through Language with English game resources on Classic and Remastered. It requires Memoria FFVIII 0.9.18 or later. Its adapted opening video and camera install as a required companion package.
 

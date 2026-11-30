@@ -3,14 +3,14 @@
   "policy": {
     "sequences": [
       { "requiredStatuses": [], "slots": ["Attack"] },
-      { "requiredStatuses": ["Double"], "slots": ["EnemyUtility", "Attack"], "fillMissingUtility": true },
-      { "requiredStatuses": ["Triple"], "slots": ["EnemyUtility", "AllyUtility", "Attack"], "fillMissingUtility": true },
-      { "requiredStatuses": ["Double", "Triple"], "slots": ["EnemyUtility", "AllyUtility", "ElementalAttack", "ElementalAttack", "ElementalAttack", "Attack"] }
+      { "requiredStatuses": ["Triple"], "slots": ["UtilityOrAttack", "Attack", "AttackOrUtility"] },
+      { "requiredStatuses": ["Double"], "slots": ["UtilityOrAttack", "AttackOrUtility"] }
     ],
-    "elements": ["Fire", "Ice", "Lightning"],
+    "elements": [],
     "enemyStatusResistanceBelowPercent": 100,
     "allyMissingHpAbovePercent": 20,
-    "preferDifferentEnemies": true,
+    "preferDifferentEnemies": false,
+    "excludedUtilityStatuses": ["Reflect", "Petrify", "Petrifying"],
     "blockedIncomingStatuses": ["Invincible"]
   }
 }
