@@ -8,7 +8,7 @@ Meltdown uses the same two-file status definition as the bundled mod and require
 
 [Angel Wing Tactics](mods/angel-wing-tactics/gameplay/angel-wing.json) requires Memoria FFVIII 0.9.30 or later. Rinoa uses offensive magic under Angel Wing. Double and Triple let her open with a useful heal, debuff or buff and follow with her strongest distinct attacks. Enable the package in Mods after installing.
 
-[FFRTT Russian 3.20.7](mods/russian-ffrtt) is available through Language with English game resources on Classic and Remastered. It requires Memoria FFVIII 0.9.32 or later. Its adapted opening video and camera install as a required companion package.
+[FFRTT Russian 3.20.7](mods/russian-ffrtt) is available through Language with English game resources on Classic and Remastered. It requires Memoria FFVIII 0.9.33 or later. Its adapted opening video and camera install as a required companion package.
 
 ## Modding reference
 
