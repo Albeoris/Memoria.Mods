@@ -53,7 +53,7 @@ FFRTT 3.20.7 uses localization schema 3 for its split JSON player package. Each 
 }
 ```
 
-This payload format requires Memoria FFVIII 0.9.33 or later.
+This payload format requires Memoria FFVIII 0.9.34 or later.
 
 ## Mod descriptor
 
