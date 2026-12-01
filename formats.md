@@ -42,6 +42,19 @@ FFRTT owns the opening subtitles and defines the movie component with `mediaDepe
 
 A language release moves between indexes in a single publication commit if its type changes. The two indexes maintain independent revisions.
 
+## Compact localization payloads
+
+FFRTT 3.20.7 uses localization schema 3 for its split JSON player package. Each payload declared in `Localization/localization.manifest.json` is a flat object that maps localization keys to translated strings. A key ending in `:classic` or `:remastered` supplies the value for that edition. When the edition-specific key is absent, the edition uses the unsuffixed value.
+
+```json
+{
+  "$en_example_0000": "Общий текст",
+  "$en_example_0000:classic": "Текст для классического издания"
+}
+```
+
+This payload format requires Memoria FFVIII 0.9.32 or later.
+
 ## Mod descriptor
 
 `mod.json` declares the stable lowercase hyphenated `id`, the display `name`, the display group in `package`, and a `description` object keyed by language code with an `en` entry. Mod IDs are globally unique among native mods; `package` is not an ID namespace. New Memoria-authored IDs begin with `memoria-`. Released third-party projects retain their existing IDs. Changing `package` moves the mod to the new group while retaining its identity. The installed descriptor includes every authored translation. Write descriptor and item documents as UTF-8 JSON without a byte order mark.
