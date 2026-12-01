@@ -14,15 +14,18 @@ from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-from build import (RELEASE_CONFIG, REPOSITORY, SOURCE_ID, build, catalog_metadata, digest_stream, engine_range, entry_mode, json_bytes,
+from build import (COMPATIBILITY_METADATA, MAX_COMPATIBILITY_ARCHIVE, MAX_COMPATIBILITY_UNPACKED, RELEASE_CONFIG, REPOSITORY, SOURCE_ID,
+                   build, catalog_metadata, digest_stream, engine_range, entry_mode, json_bytes,
                    language_target, latest_engine_range, read_descriptor, read_json, read_release_configuration, require, unique_object,
-                   validate_catalog_component, validate_dependency_ids, validate_language_offers, validate_native_variants, variant_target, version_key)
+                   valid_compatibility_id, valid_digest, validate_catalog_component, validate_compatibility_metadata, validate_dependency_ids,
+                   validate_language_offers, validate_native_variants, validate_target, variant_target, version_key)
 
 
 CATALOG_BRANCH = "catalog"
 CATALOG_FILE = "catalog-v1.json"
 LANGUAGE_FILE = "languages-v1.json"
-CATALOG_FILES = (CATALOG_FILE, LANGUAGE_FILE)
+COMPATIBILITY_FILE = "compatibility-v1.json"
+CATALOG_FILES = (CATALOG_FILE, LANGUAGE_FILE, COMPATIBILITY_FILE)
 RELEASE_MARKER = "<!-- memoria-official-v1:"
 RELEASE_SUFFIX = " -->"
 DIGEST = re.compile(r"[a-f0-9]{64}")
@@ -97,7 +100,7 @@ class GitHub:
         marker = json.dumps(identity, separators=(",", ":"), ensure_ascii=True)
         body = f"{RELEASE_MARKER}{marker}{RELEASE_SUFFIX}\n\n{latest['releaseNotes']}"
         return self.write("/releases", "POST", {
-            "tag_name": latest["releaseTag"], "target_commitish": source, "name": f"{component['name']} {latest['version']}",
+            "tag_name": latest["releaseTag"], "target_commitish": source, "name": f"{component.get('name', component['id'])} {latest['version']}",
             "draft": True, "make_latest": "false", "body": body,
         })
 
@@ -145,7 +148,7 @@ class GitHub:
 def read_catalog(folder, repository, filename=CATALOG_FILE):
     path = folder / filename
     if not path.exists():
-        require(filename == LANGUAGE_FILE or not git(folder, "ls-tree", "HEAD"), "Publication branch is missing its catalog")
+        require(filename != CATALOG_FILE or not git(folder, "ls-tree", "HEAD"), "Publication branch is missing its catalog")
         return {"schemaVersion": 1, "sourceId": SOURCE_ID, "revision": 0, "components": []}
     catalog = read_json(path)
     require(catalog["schemaVersion"] == 1 and catalog["sourceId"] == SOURCE_ID
@@ -153,6 +156,21 @@ def read_catalog(folder, repository, filename=CATALOG_FILE):
             "Unsupported existing catalog")
     dependencies = catalog.get("dependencies", [])
     require(isinstance(dependencies, list) and len(dependencies) <= 128 and (filename == LANGUAGE_FILE or "dependencies" not in catalog), "Invalid hidden dependency pool")
+    if filename == COMPATIBILITY_FILE:
+        require(set(catalog) == {"schemaVersion", "sourceId", "revision", "publishedAt", "components"}
+                and isinstance(catalog["components"], list) and len(catalog["components"]) <= 256, "Invalid compatibility index")
+        versions = set()
+        for component in catalog["components"]:
+            require(isinstance(component, dict) and set(component) == COMPATIBILITY_METADATA | {"id", "kind", "target", "manifestSha256", "latest"}
+                    and component["kind"] == "compatibility" and valid_compatibility_id(component["id"]) and valid_digest(component["manifestSha256"]),
+                    "Invalid compatibility catalog release")
+            validate_compatibility_metadata(component)
+            validate_target(component["target"])
+            validate_catalog_release(component, repository)
+            key = (component["id"], component["latest"]["version"])
+            require(key not in versions, f"Repeated compatibility release: {key}")
+            versions.add(key)
+        return catalog
     for component in catalog["components"]:
         component_id = component["id"]
         if filename == LANGUAGE_FILE:
@@ -161,7 +179,7 @@ def read_catalog(folder, repository, filename=CATALOG_FILE):
             require("nativeVariants" not in component and component["groupId"] == "Memoria" and component["target"] == language_target(offers),
                     f"{component_id}: language metadata does not match its target")
         else:
-            require(not {"languageOffers", "nativeVariants", "dependencies"} & component.keys(), f"{component_id}: typed package in ordinary catalog")
+            require(not {"languageOffers", "nativeVariants", "dependencies", "kind"} & component.keys(), f"{component_id}: typed package in ordinary catalog")
         validate_catalog_release(component, repository)
     for component in dependencies:
         component_id = component["id"]
@@ -178,7 +196,9 @@ def read_catalog(folder, repository, filename=CATALOG_FILE):
 
 def validate_catalog_release(component, repository):
     component_id = component["id"]
-    validate_catalog_component(component, component_id)
+    compatibility = component.get("kind") == "compatibility"
+    if not compatibility:
+        validate_catalog_component(component, component_id)
     latest = component["latest"]
     version = latest["version"]
     version_key(version)
@@ -190,6 +210,11 @@ def validate_catalog_release(component, repository):
     require(artifact["url"] == expected_url and DIGEST.fullmatch(artifact["sha256"])
             and all(type(artifact[key]) is int and artifact[key] > 0 for key in ("size", "unpackedSize")),
             f"Invalid advertised artifact for {component_id}")
+    if compatibility:
+        require(set(latest) == {"artifact", "engineVersionRange", "releaseNotes", "releaseTag", "version"}
+                and set(artifact) == {"url", "sha256", "size", "unpackedSize"} and isinstance(latest["releaseNotes"], str)
+                and artifact["size"] <= MAX_COMPATIBILITY_ARCHIVE and artifact["unpackedSize"] <= MAX_COMPATIBILITY_UNPACKED,
+                f"Invalid advertised compatibility artifact for {component_id}")
 
 
 def validate_unique(components):
@@ -212,6 +237,8 @@ def catalog_entries(catalog):
 
 
 def catalog_filename(component):
+    if component.get("kind") == "compatibility":
+        return COMPATIBILITY_FILE
     return LANGUAGE_FILE if "languageOffers" in component or "nativeVariants" in component else CATALOG_FILE
 
 
@@ -271,14 +298,22 @@ def validate_pins(roots, dependencies):
 def write_catalogs(folder, catalogs, source, component=None):
     changes = {}
     for filename, catalog in catalogs.items():
-        components = {entry["id"]: entry for entry in catalog_entries(catalog)}
-        if component is not None:
-            component_id = component["id"]
-            components.pop(RETIRED_COMPONENT_IDS.get(component_id), None)
-            if filename == catalog_filename(component):
-                components[component_id] = component
-            else:
-                components.pop(component_id, None)
+        if filename == COMPATIBILITY_FILE:
+            components = {(entry["id"], version_key(entry["latest"]["version"])): entry for entry in catalog_entries(catalog)}
+            if component is not None and filename == catalog_filename(component):
+                key = (component["id"], version_key(component["latest"]["version"]))
+                require(key not in components or components[key] == component, f"Published compatibility release is immutable: {key}")
+                components[key] = component
+            require(len(components) <= 256, "Compatibility index exceeds its release limit")
+        else:
+            components = {entry["id"]: entry for entry in catalog_entries(catalog)}
+            if component is not None:
+                component_id = component["id"]
+                components.pop(RETIRED_COMPONENT_IDS.get(component_id), None)
+                if filename == catalog_filename(component):
+                    components[component_id] = component
+                else:
+                    components.pop(component_id, None)
         entries = [components[key] for key in sorted(components)]
         roots = [entry for entry in entries if "nativeVariants" not in entry]
         dependencies = [entry for entry in entries if "nativeVariants" in entry]
@@ -413,6 +448,9 @@ def report_publication(source, component, catalog):
 
 
 def validate_identity_transition(current, metadata, minimum):
+    if catalog_filename(current) == COMPATIBILITY_FILE or catalog_filename(metadata) == COMPATIBILITY_FILE:
+        require(catalog_filename(current) == catalog_filename(metadata) and current["id"] == metadata["id"], "Compatibility releases require a stable distinct ID")
+        return
     fields = ("runtimePackageId", "settingsKey")
     old = tuple(current[key] for key in fields)
     new = tuple(metadata[key] for key in fields)
@@ -447,8 +485,11 @@ def publish(root, host, resolve_minimum=latest_engine_range):
     require(configuration.keys() <= component_ids, "Release configuration references an unknown component ID")
     with TemporaryDirectory(prefix="memoria-mods-") as temporary, checkout_catalog(root, Path(temporary)) as catalog_folder:
         catalogs = {filename: read_catalog(catalog_folder, host.repository, filename) for filename in CATALOG_FILES}
-        advertised = [entry for catalog in catalogs.values() for entry in catalog_entries(catalog)]
+        advertised = [entry for filename, catalog in catalogs.items() if filename != COMPATIBILITY_FILE for entry in catalog_entries(catalog)]
         validate_unique(advertised)
+        compatibility_releases = catalog_entries(catalogs[COMPATIBILITY_FILE])
+        require(not {entry["id"] for entry in compatibility_releases} & {entry["id"] for entry in advertised}, "A compatibility release cannot share an ordinary catalog ID")
+        advertised += sorted(compatibility_releases, key=lambda entry: version_key(entry["latest"]["version"]))
         existing = {entry["id"]: entry for entry in advertised}
         retained_ids = component_ids | {old for new, old in RETIRED_COMPONENT_IDS.items() if new in component_ids}
         require(existing.keys() <= retained_ids, "A cataloged component ID was removed or changed")
@@ -458,6 +499,9 @@ def publish(root, host, resolve_minimum=latest_engine_range):
             tree = git(root, "rev-parse", f"HEAD:mods/{folder.name}")
             release_configuration = configuration.get(component_id, {})
             configured_minimum = release_configuration.get("engineVersionRange")
+            compatibility = catalog_filename(metadata) == COMPATIBILITY_FILE
+            if compatibility:
+                require(configured_minimum is not None, f"{component_id}: compatibility releases require an explicit engine capability floor")
             if release_configuration:
                 # Keep release metadata in the publication identity without rebuilding other mods.
                 tree = git(root, "hash-object", "--stdin", stdin=json.dumps([tree, release_configuration], sort_keys=True))
@@ -476,7 +520,7 @@ def publish(root, host, resolve_minimum=latest_engine_range):
                 verify_release(current_release, f"{current['id']}-{current_version}.zip", latest["artifact"])
                 validate_identity_transition(current, metadata, configured_minimum)
                 if current["id"] == component_id and current_identity["tree"] == tree and catalog_filename(current) == catalog_filename(metadata):
-                    if len(available) > 1 or previous_id and component_releases(releases, previous_id):
+                    if not compatibility and (len(available) > 1 or previous_id and component_releases(releases, previous_id)):
                         host.verify_artifact(latest["artifact"])
                         prune(host, current, current_release, catalogs)
                         report_publication(current_identity["sourceCommit"], current, catalogs[catalog_filename(current)])
@@ -511,7 +555,10 @@ def publish(root, host, resolve_minimum=latest_engine_range):
             keep = ensure_candidate(host, release, identity, expected, origin, archive, component)
             archive.unlink()
             catalogs = write_catalogs(catalog_folder, catalogs, origin, component)
-            prune(host, component, keep, catalogs)
+            if compatibility:
+                host.verify_catalog(catalogs[COMPATIBILITY_FILE], COMPATIBILITY_FILE)
+            else:
+                prune(host, component, keep, catalogs)
             report_publication(origin, component, catalogs[catalog_filename(component)])
         write_catalogs(catalog_folder, catalogs, source)
 

@@ -2,14 +2,15 @@ import copy
 import json
 from pathlib import Path
 from struct import pack
+from hashlib import sha256
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 from zipfile import ZipFile
 from zlib import compress, crc32
 
-from build import PNG_SIGNATURE, build, catalog_metadata, engine_range, file_digest, json_bytes, read_descriptor, read_release_configuration
-from publish import CATALOG_FILE, CATALOG_REF, LANGUAGE_FILE, RELEASE_MARKER, RELEASE_SUFFIX, GIT_AUTHOR, catalog_entries, git, publish
+from build import PNG_SIGNATURE, build, catalog_metadata, engine_range, file_digest, json_bytes, read_descriptor, read_release_configuration, validate_compatibility_metadata
+from publish import CATALOG_FILE, CATALOG_FILES, CATALOG_REF, COMPATIBILITY_FILE, LANGUAGE_FILE, RELEASE_MARKER, RELEASE_SUFFIX, GIT_AUTHOR, catalog_entries, git, publish
 
 
 def png_chunk(kind, data):
@@ -69,7 +70,7 @@ class FakeGitHub:
         raise AssertionError("Tried to delete an unknown asset")
 
     def delete_release(self, release):
-        advertised = {entry["latest"]["releaseTag"] for filename in (CATALOG_FILE, LANGUAGE_FILE)
+        advertised = {entry["latest"]["releaseTag"] for filename in CATALOG_FILES
                       for entry in catalog_entries(self.read_catalog(filename))}
         if release["id"] in advertised:
             raise AssertionError("Attempted to delete an advertised release")
@@ -123,6 +124,30 @@ class PublicationTests(unittest.TestCase):
         configuration[component_id] = release
         (self.repository / "releases.json").write_bytes(json_bytes(configuration))
 
+    def create_compatibility(self):
+        folder = self.repository / "mods" / "example-compat"
+        folder.mkdir(parents=True)
+        descriptor = {"id": "example-compat", "kind": "compatibility", "name": "Example companion",
+                      "package": "Compatibility", "description": {"en": "Example companion."}}
+        manifest = {
+            "schemaVersion": 1, "id": descriptor["id"], "kind": "compatibility",
+            "parent": {"format": "junction", "id": "10342001-0203-4000-8000-0123456789ab", "versionRange": "[2.13,2.9]"},
+            "target": {"game": "FFVIII", "editions": ["Classic", "Remastered"], "languages": ["en"]},
+            "targetProfile": "ff8-classic-en-nv-reviewed", "executableSha256": "c" * 64,
+            "fingerprintFormat": "hext-rva-write-le-v1", "requiredCapabilities": ["native-gf-rules-v1"],
+            "sections": [{"id": "example", "writeFingerprint": "a" * 64, "directiveFingerprint": None,
+                          "context": {"imageBase": 0x400000, "addressOrigin": 0x400000,
+                                      "protectionRequests": [{"address": 0x600000, "length": 4096}]}}],
+            "features": [{"id": "example-feature", "name": {"en": "Example"}, "description": {"en": "Example feature."},
+                          "requiresAll": ["example"], "requiresResources": [{"path": "battle/example.dat", "sha256": "d" * 64}],
+                          "mount": [{"contract": "native-gf-rules-v1", "path": "rules/example.json"}], "defaultEnabled": True}],
+        }
+        (folder / "mod.json").write_bytes(json_bytes(descriptor))
+        (folder / "compatibility.json").write_bytes(json_bytes(manifest))
+        (folder / "rules").mkdir()
+        (folder / "rules/example.json").write_bytes(json_bytes({"schemaVersion": 1}))
+        return folder, manifest
+
     def update_payload(self, component_id, data):
         (self.repository / "mods" / component_id / "image.png").write_bytes(data)
 
@@ -161,6 +186,87 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual("Title of artwork", component["name"])
         self.assertEqual(descriptor["description"]["en"], component["description"])
         self.assertTrue(component["defaultEnabled"])
+
+    def test_compatibility_wrapper_pins_exact_manifest_and_mount_files(self):
+        folder, source = self.create_compatibility()
+        archive, entry = build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+        second, repeated = build(folder, self.root / "repeat", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+        self.assertEqual(archive.read_bytes(), second.read_bytes())
+        self.assertEqual(entry, repeated)
+        self.assertEqual("compatibility", entry["kind"])
+        self.assertEqual(source["target"], entry["target"])
+        self.assertEqual(source["sections"], entry["sections"])
+        self.assertNotIn("defaultEnabled", entry)
+        self.assertNotIn("languageOffers", entry)
+        with ZipFile(archive) as package:
+            manifest_bytes = package.read("mod.manifest.json")
+            self.assertEqual(sha256(manifest_bytes).hexdigest(), entry["manifestSha256"])
+            manifest = json.loads(manifest_bytes)
+            self.assertEqual("Memoria/example-compat", manifest["runtimePackageId"])
+            self.assertEqual(source["target"], manifest["target"])
+            runtime_manifest = json.loads(package.read("payload/compatibility.json"))
+            self.assertNotIn("target", runtime_manifest)
+            self.assertEqual("1.0.0", runtime_manifest["version"])
+            self.assertEqual(source["features"], runtime_manifest["features"])
+            for record in manifest["files"]:
+                payload = package.read(f"payload/{record['path']}")
+                self.assertEqual((len(payload), sha256(payload).hexdigest(), False), (record["size"], record["sha256"], record["mutable"]))
+
+    def test_compatibility_rejects_bad_requirements_and_unlisted_payload(self):
+        folder, original = self.create_compatibility()
+        for field, value, message in (
+            ("requiresAll", ["absent"], "distinct declared sections"),
+            ("mount", [{"contract": "unknown", "path": "rules/example.json"}], "declared native contract"),
+            ("mount", [{"contract": "native-gf-rules-v1", "path": "../example.json"}], "Non-portable resource path"),
+        ):
+            with self.subTest(field=field, value=value):
+                source = copy.deepcopy(original)
+                source["features"][0][field] = value
+                (folder / "compatibility.json").write_bytes(json_bytes(source))
+                with self.assertRaisesRegex(ValueError, message):
+                    build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+        (folder / "compatibility.json").write_bytes(json_bytes(original))
+        (folder / "unmounted.json").write_bytes(b"{}")
+        with self.assertRaisesRegex(ValueError, "unmounted files"):
+            build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+
+    def test_compatibility_releases_stay_hidden_and_keep_older_pins(self):
+        folder, source = self.create_compatibility()
+        self.configure_release("example-compat", engineVersionRange="[1.2.3,)")
+        self.commit()
+        self.run_publication()
+        ordinary = self.host.read_catalog()
+        languages = self.host.read_catalog(LANGUAGE_FILE)
+        first = self.host.read_catalog(COMPATIBILITY_FILE)
+        self.assertEqual([], ordinary["components"])
+        self.assertEqual([], languages["components"])
+        original = first["components"][0]
+        self.assertEqual("1.0.0", original["latest"]["version"])
+        self.assertEqual("[2.13,2.9]", original["parent"]["versionRange"])
+
+        source["parent"]["versionRange"] = "[2.14,2.14]"
+        (folder / "compatibility.json").write_bytes(json_bytes(source))
+        self.commit()
+        self.run_publication()
+        second = self.host.read_catalog(COMPATIBILITY_FILE)
+        self.assertEqual(first["revision"] + 1, second["revision"])
+        self.assertEqual(original, second["components"][0])
+        self.assertEqual("1.0.1", second["components"][1]["latest"]["version"])
+        self.assertEqual({"example-compat-v1.0.0", "example-compat-v1.0.1"}, self.host.records.keys())
+        self.assertEqual(ordinary, self.host.read_catalog())
+        self.assertEqual(languages, self.host.read_catalog(LANGUAGE_FILE))
+        self.run_publication()
+        self.assertEqual(second, self.host.read_catalog(COMPATIBILITY_FILE))
+
+    def test_junction_parent_ranges_use_bounded_exact_decimal_order(self):
+        _, manifest = self.create_compatibility()
+        for value in ("[2.13,2.9]", "[2.10,2.1]", "[9999999999999999999.123456789,9999999999999999999.123456790]"):
+            manifest["parent"]["versionRange"] = value
+            validate_compatibility_metadata(manifest)
+        for value in ("[2.9,2.13]", "[2.10,2.09]", "[2.0000000001,2.1]", "[10000000000000000000,10000000000000000000]"):
+            manifest["parent"]["versionRange"] = value
+            with self.assertRaisesRegex(ValueError, "parent version range"):
+                validate_compatibility_metadata(manifest)
 
     def test_reject_player_owned_configuration(self):
         folder = self.create_mod("artwork")

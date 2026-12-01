@@ -1,6 +1,7 @@
 """Build a reproducible native mod ZIP from one authoring folder."""
 
 import argparse
+from decimal import Decimal
 import hashlib
 import json
 from pathlib import Path
@@ -9,6 +10,7 @@ import shutil
 import stat
 from struct import unpack
 from urllib.request import urlopen
+from uuid import UUID
 from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile, ZipInfo
 from zlib import crc32
 
@@ -29,6 +31,12 @@ DESCRIPTOR_FIELDS = {"id", "name", "package", "description"}
 LANGUAGE_FIELDS = {"kind", "languageOffers"}
 DEPENDENCY_FIELDS = {"kind", "nativeVariants"}
 OPTIONAL_TYPED_FIELDS = {"dependencies"}
+COMPATIBILITY_FILE = "compatibility.json"
+COMPATIBILITY_METADATA = {"parent", "targetProfile", "executableSha256", "fingerprintFormat", "requiredCapabilities", "sections"}
+COMPATIBILITY_CONTRACTS = {"native-angel-wing-v1", "native-gf-rules-v1"}
+JUNCTION_VERSION = r"[0-9]{1,19}(?:\.[0-9]{1,9})?"
+MAX_COMPATIBILITY_ARCHIVE = 16 * 1024**2
+MAX_COMPATIBILITY_UNPACKED = 32 * 1024**2
 LOCALE = re.compile(r"[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?(?:-[a-z0-9]{5,8}|-[0-9][a-z0-9]{3})*")
 CATALOG_FIELDS = ("id", "groupId", "runtimePackageId", "settingsKey", "name", "description", "category", "format", "delivery", "defaultEnabled", "target")
 RELEASE_CONFIG = "releases.json"
@@ -190,7 +198,9 @@ def read_descriptor(folder):
             f"{path}: descriptor must declare id, name, package and description")
     kind = descriptor.get("kind")
     allowed_fields = {"language": LANGUAGE_FIELDS, "dependency": DEPENDENCY_FIELDS}
-    if "kind" in descriptor:
+    if kind == "compatibility":
+        require(descriptor.keys() == DESCRIPTOR_FIELDS | {"kind"} and descriptor["package"] == "Compatibility", f"{path}: invalid Compatibility descriptor")
+    elif "kind" in descriptor:
         required = allowed_fields.get(kind) if isinstance(kind, str) else None
         require(required is not None and required <= descriptor.keys() and descriptor.keys() <= DESCRIPTOR_FIELDS | required | OPTIONAL_TYPED_FIELDS
                 and descriptor["package"] == "Localization", f"{path}: invalid typed Localization descriptor")
@@ -231,9 +241,121 @@ def catalog_metadata(descriptor):
     elif descriptor.get("kind") == "dependency":
         variants = descriptor["nativeVariants"]
         component.update(groupId="Memoria", defaultEnabled=False, target=variant_target(variants), nativeVariants=variants)
+    elif descriptor.get("kind") == "compatibility":
+        component.update(kind="compatibility", defaultEnabled=False)
     elif descriptor.get("requiresExplicitEnable", False):
         component["requiresExplicitEnable"] = True
     return component
+
+
+def valid_compatibility_id(value):
+    return isinstance(value, str) and len(value) <= 80 and COMPONENT_ID.fullmatch(value) is not None
+
+
+def valid_digest(value):
+    return isinstance(value, str) and re.fullmatch(r"[a-fA-F0-9]{64}", value) is not None
+
+
+def validate_compatibility_metadata(metadata):
+    target_profile = metadata.get("targetProfile")
+    require(valid_compatibility_id(target_profile) and valid_digest(metadata.get("executableSha256"))
+            and metadata.get("fingerprintFormat") == "hext-rva-write-le-v1", "Invalid compatibility target or fingerprint format")
+    parent = metadata.get("parent")
+    require(isinstance(parent, dict) and set(parent) == {"format", "id", "versionRange"} and parent["format"] == "junction", "Invalid compatibility parent")
+    parent_id = parent["id"]
+    require(isinstance(parent_id, str) and re.fullmatch(r"[a-fA-F0-9]{8}(?:-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}", parent_id)
+            and UUID(parent_id).int != 0, "Invalid compatibility parent ID")
+    parent_range = parent["versionRange"]
+    match = re.fullmatch(rf"\[({JUNCTION_VERSION}),({JUNCTION_VERSION})\]", parent_range) if isinstance(parent_range, str) else None
+    require(match is not None and Decimal(match[1]) <= Decimal(match[2]), "Invalid compatibility parent version range")
+    capabilities = metadata.get("requiredCapabilities")
+    require(isinstance(capabilities, list) and 0 < len(capabilities) <= 32 and all(valid_compatibility_id(item) for item in capabilities)
+            and len(capabilities) == len(set(capabilities)), "Invalid compatibility capabilities")
+    sections = metadata.get("sections")
+    require(isinstance(sections, list) and 0 < len(sections) <= 1024, "Invalid compatibility sections")
+    seen = set()
+    for section in sections:
+        require(isinstance(section, dict) and {"id", "context"} <= section.keys() <= {"id", "writeFingerprint", "directiveFingerprint", "context"}
+                and valid_compatibility_id(section["id"]) and section["id"] not in seen, "Invalid or duplicate compatibility section")
+        seen.add(section["id"])
+        fingerprints = (section.get("writeFingerprint"), section.get("directiveFingerprint"))
+        require(any(fingerprints) and all(item is None or valid_digest(item) for item in fingerprints), "Invalid compatibility section fingerprint")
+        context = section["context"]
+        require(isinstance(context, dict) and set(context) == {"imageBase", "addressOrigin", "protectionRequests"}
+                and uint(context["imageBase"]) and type(context["addressOrigin"]) is int and -(2**31) < context["addressOrigin"] < 2**31,
+                "Invalid compatibility directive context")
+        requests = context["protectionRequests"]
+        require(isinstance(requests, list) and len(requests) <= 64
+                and all(isinstance(request, dict) and set(request) == {"address", "length"} and uint(request["address"])
+                        and uint(request["length"]) and request["length"] > 0 and request["address"] + request["length"] <= 2**31 for request in requests),
+                "Invalid compatibility protection ranges")
+
+
+def uint(value):
+    return type(value) is int and 0 <= value < 2**32
+
+
+def compatibility_path(path):
+    require(isinstance(path, str) and 0 < len(path) <= 240 and path == path.lower(), "Compatibility paths must be lowercase portable paths")
+    validate_path(path)
+
+
+def validate_compatibility_translations(translations, name):
+    require(isinstance(translations, dict) and "en" in translations and all(
+        re.fullmatch(r"[a-z]{2}", locale) and isinstance(value, str) and value.strip()
+        and not re.search(r"[\x00-\x09\x0b-\x1f\x7f-\x9f]" if name == "description" else r"[\x00-\x1f\x7f-\x9f]", value)
+        for locale, value in translations.items()), f"Invalid compatibility feature {name} translations")
+
+
+def read_compatibility(paths, component_id, version):
+    require(COMPATIBILITY_FILE in paths and paths[COMPATIBILITY_FILE].stat().st_size <= 1024**2, "A compatibility package requires a bounded compatibility.json")
+    source = read_json(paths[COMPATIBILITY_FILE])
+    require(isinstance(source, dict) and set(source) == COMPATIBILITY_METADATA | {"schemaVersion", "kind", "id", "target", "features"}
+            and type(source["schemaVersion"]) is int and source["schemaVersion"] == 1 and source["id"] == component_id and source["kind"] == "compatibility",
+            "Invalid compatibility authoring manifest")
+    validate_compatibility_metadata(source)
+    target = source.pop("target")
+    validate_target(target)
+    capabilities = set(source["requiredCapabilities"])
+    require(capabilities <= COMPATIBILITY_CONTRACTS, "Unknown native compatibility contract")
+    sections = {section["id"] for section in source["sections"]}
+    features = source["features"]
+    require(isinstance(features, list) and 0 < len(features) <= 256, "Invalid compatibility features")
+    feature_ids = set()
+    mounts = {}
+    for feature in features:
+        fields = {"id", "name", "description", "requiresAll", "mount", "defaultEnabled"}
+        require(isinstance(feature, dict) and fields <= feature.keys() <= fields | {"requiresResources"}
+                and valid_compatibility_id(feature["id"]) and feature["id"] not in feature_ids and type(feature["defaultEnabled"]) is bool,
+                "Invalid or duplicate compatibility feature")
+        feature_ids.add(feature["id"])
+        validate_compatibility_translations(feature["name"], "name")
+        validate_compatibility_translations(feature["description"], "description")
+        requirements = feature["requiresAll"]
+        require(isinstance(requirements, list) and requirements and all(isinstance(item, str) and item in sections for item in requirements)
+                and len(requirements) == len(set(requirements)), "A compatibility feature requires distinct declared sections")
+        resources = feature.get("requiresResources")
+        require(resources is None or isinstance(resources, list) and len(resources) <= 64, "Invalid compatibility resource requirements")
+        for resource in resources or []:
+            require(isinstance(resource, dict) and set(resource) == {"path", "sha256"} and valid_digest(resource["sha256"]), "Invalid compatibility resource requirement")
+            compatibility_path(resource["path"])
+        feature_mounts = feature["mount"]
+        require(isinstance(feature_mounts, list) and feature_mounts, "A compatibility feature requires native payload mounts")
+        used = set()
+        for mount in feature_mounts:
+            require(isinstance(mount, dict) and set(mount) == {"contract", "path"} and isinstance(mount["contract"], str)
+                    and mount["contract"] in capabilities, "A compatibility mount requires a declared native contract")
+            path = mount["path"]
+            compatibility_path(path)
+            require(path not in {COMPATIBILITY_FILE, "mod.json"} and path.endswith(".json") and path in paths and path not in used
+                    and (path not in mounts or mounts[path] == mount["contract"]), "Invalid, unavailable or conflicting compatibility mount path")
+            used.add(path)
+            mounts[path] = mount["contract"]
+    require(set(paths) == set(mounts) | {COMPATIBILITY_FILE, "mod.json"}, "Compatibility payload contains unmounted files")
+    for path in mounts:
+        require(isinstance(read_json(paths[path]), dict), f"{path}: a native compatibility payload must be a JSON object")
+    metadata = {key: source[key] for key in sorted(COMPATIBILITY_METADATA)}
+    return target, metadata, json_bytes({**source, "version": version})
 
 
 def read_release_configuration(root):
@@ -429,33 +551,52 @@ def build(folder, output, descriptor, version, minimum, repository=REPOSITORY, r
     paths, notice = payload_files(folder)
     validate_items(paths)
     component = catalog_metadata(descriptor)
+    generated = {}
+    compatibility = descriptor.get("kind") == "compatibility"
+    if compatibility:
+        target, match_metadata, generated[COMPATIBILITY_FILE] = read_compatibility(paths, descriptor["id"], version)
+        component = {"id": descriptor["id"], "kind": "compatibility", "target": target, **match_metadata}
     inventory = []
     for name, path in sorted(paths.items()):
-        size, digest = file_digest(path)
+        if name in generated:
+            data = generated[name]
+            size, digest = len(data), hashlib.sha256(data).hexdigest()
+        else:
+            size, digest = file_digest(path)
         inventory.append({"path": name, "size": size, "sha256": digest, "mutable": False})
     manifest = {
         "schemaVersion": 1, "sourceId": SOURCE_ID, "componentId": descriptor["id"],
-        "runtimePackageId": component["runtimePackageId"], "version": version, "engineVersionRange": minimum,
+        "runtimePackageId": f"Memoria/{descriptor['id']}" if compatibility else component["runtimePackageId"], "version": version, "engineVersionRange": minimum,
         "target": component["target"], "files": inventory,
     }
     manifest_data = json_bytes(manifest)
+    if compatibility:
+        component["manifestSha256"] = hashlib.sha256(manifest_data).hexdigest()
     notice_size = notice.stat().st_size if notice is not None else None
     total_size = len(manifest_data) + sum(item["size"] for item in inventory) + (notice_size or 0)
     require(0 < total_size < MAX_ASSET_SIZE, f"{folder.name}: archive must fit the GitHub Release per-asset limit")
+    if compatibility:
+        require(total_size <= MAX_COMPATIBILITY_UNPACKED, f"{folder.name}: compatibility payload exceeds its expanded size limit")
     output.mkdir(parents=True, exist_ok=True)
     archive_path = output / f"{descriptor['id']}-{version}.zip"
-    compression = ZIP_DEFLATED if descriptor.get("kind") in ("language", "dependency") else ZIP_STORED
+    compression = ZIP_DEFLATED if descriptor.get("kind") in ("language", "dependency", "compatibility") else ZIP_STORED
     with ZipFile(archive_path, "w") as archive:
         archive.writestr(archive_entry("mod.manifest.json", len(manifest_data), compression), manifest_data)
         for item in inventory:
-            with paths[item["path"]].open("rb") as source, archive.open(archive_entry(f"payload/{item['path']}", item["size"], compression), "w") as destination:
-                shutil.copyfileobj(source, destination, CHUNK_SIZE)
+            entry = archive_entry(f"payload/{item['path']}", item["size"], compression)
+            if item["path"] in generated:
+                archive.writestr(entry, generated[item["path"]])
+            else:
+                with paths[item["path"]].open("rb") as source, archive.open(entry, "w") as destination:
+                    shutil.copyfileobj(source, destination, CHUNK_SIZE)
         if notice_size is not None:
             with notice.open("rb") as source, archive.open(archive_entry("NOTICE.md", notice_size, compression), "w") as destination:
                 shutil.copyfileobj(source, destination, CHUNK_SIZE)
     unpacked_size = validate_archive(archive_path, manifest, notice_size)
     size, digest = file_digest(archive_path)
     require(0 < size < MAX_ASSET_SIZE, f"{archive_path.name}: archive must be smaller than 2 GiB")
+    if compatibility:
+        require(size <= MAX_COMPATIBILITY_ARCHIVE, f"{archive_path.name}: compatibility ZIP exceeds its size limit")
     tag = f"{descriptor['id']}-v{version}"
     component["latest"] = {
         "version": version, "engineVersionRange": minimum, "releaseTag": tag,
@@ -479,6 +620,8 @@ def main():
     configuration = read_release_configuration(Path(__file__).resolve().parent.parent)
     release = configuration.get(descriptor["id"], {})
     version = args.version or release.get("version", "1.0.0")
+    if descriptor.get("kind") == "compatibility":
+        require(args.engine_version_range or release.get("engineVersionRange"), "Compatibility releases require an explicit engine capability floor")
     minimum = args.engine_version_range or release.get("engineVersionRange") or latest_engine_range()
     archive, component = build(args.folder, args.output, descriptor, version, minimum, release_notes=release.get("releaseNotes", ""))
     if descriptor.get("dependencies"):

@@ -42,6 +42,16 @@ FFRTT owns the opening subtitles and defines the movie component with `mediaDepe
 
 A language release moves between indexes in a single publication commit if its type changes. The two indexes maintain independent revisions.
 
+## Compatibility companions
+
+The hidden `catalog/compatibility-v1.json` index uses the official envelope and a separate revision. Each component is one immutable companion release. Multiple versions of the same companion ID can coexist to cover different parent versions and engine capabilities. Neither the ordinary Mods catalog nor the language catalog lists companions. The player supplies the Junction parent and controls the companion features from that parent's settings.
+
+Declare `kind: "compatibility"` and `package: "Compatibility"` alongside the normal fields in `mod.json`. Add a `compatibility.json` authoring document with the fields of the [companion manifest schema](schemas/compatibility-v1.schema.json). In the source document, supply the destination `target` and omit `version`. The builder moves the target into the ZIP wrapper and the index, and writes the resolved companion version into the packaged manifest. Set an explicit `engineVersionRange` in `releases.json` using the first engine release with all declared native capabilities. Junction parent versions compare as decimal numbers, so 2.13 precedes 2.9 and 2.10 equals 2.1. Use up to 19 integral and nine fractional digits. Pin only reviewed parent releases.
+
+The target profile and executable SHA-256 identify the reviewed HEXT source profile. The destination target names the editions and base languages supported by the native translation. Each section requirement specifies a write fingerprint, a directive fingerprint, or both, and repeats the inherited address-origin and protection context. The packaged manifest repeats the catalog identity and requirements. A feature uses `requiresAll` to identify its complete section group, and can require SHA-256 pins for selected parent resources. Mounts associate a declared native contract with an exact immutable JSON payload path. Keep each file under `payload/` either a required manifest or part of a feature mount.
+
+The publisher pins the ZIP size, expanded size, ZIP SHA-256 and exact `mod.manifest.json` SHA-256 in the hidden index. The engine verifies the wrapper inventory and each payload before preparing the companion. Source HEXT remains in the player's parent package and supplies identity and conflict information. Publish native JSON and any applicable notices with the companion.
+
 ## Compact localization payloads
 
 FFRTT 3.20.7 uses localization schema 3 for its split JSON player package. Each payload declared in `Localization/localization.manifest.json` is a flat object that maps localization keys to translated strings. A key ending in `:classic` or `:remastered` supplies the value for that edition. When the edition-specific key is absent, the edition uses the unsuffixed value.

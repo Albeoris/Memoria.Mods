@@ -29,6 +29,8 @@ For engine extension points and built-in packages, follow [Designing reusable mo
 
 Language packs declare `kind: "language"` and `languageOffers` in the descriptor and are published to the [language catalog](https://raw.githubusercontent.com/Albeoris/Memoria.Mods/catalog/languages-v1.json). They retain the same release ZIP format and install only when selected through Language. When building a package with Git LFS assets from a checkout, hydrate those assets with `git lfs pull` first.
 
+Compatibility companions declare `kind: "compatibility"` and ship typed rules for an independently installed parent. The publisher builds them into a dedicated hidden catalog. See [Compatibility companions](formats.md#compatibility-companions).
+
 The workflow runs serially and checks the current `main` commit against each published folder. It verifies the versioned Release ZIP over anonymous HTTPS, switches the [public catalog](https://raw.githubusercontent.com/Albeoris/Memoria.Mods/catalog/catalog-v1.json), then removes superseded releases for that mod. Rerun **Publish official mods** from `main` after an interruption. The workflow reuses matching drafts or published candidates and retries unfinished cleanup. It keeps one advertised and one published release per mod after success.
 
 ## Local validation

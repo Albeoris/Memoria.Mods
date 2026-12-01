@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Memoria compatibility catalog and companion manifest v1",
+  "oneOf": [
+    { "$ref": "#/$defs/catalog" },
+    { "$ref": "#/$defs/manifest" }
+  ],
+  "$defs": {
+    "id": { "$ref": "official-v1.schema.json#/$defs/componentId" },
+    "digest": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+    "path": { "type": "string", "minLength": 1, "maxLength": 240, "pattern": "^[^/]+(?:/[^/]+)*$" },
+    "parent": {
+      "type": "object",
+      "required": ["format", "id", "versionRange"],
+      "additionalProperties": false,
+      "properties": {
+        "format": { "const": "junction" },
+        "id": { "type": "string", "format": "uuid" },
+        "versionRange": { "type": "string", "pattern": "^\\[[0-9]{1,19}(?:\\.[0-9]{1,9})?,[0-9]{1,19}(?:\\.[0-9]{1,9})?\\]$" }
+      }
+    },
+    "protection": {
+      "type": "object",
+      "required": ["address", "length"],
+      "additionalProperties": false,
+      "properties": {
+        "address": { "type": "integer", "minimum": 0, "maximum": 2147483647 },
+        "length": { "type": "integer", "minimum": 1, "maximum": 2147483647 }
+      }
+    },
+    "context": {
+      "type": "object",
+      "required": ["imageBase", "addressOrigin", "protectionRequests"],
+      "additionalProperties": false,
+      "properties": {
+        "imageBase": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+        "addressOrigin": { "type": "integer", "minimum": -2147483647, "maximum": 2147483647 },
+        "protectionRequests": { "type": "array", "maxItems": 64, "items": { "$ref": "#/$defs/protection" } }
+      }
+    },
+    "section": {
+      "type": "object",
+      "required": ["id", "context"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "writeFingerprint": { "anyOf": [{ "$ref": "#/$defs/digest" }, { "type": "null" }] },
+        "directiveFingerprint": { "anyOf": [{ "$ref": "#/$defs/digest" }, { "type": "null" }] },
+        "context": { "$ref": "#/$defs/context" }
+      },
+      "anyOf": [
+        { "required": ["writeFingerprint"], "properties": { "writeFingerprint": { "$ref": "#/$defs/digest" } } },
+        { "required": ["directiveFingerprint"], "properties": { "directiveFingerprint": { "$ref": "#/$defs/digest" } } }
+      ]
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["id", "kind", "parent", "targetProfile", "executableSha256", "fingerprintFormat", "requiredCapabilities", "sections"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "kind": { "const": "compatibility" },
+        "parent": { "$ref": "#/$defs/parent" },
+        "targetProfile": { "$ref": "#/$defs/id" },
+        "executableSha256": { "$ref": "#/$defs/digest" },
+        "fingerprintFormat": { "const": "hext-rva-write-le-v1" },
+        "requiredCapabilities": { "type": "array", "minItems": 1, "maxItems": 32, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+        "sections": { "type": "array", "minItems": 1, "maxItems": 1024, "items": { "$ref": "#/$defs/section" } }
+      }
+    },
+    "release": {
+      "$ref": "#/$defs/metadata",
+      "required": ["target", "manifestSha256", "latest"],
+      "properties": {
+        "target": { "$ref": "official-v1.schema.json#/$defs/target" },
+        "manifestSha256": { "$ref": "#/$defs/digest" },
+        "latest": { "$ref": "official-v1.schema.json#/$defs/release" }
+      },
+      "unevaluatedProperties": false
+    },
+    "catalog": {
+      "type": "object",
+      "required": ["schemaVersion", "sourceId", "revision", "publishedAt", "components"],
+      "additionalProperties": false,
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "sourceId": { "const": "memoria-official" },
+        "revision": { "type": "integer", "minimum": 1 },
+        "publishedAt": { "type": "string", "format": "date-time" },
+        "components": { "type": "array", "maxItems": 256, "items": { "$ref": "#/$defs/release" } }
+      }
+    },
+    "translations": {
+      "type": "object",
+      "required": ["en"],
+      "patternProperties": { "^[a-z]{2}$": { "type": "string", "minLength": 1 } },
+      "additionalProperties": false
+    },
+    "resource": {
+      "type": "object",
+      "required": ["path", "sha256"],
+      "additionalProperties": false,
+      "properties": {
+        "path": { "$ref": "#/$defs/path" },
+        "sha256": { "$ref": "#/$defs/digest" }
+      }
+    },
+    "mount": {
+      "type": "object",
+      "required": ["contract", "path"],
+      "additionalProperties": false,
+      "properties": {
+        "contract": { "$ref": "#/$defs/id" },
+        "path": { "$ref": "#/$defs/path", "pattern": "\\.json$" }
+      }
+    },
+    "feature": {
+      "type": "object",
+      "required": ["id", "name", "description", "requiresAll", "mount", "defaultEnabled"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "$ref": "#/$defs/translations" },
+        "description": { "$ref": "#/$defs/translations" },
+        "requiresAll": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+        "requiresResources": { "type": ["array", "null"], "maxItems": 64, "items": { "$ref": "#/$defs/resource" } },
+        "mount": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/mount" } },
+        "defaultEnabled": { "type": "boolean" }
+      }
+    },
+    "manifest": {
+      "$ref": "#/$defs/metadata",
+      "required": ["schemaVersion", "version", "features"],
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "version": { "$ref": "official-v1.schema.json#/$defs/version" },
+        "features": { "type": "array", "minItems": 1, "maxItems": 256, "items": { "$ref": "#/$defs/feature" } }
+      },
+      "unevaluatedProperties": false
+    }
+  }
+}
