@@ -40,4 +40,12 @@ python -m unittest discover -s tools
 
 The builder writes a reproducible ZIP and catalog entry under `artifacts/`. Pass `--version` and `--engine-version-range` to reproduce the resolved fields of a published package. The catalog and package formats are described in [formats.md](formats.md).
 
+To verify the FFRTT 3.20.7 compact text against its 3.20.6 Git baseline, run the conversion tool in verification mode.
+
+```sh
+python tools/convert_ffrtt.py c3a3b8e14ae3e2f1605fe647bd9d7d2dd33ce59e
+```
+
+Add `--write --repo <directory>` to apply the conversion to a checkout with the baseline payloads. The converter preserves the Russian targets, including the Classic choice prefix applied by the previous engine for one field line.
+
 To open a PNG from the game's item menu, give the item a `ShowImage` action. See [the item override format](formats.md#item-overrides) for the file structure and image paths.
