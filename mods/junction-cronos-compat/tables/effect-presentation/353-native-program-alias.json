@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "effect": 353,
+  "operation": "healing-program-alias",
+  "sourceEffect": 50,
+  "texture": "mag000-049.tim",
+  "cameraDurationMultiplier": 2,
+  "ringTuning": {
+    "ringScale": 3072,
+    "ringEndTick": 16,
+    "glowTicks": 16,
+    "glowBrightness": 40,
+    "sparkleLastTick": 6,
+    "moteCounts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "glintsEnabled": false
+  }
+}

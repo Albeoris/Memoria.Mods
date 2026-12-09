@@ -14,7 +14,7 @@ from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-from build import (COMPATIBILITY_METADATA, MAX_COMPATIBILITY_ARCHIVE, MAX_COMPATIBILITY_UNPACKED, RELEASE_CONFIG, REPOSITORY, SOURCE_ID,
+from build import (COMPATIBILITY_METADATA, COMPATIBILITY_OPTIONAL_METADATA, MAX_COMPATIBILITY_ARCHIVE, MAX_COMPATIBILITY_UNPACKED, RELEASE_CONFIG, REPOSITORY, SOURCE_ID,
                    build, catalog_metadata, digest_stream, engine_range, entry_mode, json_bytes,
                    language_target, latest_engine_range, read_descriptor, read_json, read_release_configuration, require, unique_object,
                    valid_compatibility_id, valid_digest, validate_catalog_component, validate_compatibility_metadata, validate_dependency_ids,
@@ -161,7 +161,8 @@ def read_catalog(folder, repository, filename=CATALOG_FILE):
                 and isinstance(catalog["components"], list) and len(catalog["components"]) <= 256, "Invalid compatibility index")
         versions = set()
         for component in catalog["components"]:
-            require(isinstance(component, dict) and set(component) == COMPATIBILITY_METADATA | {"id", "kind", "target", "manifestSha256", "latest"}
+            fields = COMPATIBILITY_METADATA | {"id", "kind", "target", "manifestSha256", "latest"}
+            require(isinstance(component, dict) and fields <= component.keys() <= fields | COMPATIBILITY_OPTIONAL_METADATA
                     and component["kind"] == "compatibility" and valid_compatibility_id(component["id"]) and valid_digest(component["manifestSha256"]),
                     "Invalid compatibility catalog release")
             validate_compatibility_metadata(component)

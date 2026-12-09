@@ -33,7 +33,16 @@ DEPENDENCY_FIELDS = {"kind", "nativeVariants"}
 OPTIONAL_TYPED_FIELDS = {"dependencies"}
 COMPATIBILITY_FILE = "compatibility.json"
 COMPATIBILITY_METADATA = {"parent", "targetProfile", "executableSha256", "fingerprintFormat", "requiredCapabilities", "sections"}
-COMPATIBILITY_CONTRACTS = {"native-angel-wing-v1", "native-gf-rules-v1"}
+COMPATIBILITY_OPTIONAL_METADATA = {"profileAdmission"}
+PROFILE_ADMISSION_CAPABILITY = "junction-profile-admission-v1"
+SOURCE_LIBRARIES_CAPABILITY = "junction-source-libraries-v1"
+SOURCE_ATTRIBUTION_CAPABILITY = "junction-source-attribution-v1"
+DRAW_POINT_DATA_CONTRACT = "native-draw-point-data-v1"
+GUID = re.compile(r"[a-fA-F0-9]{8}(?:-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}")
+COMPATIBILITY_DECODERS = {"native-angel-wing-v1", "native-battle-action-formulas-v1", "native-battle-damage-stages-v1", DRAW_POINT_DATA_CONTRACT, "native-draw-point-definition-v1", "native-effect-particle-script-v1", "native-scan-text-v1", "native-seed-salary-v1", "native-weapon-damage-v1",
+                          "native-triple-triad-definitions-v1", "native-triple-triad-text-v1"}
+COMPATIBILITY_CONTRACTS = COMPATIBILITY_DECODERS | {"native-battle-command-variants-v1", "native-battle-status-barriers-v1", "native-elemental-defense-v1", "native-devour-rules-v1", "native-guardian-boost-v1", "native-battle-enemy-variants-v1", "native-battle-damage-preparation-v1", "native-battle-draw-v1", "native-battle-presentation-30hz-v1", "native-battle-stage-motion-v1", "native-command-selection-v1", "native-effect-presentation-v1", "native-effect-program-alias-v1", "native-healing-program-alias-v1", "native-cannon-smoke-alias-v1", "native-ice-wind-alias-v1", "native-cinematic-program-alias-v1", "native-enemy-fixed-level-v1", "native-field-script-v1", "native-gf-ability-identities-v1", "native-gf-rules-v1", "native-gameplay-rules-v1", "native-menu-rules-v1", "native-post-action-hp-cost-v1", "native-primary-damage-limit-v1", "native-startup-slides-v1", "native-status-timing-v1", "native-tutorial-unavailability-v1", "saved-stock-identities-v1"}
+COMPATIBILITY_CAPABILITIES = COMPATIBILITY_CONTRACTS | {"native-battle-ai-slot-pairs-v1", "native-battle-model-tables-v1", "native-rear-facing-commands-v1", "native-consumable-reflect-v1", "native-summon-item-guardian-recovery-v1", "native-entity-shatter-v1", "native-refinement-unlock-notices-v1", "native-poison-elemental-affinity-v1", PROFILE_ADMISSION_CAPABILITY, SOURCE_LIBRARIES_CAPABILITY, SOURCE_ATTRIBUTION_CAPABILITY, "native-battle-multi-item-v1", "native-classic-wait-config-v1", "native-experience-distribution-v1", "native-counted-field-items-v1", "native-healing-stat-v1", "native-limit-turn-policy-v1", "native-card-protection-v1", "native-magazine-line-spacing-v1", "native-triple-triad-turn-clock-v1", "native-triple-triad-random-level-v1", "native-target-missing-hp-power-v1", "native-innate-status-miss-feedback-v1", "native-targetless-action-failure-v1", "native-enemy-status-protection-v1", "native-duel-sparse-links-v1", "native-return-damage-routing-v1"}
 JUNCTION_VERSION = r"[0-9]{1,19}(?:\.[0-9]{1,9})?"
 MAX_COMPATIBILITY_ARCHIVE = 16 * 1024**2
 MAX_COMPATIBILITY_UNPACKED = 32 * 1024**2
@@ -263,14 +272,29 @@ def validate_compatibility_metadata(metadata):
     parent = metadata.get("parent")
     require(isinstance(parent, dict) and set(parent) == {"format", "id", "versionRange"} and parent["format"] == "junction", "Invalid compatibility parent")
     parent_id = parent["id"]
-    require(isinstance(parent_id, str) and re.fullmatch(r"[a-fA-F0-9]{8}(?:-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}", parent_id)
+    require(isinstance(parent_id, str) and GUID.fullmatch(parent_id)
             and UUID(parent_id).int != 0, "Invalid compatibility parent ID")
     parent_range = parent["versionRange"]
     match = re.fullmatch(rf"\[({JUNCTION_VERSION}),({JUNCTION_VERSION})\]", parent_range) if isinstance(parent_range, str) else None
     require(match is not None and Decimal(match[1]) <= Decimal(match[2]), "Invalid compatibility parent version range")
     capabilities = metadata.get("requiredCapabilities")
-    require(isinstance(capabilities, list) and 0 < len(capabilities) <= 32 and all(valid_compatibility_id(item) for item in capabilities)
+    require(isinstance(capabilities, list) and 0 < len(capabilities) <= 128 and all(valid_compatibility_id(item) for item in capabilities)
             and len(capabilities) == len(set(capabilities)), "Invalid compatibility capabilities")
+    require((PROFILE_ADMISSION_CAPABILITY in capabilities) == ("profileAdmission" in metadata),
+            "The profile admission metadata and capability must be declared together")
+    if "profileAdmission" in metadata:
+        require(match[1] == match[2]
+                and metadata.get("target") == {"game": "FFVIII", "editions": ["Classic"], "languages": ["en"]},
+                "A profile admission requires an exact Classic English parent version")
+        admission = metadata["profileAdmission"]
+        require(isinstance(admission, dict) and set(admission) == {"parentArchiveSha256", "substitutedRequirements"}
+                and valid_digest(admission["parentArchiveSha256"]), "Invalid compatibility profile admission")
+        substitutions = admission["substitutedRequirements"]
+        require(isinstance(substitutions, list) and len(substitutions) <= 64
+                and all(isinstance(item, str) and GUID.fullmatch(item) and UUID(item).int != 0
+                        and item.lower() != parent_id.lower() for item in substitutions)
+                and len(substitutions) == len({item.lower() for item in substitutions}),
+                "Invalid compatibility profile substitute requirements")
     sections = metadata.get("sections")
     require(isinstance(sections, list) and 0 < len(sections) <= 1024, "Invalid compatibility sections")
     seen = set()
@@ -310,51 +334,116 @@ def validate_compatibility_translations(translations, name):
 def read_compatibility(paths, component_id, version):
     require(COMPATIBILITY_FILE in paths and paths[COMPATIBILITY_FILE].stat().st_size <= 1024**2, "A compatibility package requires a bounded compatibility.json")
     source = read_json(paths[COMPATIBILITY_FILE])
-    require(isinstance(source, dict) and set(source) == COMPATIBILITY_METADATA | {"schemaVersion", "kind", "id", "target", "features"}
+    fields = COMPATIBILITY_METADATA | {"schemaVersion", "kind", "id", "target", "features"}
+    require(isinstance(source, dict) and fields <= source.keys() <= fields | COMPATIBILITY_OPTIONAL_METADATA | {"sourceAttributions"}
             and type(source["schemaVersion"]) is int and source["schemaVersion"] == 1 and source["id"] == component_id and source["kind"] == "compatibility",
             "Invalid compatibility authoring manifest")
     validate_compatibility_metadata(source)
     target = source.pop("target")
     validate_target(target)
     capabilities = set(source["requiredCapabilities"])
-    require(capabilities <= COMPATIBILITY_CONTRACTS, "Unknown native compatibility contract")
+    require(capabilities <= COMPATIBILITY_CAPABILITIES, "Unknown native compatibility capability")
     sections = {section["id"] for section in source["sections"]}
     features = source["features"]
-    require(isinstance(features, list) and 0 < len(features) <= 256, "Invalid compatibility features")
+    require(isinstance(features, list) and 0 < len(features) <= 1024, "Invalid compatibility features")
     feature_ids = set()
+    claimed_libraries = set()
     mounts = {}
     for feature in features:
         fields = {"id", "name", "description", "requiresAll", "mount", "defaultEnabled"}
-        require(isinstance(feature, dict) and fields <= feature.keys() <= fields | {"requiresResources"}
+        require(isinstance(feature, dict) and fields <= feature.keys() <= fields | {"requiresResources", "decode", "covers", "notice", "reviewedEquivalent", "sourceLibraries"}
                 and valid_compatibility_id(feature["id"]) and feature["id"] not in feature_ids and type(feature["defaultEnabled"]) is bool,
                 "Invalid or duplicate compatibility feature")
         feature_ids.add(feature["id"])
+        if "sourceLibraries" in feature:
+            libraries = feature["sourceLibraries"]
+            require("profileAdmission" in source and SOURCE_LIBRARIES_CAPABILITY in capabilities
+                    and isinstance(libraries, list) and 0 < len(libraries) <= 64, "Source libraries require exact profile admission and the source library capability")
+            for path in libraries:
+                compatibility_path(path)
+                require(path.endswith(".dll") and path not in claimed_libraries, "Each source library must identify a distinct parent DLL")
+                claimed_libraries.add(path)
         validate_compatibility_translations(feature["name"], "name")
         validate_compatibility_translations(feature["description"], "description")
         requirements = feature["requiresAll"]
-        require(isinstance(requirements, list) and requirements and all(isinstance(item, str) and item in sections for item in requirements)
+        require(isinstance(requirements, list) and (requirements or "profileAdmission" in source)
+                and all(isinstance(item, str) and item in sections for item in requirements)
                 and len(requirements) == len(set(requirements)), "A compatibility feature requires distinct declared sections")
+        if "covers" in feature:
+            covers = feature["covers"]
+            require(isinstance(covers, list) and all(isinstance(item, str) and item in requirements for item in covers)
+                    and len(covers) == len(set(covers)), "Covered compatibility sections must be distinct required sections")
         resources = feature.get("requiresResources")
         require(resources is None or isinstance(resources, list) and len(resources) <= 64, "Invalid compatibility resource requirements")
         for resource in resources or []:
-            require(isinstance(resource, dict) and set(resource) == {"path", "sha256"} and valid_digest(resource["sha256"]), "Invalid compatibility resource requirement")
+            require(isinstance(resource, dict) and {"path", "sha256"} <= resource.keys() <= {"path", "sha256", "alternateSha256"}
+                    and valid_digest(resource["sha256"]), "Invalid compatibility resource requirement")
+            alternatives = resource.get("alternateSha256")
+            require(alternatives is None or isinstance(alternatives, list) and len(alternatives) <= 8
+                    and all(valid_digest(item) for item in alternatives) and resource["sha256"].lower() not in {item.lower() for item in alternatives}
+                    and len(alternatives) == len({item.lower() for item in alternatives}), "Invalid alternate compatibility resource digests")
             compatibility_path(resource["path"])
         feature_mounts = feature["mount"]
-        require(isinstance(feature_mounts, list) and feature_mounts, "A compatibility feature requires native payload mounts")
+        decoders = feature.get("decode")
+        require("reviewedEquivalent" not in feature or ("notice" in feature and type(feature["reviewedEquivalent"]) is bool), "Reviewed equivalence requires a compatibility notice")
+        require(isinstance(feature_mounts, list), "Invalid compatibility mounts")
+        if "notice" in feature:
+            validate_compatibility_translations(feature["notice"], "notice")
+            require(not (feature["defaultEnabled"] or feature_mounts or decoders or feature.get("covers")), "A compatibility notice cannot enable a payload or claim coverage")
+        else:
+            require(feature_mounts or decoders, "A compatibility feature requires native payload mounts or approved decoders")
         used = set()
         for mount in feature_mounts:
             require(isinstance(mount, dict) and set(mount) == {"contract", "path"} and isinstance(mount["contract"], str)
-                    and mount["contract"] in capabilities, "A compatibility mount requires a declared native contract")
+                    and mount["contract"] != DRAW_POINT_DATA_CONTRACT
+                    and mount["contract"] in COMPATIBILITY_CONTRACTS & capabilities, "A compatibility mount requires a declared native contract")
             path = mount["path"]
             compatibility_path(path)
             require(path not in {COMPATIBILITY_FILE, "mod.json"} and path.endswith(".json") and path in paths and path not in used
                     and (path not in mounts or mounts[path] == mount["contract"]), "Invalid, unavailable or conflicting compatibility mount path")
             used.add(path)
             mounts[path] = mount["contract"]
+        require(decoders is None or isinstance(decoders, list) and len(decoders) <= 8, "Invalid compatibility decoders")
+        used_decoders = set()
+        for decoder in decoders or []:
+            require(isinstance(decoder, dict) and isinstance(decoder.get("contract"), str)
+                    and decoder["contract"] in COMPATIBILITY_DECODERS & capabilities
+                    and isinstance(decoder.get("section"), str) and decoder["section"] in requirements, "A compatibility decoder requires a declared decoder contract and section")
+            grouped = decoder["contract"] == DRAW_POINT_DATA_CONTRACT
+            fields = {"contract", "section", "documentSha256"} if grouped else {"contract", "section"}
+            require(set(decoder) == fields and (not grouped or valid_digest(decoder["documentSha256"])),
+                    "A grouped compatibility decoder requires its exact source document fingerprint")
+            key = (decoder["contract"], decoder["section"])
+            require(key not in used_decoders, "Duplicate compatibility decoder")
+            used_decoders.add(key)
+    require((SOURCE_ATTRIBUTION_CAPABILITY in capabilities) == ("sourceAttributions" in source),
+            "Source attribution metadata requires its native capability")
+    if "sourceAttributions" in source:
+        attributions = source["sourceAttributions"]
+        require("profileAdmission" in source and isinstance(attributions, list) and 0 < len(attributions) <= 64,
+                "Source attributions require an authenticated parent profile")
+        attributed = set()
+        for attribution in attributions:
+            require(isinstance(attribution, dict) and set(attribution) == {"source", "requiresFeatures"}
+                    and isinstance(attribution["source"], str) and 0 < len(attribution["source"]) <= 240
+                    and attribution["source"].lower() not in attributed, "Invalid or duplicate compatibility source attribution")
+            name = attribution["source"]
+            attributed.add(name.lower())
+            required = attribution["requiresFeatures"]
+            require(isinstance(required, list) and 0 < len(required) <= 64 and
+                    all(isinstance(item, str) and item in feature_ids for item in required) and len(set(required)) == len(required),
+                    "A source attribution must name distinct features from this package")
+            if name.startswith("LoadLibrary "):
+                path = name[len("LoadLibrary "):]
+                compatibility_path(path)
+                require(path.endswith(".dll") and path == path.lower() and path not in claimed_libraries,
+                        "A source attribution requires a distinct parent DLL")
+            else:
+                require(name in {"FFNx ff8_fps_limiter=2", "FFNx use_external_sfx=true"}, "Unsupported FFNx source attribution")
     require(set(paths) == set(mounts) | {COMPATIBILITY_FILE, "mod.json"}, "Compatibility payload contains unmounted files")
     for path in mounts:
         require(isinstance(read_json(paths[path]), dict), f"{path}: a native compatibility payload must be a JSON object")
-    metadata = {key: source[key] for key in sorted(COMPATIBILITY_METADATA)}
+    metadata = {key: source[key] for key in sorted(COMPATIBILITY_METADATA | (COMPATIBILITY_OPTIONAL_METADATA & source.keys()))}
     return target, metadata, json_bytes({**source, "version": version})
 
 

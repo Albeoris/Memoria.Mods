@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "variants": [
+    { "command": 1, "actionId": 0, "kind": "RepeatedWeaponAttack", "sequence": 31, "requiredAbility": "cronos/double-cut" },
+    { "command": 33, "actionId": 6, "kind": "Theft" },
+    { "command": 38, "actionId": 255, "kind": "WeaponAttack", "sequence": 13, "damagePercent": 200, "hitAdjustment": -30 }
+  ]
+}

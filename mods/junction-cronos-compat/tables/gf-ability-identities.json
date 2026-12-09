@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "sourceKernelSha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+  "sourceInitSha256": "59e18986bb53b7bdd5617a4734019777e781bea9a0e1eac84155c2062f4bdf88",
+  "sourceMitemSha256": "031532de4a72e991caec44a67904d569e54bf8fb7a168386f3df1adf48ff99cf",
+  "rules": [
+    {
+      "sourceId": 1,
+      "canonicalId": 1
+    },
+    {
+      "sourceId": 2,
+      "canonicalId": 2
+    },
+    {
+      "sourceId": 3,
+      "canonicalId": 3
+    },
+    {
+      "sourceId": 4,
+      "canonicalId": 4
+    },
+    {
+      "sourceId": 5,
+      "canonicalId": 5
+    },
+    {
+      "sourceId": 6,
+      "canonicalId": 6
+    },
+    {
+      "sourceId": 7,
+      "canonicalId": 7
+    },
+    {
+      "sourceId": 8,
+      "canonicalId": 8
+    },
+    {
+      "sourceId": 9,
+      "canonicalId": 9
+    },
+    {
+      "sourceId": 10,
+      "canonicalId": 10
+    },
+    {
+      "sourceId": 11,
+      "canonicalId": 11
+    },
+    {
+      "sourceId": 12,
+      "canonicalId": 12
+    },
+    {
+      "sourceId": 13,
+      "canonicalId": 13
+    },
+    {
+      "sourceId": 14,
+      "canonicalId": 14
+    },
+    {
+      "sourceId": 15,
+      "canonicalId": 15
+    },
+    {
+      "sourceId": 16,
+      "canonicalId": 16
+    },
+    {
+      "sourceId": 17,
+      "canonicalId": 17
+    },
+    {
+      "sourceId": 18,
+      "canonicalId": 18
+    },
+    {
+      "sourceId": 19,
+      "canonicalId": 19
+    },
+    {
+      "sourceId": 20,
+      "canonicalId": 128,
+      "extensionId": "cronos/empty-junction-20"
+    },
+    {
+      "sourceId": 21,
+      "canonicalId": 129,
+      "extensionId": "cronos/empty-junction-21"
+    },
+    {
+      "sourceId": 22,
+      "canonicalId": 130,
+      "extensionId": "cronos/empty-junction-22"
+    },
+    {
+      "sourceId": 23,
+      "canonicalId": 131,
+      "extensionId": "cronos/empty-junction-23"
+    },
+    {
+      "sourceId": 25,
+      "canonicalId": 132,
+      "extensionId": "cronos/empty-junction-25"
+    },
+    {
+      "sourceId": 26,
+      "canonicalId": 20
+    },
+    {
+      "sourceId": 27,
+      "canonicalId": 21
+    },
+    {
+      "sourceId": 28,
+      "canonicalId": 22
+    },
+    {
+      "sourceId": 29,
+      "canonicalId": 23
+    },
+    {
+      "sourceId": 30,
+      "canonicalId": 133,
+      "extensionId": "cronos/w-item"
+    },
+    {
+      "sourceId": 31,
+      "canonicalId": 25
+    },
+    {
+      "sourceId": 32,
+      "canonicalId": 26
+    },
+    {
+      "sourceId": 33,
+      "canonicalId": 27
+    },
+    {
+      "sourceId": 34,
+      "canonicalId": 28
+    },
+    {
+      "sourceId": 35,
+      "canonicalId": 29
+    },
+    {
+      "sourceId": 36,
+      "canonicalId": 30
+    },
+    {
+      "sourceId": 37,
+      "canonicalId": 31
+    },
+    {
+      "sourceId": 38,
+      "canonicalId": 134,
+      "extensionId": "cronos/trance"
+    },
+    {
+      "sourceId": 39,
+      "canonicalId": 33
+    },
+    {
+      "sourceId": 40,
+      "canonicalId": 135,
+      "extensionId": "cronos/steal"
+    },
+    {
+      "sourceId": 41,
+      "canonicalId": 136,
+      "extensionId": "cronos/distract"
+    },
+    {
+      "sourceId": 42,
+      "canonicalId": 36
+    },
+    {
+      "sourceId": 43,
+      "canonicalId": 137,
+      "extensionId": "cronos/aura"
+    },
+    {
+      "sourceId": 44,
+      "canonicalId": 138,
+      "extensionId": "cronos/deathblow"
+    },
+    {
+      "sourceId": 45,
+      "canonicalId": 139,
+      "extensionId": "cronos/reflect-command-zero"
+    },
+    {
+      "sourceId": 46,
+      "canonicalId": 140,
+      "extensionId": "cronos/empty-command-46"
+    },
+    {
+      "sourceId": 47,
+      "canonicalId": 141,
+      "extensionId": "cronos/empty-command-47"
+    },
+    {
+      "sourceId": 48,
+      "canonicalId": 142,
+      "extensionId": "cronos/empty-command-48"
+    },
+    {
+      "sourceId": 49,
+      "canonicalId": 143,
+      "extensionId": "cronos/empty-command-49"
+    },
+    {
+      "sourceId": 50,
+      "canonicalId": 144,
+      "extensionId": "cronos/empty-command-50"
+    },
+    {
+      "sourceId": 51,
+      "canonicalId": 145,
+      "extensionId": "cronos/empty-command-51"
+    },
+    {
+      "sourceId": 52,
+      "canonicalId": 146,
+      "extensionId": "cronos/empty-command-52"
+    },
+    {
+      "sourceId": 53,
+      "canonicalId": 147,
+      "extensionId": "cronos/hp-plus-10"
+    },
+    {
+      "sourceId": 54,
+      "canonicalId": 39
+    },
+    {
+      "sourceId": 55,
+      "canonicalId": 148,
+      "extensionId": "cronos/hp-plus-30"
+    },
+    {
+      "sourceId": 56,
+      "canonicalId": 149,
+      "extensionId": "cronos/str-plus-10"
+    },
+    {
+      "sourceId": 57,
+      "canonicalId": 42
+    },
+    {
+      "sourceId": 58,
+      "canonicalId": 150,
+      "extensionId": "cronos/str-plus-30"
+    },
+    {
+      "sourceId": 59,
+      "canonicalId": 151,
+      "extensionId": "cronos/vit-plus-10"
+    },
+    {
+      "sourceId": 60,
+      "canonicalId": 45
+    },
+    {
+      "sourceId": 61,
+      "canonicalId": 152,
+      "extensionId": "cronos/vit-plus-30"
+    },
+    {
+      "sourceId": 62,
+      "canonicalId": 153,
+      "extensionId": "cronos/mag-plus-10"
+    },
+    {
+      "sourceId": 63,
+      "canonicalId": 48
+    },
+    {
+      "sourceId": 64,
+      "canonicalId": 154,
+      "extensionId": "cronos/mag-plus-30"
+    },
+    {
+      "sourceId": 65,
+      "canonicalId": 155,
+      "extensionId": "cronos/spr-plus-10"
+    },
+    {
+      "sourceId": 66,
+      "canonicalId": 51
+    },
+    {
+      "sourceId": 67,
+      "canonicalId": 156,
+      "extensionId": "cronos/spr-plus-30"
+    },
+    {
+      "sourceId": 68,
+      "canonicalId": 157,
+      "extensionId": "cronos/speed-plus-10"
+    },
+    {
+      "sourceId": 69,
+      "canonicalId": 54
+    },
+    {
+      "sourceId": 70,
+      "canonicalId": 158,
+      "extensionId": "cronos/evasion-plus-50"
+    },
+    {
+      "sourceId": 71,
+      "canonicalId": 57
+    },
+    {
+      "sourceId": 72,
+      "canonicalId": 159,
+      "extensionId": "cronos/hp-plus-50"
+    },
+    {
+      "sourceId": 73,
+      "canonicalId": 160,
+      "extensionId": "cronos/str-plus-50"
+    },
+    {
+      "sourceId": 74,
+      "canonicalId": 161,
+      "extensionId": "cronos/vit-plus-50"
+    },
+    {
+      "sourceId": 75,
+      "canonicalId": 162,
+      "extensionId": "cronos/mag-plus-50"
+    },
+    {
+      "sourceId": 76,
+      "canonicalId": 163,
+      "extensionId": "cronos/spr-plus-50"
+    },
+    {
+      "sourceId": 77,
+      "canonicalId": 55
+    },
+    {
+      "sourceId": 78,
+      "canonicalId": 164,
+      "extensionId": "cronos/luck-plus-100"
+    },
+    {
+      "sourceId": 79,
+      "canonicalId": 165,
+      "extensionId": "cronos/evasion-plus-25"
+    },
+    {
+      "sourceId": 80,
+      "canonicalId": 166,
+      "extensionId": "cronos/hit-plus-25"
+    },
+    {
+      "sourceId": 83,
+      "canonicalId": 167,
+      "extensionId": "cronos/empty-stat-83"
+    },
+    {
+      "sourceId": 84,
+      "canonicalId": 168,
+      "extensionId": "cronos/empty-stat-84"
+    },
+    {
+      "sourceId": 85,
+      "canonicalId": 169,
+      "extensionId": "cronos/empty-stat-85"
+    },
+    {
+      "sourceId": 86,
+      "canonicalId": 170,
+      "extensionId": "cronos/empty-stat-86"
+    },
+    {
+      "sourceId": 87,
+      "canonicalId": 171,
+      "extensionId": "cronos/empty-stat-87"
+    },
+    {
+      "sourceId": 88,
+      "canonicalId": 172,
+      "extensionId": "cronos/empty-stat-88"
+    },
+    {
+      "sourceId": 89,
+      "canonicalId": 173,
+      "extensionId": "cronos/empty-stat-89"
+    },
+    {
+      "sourceId": 90,
+      "canonicalId": 174,
+      "extensionId": "cronos/empty-stat-90"
+    },
+    {
+      "sourceId": 96,
+      "canonicalId": 185,
+      "extensionId": "cronos/empty-stat-96"
+    },
+    {
+      "sourceId": 99,
+      "canonicalId": 58
+    },
+    {
+      "sourceId": 100,
+      "canonicalId": 59
+    },
+    {
+      "sourceId": 101,
+      "canonicalId": 60
+    },
+    {
+      "sourceId": 102,
+      "canonicalId": 61
+    },
+    {
+      "sourceId": 103,
+      "canonicalId": 62
+    },
+    {
+      "sourceId": 104,
+      "canonicalId": 63
+    },
+    {
+      "sourceId": 105,
+      "canonicalId": 64
+    },
+    {
+      "sourceId": 106,
+      "canonicalId": 70
+    },
+    {
+      "sourceId": 107,
+      "canonicalId": 71
+    },
+    {
+      "sourceId": 108,
+      "canonicalId": 72
+    },
+    {
+      "sourceId": 109,
+      "canonicalId": 73
+    },
+    {
+      "sourceId": 110,
+      "canonicalId": 74
+    },
+    {
+      "sourceId": 111,
+      "canonicalId": 75
+    },
+    {
+      "sourceId": 112,
+      "canonicalId": 76
+    },
+    {
+      "sourceId": 113,
+      "canonicalId": 77
+    },
+    {
+      "sourceId": 114,
+      "canonicalId": 175,
+      "extensionId": "cronos/double-cut"
+    },
+    {
+      "sourceId": 118,
+      "canonicalId": 78
+    },
+    {
+      "sourceId": 119,
+      "canonicalId": 79
+    },
+    {
+      "sourceId": 120,
+      "canonicalId": 176,
+      "extensionId": "cronos/encounter-quarter"
+    },
+    {
+      "sourceId": 121,
+      "canonicalId": 177,
+      "extensionId": "cronos/encounter-half"
+    },
+    {
+      "sourceId": 122,
+      "canonicalId": 82
+    },
+    {
+      "sourceId": 126,
+      "canonicalId": 178,
+      "extensionId": "cronos/summon-magic-plus-5"
+    },
+    {
+      "sourceId": 127,
+      "canonicalId": 179,
+      "extensionId": "cronos/summon-magic-plus-15"
+    },
+    {
+      "sourceId": 128,
+      "canonicalId": 180,
+      "extensionId": "cronos/summon-magic-labeled-plus-30"
+    },
+    {
+      "sourceId": 129,
+      "canonicalId": 181,
+      "extensionId": "cronos/summon-magic-plus-50"
+    },
+    {
+      "sourceId": 130,
+      "canonicalId": 182,
+      "extensionId": "cronos/gf-hp-plus-5"
+    },
+    {
+      "sourceId": 131,
+      "canonicalId": 87
+    },
+    {
+      "sourceId": 132,
+      "canonicalId": 183,
+      "extensionId": "cronos/gf-hp-plus-15"
+    },
+    {
+      "sourceId": 133,
+      "canonicalId": 88
+    },
+    {
+      "sourceId": 134,
+      "canonicalId": 91
+    },
+    {
+      "sourceId": 141,
+      "canonicalId": 92
+    },
+    {
+      "sourceId": 142,
+      "canonicalId": 93
+    },
+    {
+      "sourceId": 143,
+      "canonicalId": 94
+    },
+    {
+      "sourceId": 144,
+      "canonicalId": 95
+    },
+    {
+      "sourceId": 145,
+      "canonicalId": 96
+    },
+    {
+      "sourceId": 146,
+      "canonicalId": 97
+    },
+    {
+      "sourceId": 147,
+      "canonicalId": 98
+    },
+    {
+      "sourceId": 148,
+      "canonicalId": 99
+    },
+    {
+      "sourceId": 149,
+      "canonicalId": 100
+    },
+    {
+      "sourceId": 150,
+      "canonicalId": 101
+    },
+    {
+      "sourceId": 151,
+      "canonicalId": 102
+    },
+    {
+      "sourceId": 152,
+      "canonicalId": 103
+    },
+    {
+      "sourceId": 153,
+      "canonicalId": 104
+    },
+    {
+      "sourceId": 154,
+      "canonicalId": 105
+    },
+    {
+      "sourceId": 155,
+      "canonicalId": 106
+    },
+    {
+      "sourceId": 156,
+      "canonicalId": 107
+    },
+    {
+      "sourceId": 157,
+      "canonicalId": 108
+    },
+    {
+      "sourceId": 158,
+      "canonicalId": 109
+    },
+    {
+      "sourceId": 159,
+      "canonicalId": 110
+    },
+    {
+      "sourceId": 160,
+      "canonicalId": 111
+    },
+    {
+      "sourceId": 161,
+      "canonicalId": 112
+    },
+    {
+      "sourceId": 162,
+      "canonicalId": 113
+    },
+    {
+      "sourceId": 163,
+      "canonicalId": 114
+    },
+    {
+      "sourceId": 164,
+      "canonicalId": 115
+    },
+    {
+      "sourceId": 165,
+      "canonicalId": 184,
+      "extensionId": "cronos/e-mag-refinement-unbound"
+    }
+  ]
+}

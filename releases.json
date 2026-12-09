@@ -24,5 +24,10 @@
     "version": "1.0.0",
     "engineVersionRange": "[0.8.16,)",
     "releaseNotes": "Adapted FFRTT opening movie and matching camera."
+  },
+  "junction-cronos-compat": {
+    "version": "1.0.1",
+    "engineVersionRange": "[0.9.39,)",
+    "releaseNotes": "Starts all Guardian Forces with the learned abilities and current learning targets from the selected Cronos 1.1 data. Requires support for paired battle AI targets used by X-ATM092."
   }
 }

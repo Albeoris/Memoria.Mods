@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "statusDuration": {
+    "speedBias": 1,
+    "multiplier": 4,
+    "enemyDurations": [
+      25,
+      40,
+      15,
+      15,
+      50,
+      35,
+      35,
+      35,
+      25,
+      50,
+      38,
+      30,
+      38,
+      44
+    ],
+    "savedStatuses": [
+      {
+        "mask": 16,
+        "partyDuration": 25,
+        "enemyDuration": 20
+      },
+      {
+        "mask": 8,
+        "partyDuration": 25,
+        "enemyDuration": 20
+      }
+    ]
+  },
+  "clearBattleExitSavedStatuses": 24
+}

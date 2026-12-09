@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "effect": 350,
+  "operation": "ice-wind-alias",
+  "sourceEffect": 173,
+  "texture": "mag172.tim",
+  "cameraProgramSha256": "2068072794cc23d340d43c0c3ae7db56c49f97e3afe4450791a646daff79598c",
+  "iceWind": {
+    "cloudTick": 2,
+    "crystalTick": 3,
+    "trailTick": 8,
+    "contactTick": 23,
+    "endTick": 38,
+    "flashRiseUntil": 8,
+    "flashFadeFrom": 30,
+    "flashStep": 384,
+    "sound": 400108,
+    "cloud": {
+      "count": 30,
+      "size": 1500,
+      "sizeRange": 800,
+      "spread": 1600,
+      "depth": 3200,
+      "speed": 40,
+      "speedRange": 40,
+      "riseRange": 1,
+      "floor": -300,
+      "sweep": 512
+    },
+    "trail": {
+      "scale": 3000,
+      "back": 3570,
+      "reach": 500,
+      "growTicks": 10
+    },
+    "crystals": {
+      "count": 5,
+      "spread": 800,
+      "spinRange": 1024,
+      "scale": 1536,
+      "scaleRange": 2560
+    },
+    "targetBone": 241,
+    "forwardOffset": 1500
+  }
+}

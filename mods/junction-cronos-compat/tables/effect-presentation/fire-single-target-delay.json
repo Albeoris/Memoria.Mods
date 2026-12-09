@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "effect": 2,
+  "operation": "single-target-particle-delay",
+  "singleTargetParticleDelay": {
+    "randomRange": 3,
+    "indexStep": 1
+  }
+}

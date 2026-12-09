@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "effect": 355,
+  "operation": "healing-program-alias",
+  "sourceEffect": 50,
+  "texture": "mag000-049.tim",
+  "cameraDurationMultiplier": 2,
+  "ringTuning": {
+    "ringScale": 6144,
+    "ringRadiusNumerator": 0,
+    "ringAngleStep": 0,
+    "ringClimbAbove": 400,
+    "ringClimbTicks": 18,
+    "ringEndTick": 22,
+    "secondaryRingTick": 6,
+    "glowTicks": 24,
+    "glowBrightness": 110,
+    "glowFade": 4,
+    "sparkleFirstTick": 4,
+    "sparkleLastTick": 20,
+    "sparkleScale": 5120,
+    "sparkleFrames": 14,
+    "sparkleSpread": 64,
+    "sparkleRiseMinimum": 24,
+    "sparkleRiseMaximum": 56,
+    "moteTicks": [
+      2,
+      6,
+      10,
+      16
+    ],
+    "moteCounts": [
+      2,
+      3,
+      3,
+      1
+    ],
+    "moteRadiusNumerator": 2,
+    "moteRadiusDenominator": 1,
+    "moteRadiusMaximum": 1400,
+    "moteDropMinimum": 44,
+    "moteDropMaximum": 48,
+    "moteRiseMinimum": 14,
+    "moteRiseMaximum": 30,
+    "glintLastTick": 17,
+    "glintTicks": [
+      15,
+      16,
+      17,
+      99
+    ],
+    "glintCounts": [
+      2,
+      2,
+      1,
+      0
+    ]
+  }
+}

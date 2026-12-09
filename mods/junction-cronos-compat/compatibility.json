@@ -1,0 +1,5649 @@
+{
+  "schemaVersion": 1,
+  "kind": "compatibility",
+  "id": "junction-cronos-compat",
+  "parent": {
+    "format": "junction",
+    "id": "260dd8f3-537a-4d34-b3d5-956cda71eac9",
+    "versionRange": "[1.1,1.1]"
+  },
+  "target": {
+    "game": "FFVIII",
+    "editions": [
+      "Classic"
+    ],
+    "languages": [
+      "en"
+    ]
+  },
+  "targetProfile": "ff8-classic-en-nv-reviewed",
+  "executableSha256": "064d466b5fe2ba901fd44abf19f37c0fd6a2db40aabd95c9e5959195b6589570",
+  "fingerprintFormat": "hext-rva-write-le-v1",
+  "requiredCapabilities": [
+    "junction-profile-admission-v1",
+    "junction-source-libraries-v1",
+    "junction-source-attribution-v1",
+    "native-battle-action-formulas-v1",
+    "native-target-missing-hp-power-v1",
+    "native-startup-slides-v1",
+    "native-innate-status-miss-feedback-v1",
+    "native-consumable-reflect-v1",
+    "native-battle-status-barriers-v1",
+    "native-entity-shatter-v1",
+    "native-summon-item-guardian-recovery-v1",
+    "native-battle-model-tables-v1",
+    "native-battle-ai-slot-pairs-v1",
+    "native-targetless-action-failure-v1",
+    "native-enemy-status-protection-v1",
+    "native-duel-sparse-links-v1",
+    "native-battle-draw-v1",
+    "native-battle-presentation-30hz-v1",
+    "native-battle-stage-motion-v1",
+    "native-battle-damage-stages-v1",
+    "native-battle-command-variants-v1",
+    "native-rear-facing-commands-v1",
+    "native-primary-damage-limit-v1",
+    "native-gameplay-rules-v1",
+    "native-status-timing-v1",
+    "native-menu-rules-v1",
+    "native-refinement-unlock-notices-v1",
+    "native-devour-rules-v1",
+    "native-guardian-boost-v1",
+    "native-battle-enemy-variants-v1",
+    "native-magazine-line-spacing-v1",
+    "native-field-script-v1",
+    "native-effect-presentation-v1",
+    "native-enemy-fixed-level-v1",
+    "native-gf-ability-identities-v1",
+    "saved-stock-identities-v1",
+    "native-tutorial-unavailability-v1",
+    "native-draw-point-data-v1",
+    "native-classic-wait-config-v1",
+    "native-gf-rules-v1",
+    "native-effect-program-alias-v1",
+    "native-healing-program-alias-v1",
+    "native-cannon-smoke-alias-v1",
+    "native-ice-wind-alias-v1",
+    "native-cinematic-program-alias-v1",
+    "native-battle-multi-item-v1",
+    "native-experience-distribution-v1",
+    "native-counted-field-items-v1",
+    "native-healing-stat-v1",
+    "native-limit-turn-policy-v1",
+    "native-card-protection-v1",
+    "native-triple-triad-turn-clock-v1",
+    "native-triple-triad-random-level-v1",
+    "native-return-damage-routing-v1",
+    "native-poison-elemental-affinity-v1",
+    "native-elemental-defense-v1"
+  ],
+  "profileAdmission": {
+    "parentArchiveSha256": "af8aa990d507091d1a008c70e4056330007dd6208226217d4ec260557b00565c",
+    "substitutedRequirements": [
+      "260dd8f3-537a-4d34-b3d5-956cda71eaca",
+      "7800ac20-964e-4549-bc75-347a4bcb865d"
+    ]
+  },
+  "sections": [
+    {
+      "id": "battle-stage-pacing-501070",
+      "writeFingerprint": "aaa549f332ccea9fd665fc29e172604047186e252767262cd3283e4f4e64ae11",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50cb5b",
+      "writeFingerprint": "02e34186b68945ab40a67be4846c95cb9746efb94d765f07d830ec93d53906f9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50cb64",
+      "writeFingerprint": "dcf6eab6d4e5c05e2b41991c2e92e5bcbc882a9c41363f4daa61ff847f3f67b0",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50cb71",
+      "writeFingerprint": "0bab2035166aef2925332bf9a21dd1cae469507da95f5623b575b94f5fbd0973",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-51a006",
+      "writeFingerprint": "59b5b8dc67717f4632ef9b5da3fab0776c288931e8cb7badfb9ed763f7968b13",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-5181a7",
+      "writeFingerprint": "b0dee73552fef5e8526b9504cf2b3d74b82a765790f9c4bc207b34953b3b146e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-51835f",
+      "writeFingerprint": "67fe0abcef36883ef1c500e73509536430b2ec5788f8c604da66ecd3c44394c2",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-518527",
+      "writeFingerprint": "35e28255ae261b6bf869cc6b2139e446d806dc8777d745be3842869b0c1600b9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-518ca8",
+      "writeFingerprint": "7f0d01a56371a410976db0465f4ef94200c6919ac4a474e8990d7cd67f66f0ff",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-518d1d",
+      "writeFingerprint": "8289fb95fe97b635617e1240c04859b2a6512d94b5653bfd2d383c88cccac755",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-518cdd",
+      "writeFingerprint": "cf8a9cf85c84be17cfad04a0adaba7aa63651c91f070f9655a30ac4e9bb496cf",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-518e56",
+      "writeFingerprint": "e893e381e9a15d1233b00244dc2258db1ae4f96e349c97171b77ce10b6c38057",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-518ebc",
+      "writeFingerprint": "d061c459bd4510861a310b1a6c3d9881191afa62d985713b6d2e5ceb1ee04609",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-518e8d",
+      "writeFingerprint": "684b741af0aeae4ef9b240da855d4ec6e1776547432b3bcb04582ad106164c9f",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-518fa5",
+      "writeFingerprint": "11acec76acf099655d7276289d3f49013ba800a90ff2e5448da80eebca5d6ce0",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-519023",
+      "writeFingerprint": "e0e6926cac434040bd7ef46c9a4cb71e37480761c05a221b53b6a63f597e1332",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-51272b",
+      "writeFingerprint": "3485f740932ab3fa25789988c19190536717ed30cb4a299d17019a7891154b23",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-5127a0",
+      "writeFingerprint": "a36cf2f65f942366e643e6676d51c2697b4706a1f7f83f89e9707ab756ae1733",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-512760",
+      "writeFingerprint": "957ddb6fbb4618d1f18ad93a04910d2ebfdc6cad8db82c099549a109eae33117",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-5128e9",
+      "writeFingerprint": "b12f09fd6453ca3a4609daf1424cc512fa0ddb6d1f7651dfb468307301274481",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-51294e",
+      "writeFingerprint": "2a301232a6594c2ebeff587dfc37a123f5b4cd47364be3c599b18f8511ee2f1a",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-51291f",
+      "writeFingerprint": "1eb525247319b1d3f3dd4b98faf5805c281a8ef03b36b46558f90d698b1d5f45",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-512a15",
+      "writeFingerprint": "b9d70d58558124cb495741f83791cedb5c2a078d18cea09f810b43569922e99b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-512a93",
+      "writeFingerprint": "0bebe6482329b22d60899df97f3d9f2e493774dff204e7ae4ab5dfc8c615ac02",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50e088",
+      "writeFingerprint": "9b85f59c420ad52258e8fb640c9a039baf5f11abae6845e501628f06cc925c04",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50e319",
+      "writeFingerprint": "f51d1d3cb0b330ca29eeb1dac5e1b05c482c873d759e6265120185b47d497935",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50e348",
+      "writeFingerprint": "0de754503c753fc1d3a39368960375048311fac68ab810e08f4a1d4f7853b73c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50e183",
+      "writeFingerprint": "05fc13376d1e08e3801439b9bc785a8c0dea3ad161ab13eb4ea870a5fc2d20f0",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50e295",
+      "writeFingerprint": "22c6b1091088392e1cc4028c9eca54189706fc93b0e6f853a031657b49539724",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50e1f5",
+      "writeFingerprint": "edaf2fedf141032abc08b9bf4f13d7821f5ba74741ab1f464d5daed9610947d6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50e1fa",
+      "writeFingerprint": "84973f5364270d03d96c9bba170f3e04d92386f0f37cf5b6be12e30ce79101e9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50e22a",
+      "writeFingerprint": "b6e77cea35ddb90a7d687bb094522a9f03b3d7eb6f2427e5acefd80c3a81bc75",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50e244",
+      "writeFingerprint": "a70d53293cf2bf12449eace79fc2ec6cd126f7696a04f9756321b1a6b1adb0c8",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-50e2aa",
+      "writeFingerprint": "385eb4aeaef63169770a5599051e2a854bc88167bec59680954f480f96069798",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-515805",
+      "writeFingerprint": "374974f6ce1317b698e27bb6d2f8ee28fa525a94dc2a9e6c0f1e6c9aa69fd95a",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-515765",
+      "writeFingerprint": "d55782cb9a0552e0c3e03dd55ecaa153971823ab6b8656514b343709ac22f0e1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-51576a",
+      "writeFingerprint": "e74d2ecc31f002632cb1a8e546457d99f9df751ffd8cd9f966eb34aae481f101",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-51579a",
+      "writeFingerprint": "585ab42802cbd5f4aae39cf74333f6acfeefec67e6f08714645ef95536f8e73a",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-5157b4",
+      "writeFingerprint": "fd13c05bbec1d24626448292d5e4a2a3abfb241f188d0f1738ef1b4d3eee9c2b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-stage-pacing-51581a",
+      "writeFingerprint": "87b037a6d056fe24072cb936a586b7eddbccd3eafea89b2799418075c9c498f5",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-draw-slot-resistance",
+      "writeFingerprint": "a263730a9b85440a2a50f965f798e89b419dcbbe56ca1057c759534eac846752",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "gunblade-vitality-base",
+      "writeFingerprint": "03e453db906ad9dc72042bdc168e8e84940e26eb2443ae10fc1425abedc8e7d4",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "physical-vitality-base",
+      "writeFingerprint": "6e9df0f8e9494bad3e0ebf4a0fe4c0c8fa90db9ca0b8ed1629612d72b2a0d2b6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "physical-hit-critical-vitality-base",
+      "writeFingerprint": "88c57b87fbce2da5627976b3fd90a8b4b2f306dc1a50d72981c07b79be124cb7",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "magic-spirit-base",
+      "writeFingerprint": "127edca595f64c4f476177af9ee3dcf94bb7793ea2346001de063516ff3f2456",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "magic-caster-stat",
+      "writeFingerprint": "ec8908ded618aa59aa4cc5d2c5aee428927c7bbb9b74992f058af0e4003ee9eb",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "enemy-magic-half-damage",
+      "writeFingerprint": "13e50693cd45aa42b663312198d3e40036e97f0e779284f7d54b61a5f8c240ba",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-01",
+      "writeFingerprint": "d1fe1e4f7f1971e41bc337761537b2fe3e2c3f2932a91f15b67ef5b1b40a0e5a",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-02",
+      "writeFingerprint": "27552aa5a90b3bbafa9d4a7aa347a1ec0b0a22a213133e6ef84ca8c09e0b105d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-03",
+      "writeFingerprint": "e2f9c2972bcacabac084dc9480080c0c3bb6b22ce3577035ac947ec0b35d10bb",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-04",
+      "writeFingerprint": "d16257dc061fa003b067830b94927a987e1ae40c48f30e0fc8b3b21893d3dd64",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-05",
+      "writeFingerprint": "d8918bb5680210624bd3b1468c7295e870681853de7da75d8c27c93e07709add",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-06",
+      "writeFingerprint": "3e4d699244be4b54a6916a8345a35490cfa89ec85cb946f8c67096388441ca55",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-07",
+      "writeFingerprint": "7b3adad88da898614c95e34abb614968ea62653353d67e23ce5c16f153814bbe",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-08",
+      "writeFingerprint": "e9c60ed81513cc647761b124a1d8d9a418a9f6faf31e5671ba39816611e6eb4a",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-09",
+      "writeFingerprint": "3760b42435fcd07d8237817bc802632ebfa53b78abe7e92258d594369d043518",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-10",
+      "writeFingerprint": "c0c3470a85cbcad4e8760445a67dee8ef9aab96fb313ac01add1f39e8f267a89",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-11",
+      "writeFingerprint": "f106cef7199695f816e089f8103da338a3999632e7f5b8c0810256534be7060d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-12",
+      "writeFingerprint": "2f4b9fe5d5524bda65eeda0ec539b82c23edd704830a24bdac48e743df2d6374",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-13",
+      "writeFingerprint": "5697cd95d49e30b62ae619038d520ea4b1e21e873ba737f3e6d6a7e2332476ec",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-14",
+      "writeFingerprint": "654947075fa2378094d28a6be8f1d256ca9f528a23aebee02522b25b92364b6b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-15",
+      "writeFingerprint": "3d72f6aa172eb5327d7f724d171e6a2a37f02ac2ffcc78d747f20402e7673795",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-16",
+      "writeFingerprint": "ba11227c58b6ff1623a05602a1accf20faac198cf51d29ff69054fce5fe049d9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-17",
+      "writeFingerprint": "a63afc85ad46d89b4472ba955f7ca37e4058536b55f813c5d510f1d775a29171",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-18",
+      "writeFingerprint": "6cadffb6764658c0bd7fbd78b7ac9476a9fec79fe7dc332a2f1fa818663d5f8b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-19",
+      "writeFingerprint": "a1c61d181d68039c48cf0e3478ca6284f5456970cd5b92a70e0f23d37340dcb2",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-20",
+      "writeFingerprint": "17f1424fb2219847ae3eb7bf9f3dba5da5aa7b3890e5495386521464f3ab4a42",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-21",
+      "writeFingerprint": "ab996591cff985a65a9a1cd027e910f5fe47c494d317823481317d5906ff2f9d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-22",
+      "writeFingerprint": "93da2871f3ab0449577fdb5734b1a0044b9789613ae098edeafaa7012300492c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-23",
+      "writeFingerprint": "a814feb213ffe14944845d7e49672ae98f9f1585222ea3ff2835481f9ecfa45b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-24",
+      "writeFingerprint": "a931f0f705cb89789b2b655144a90e117b1586ec54cb9b510b7f90ce322b088f",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-25",
+      "writeFingerprint": "ee726d143c02ad2d4438f7d28b7975286fda2120354e5ad6826d3c9865e133b1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-26",
+      "writeFingerprint": "d250803bfd599df30a36d97f7cf090d24a8cf0bc27de1c2a03abaf58d589941b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-27",
+      "writeFingerprint": "9e78a933da2ab436621abdff892bcea672ce294212a15bca56524841aeae2220",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-28",
+      "writeFingerprint": "7fe816be4538486918ac8046b9d3340f08ebb9b49710feaf6ff10469a319677b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-29",
+      "writeFingerprint": "58635d6d04b5301d7f8cd356ef6119a67cfed35f69d69cb5fd9dd2d1746ee815",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-30",
+      "writeFingerprint": "21f173070d398e6f8693c81f5b5e36a9901f069004e7cfcc4451e3f2cef3c92d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-31",
+      "writeFingerprint": "48f7323781a273f935f6c48f4a6d19dfdb149321c63bc4a8b3bf8adef111a42e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-32",
+      "writeFingerprint": "651612280b910374ac170d770a2308a233570caddfbe6121e851288d3ed9bc83",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-33",
+      "writeFingerprint": "d98d8fa91d9cda555bf72daec65b2fdbacda4d0d2a83a34db61fe71e6daa6725",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "element-defense-average-member-34",
+      "writeFingerprint": "b006f60c1bcd8963d7fb4d926b36da7f9c015a22b91d455fdf2eacfad0fe55b6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-01",
+      "writeFingerprint": "92699e0fc208ab3ffa9a0f129e95fbda898066f56aadca4888e82824429b7575",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-02",
+      "writeFingerprint": "44279338d0fe4d2bb0a4394a65f41a1fd8d360696a20b19f73e80ab0f3c8acdf",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-03",
+      "writeFingerprint": "5a290786fa4a499384ca02df810b93a3cc11120ff1ea13c0cd76889ce8bd578c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-04",
+      "writeFingerprint": "bffb4845e668e35bf43e1f0cb1c619afa3548ce932119cc7e011b45cbe7c8972",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-05",
+      "writeFingerprint": "1f5365e929bc05d4ba4e4138c3ac8fd12c814c80b677bb60a897c80765c151df",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-06",
+      "writeFingerprint": "37425524a3d43fdb0e99aa04bf03db0ffab48fd56e768c97a40d09b0a35f188e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-07",
+      "writeFingerprint": "772248d8090beca3fbd854000a9ff095b1799b4f50f8bdd1ff14bdce0d5ce3f3",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-08",
+      "writeFingerprint": "825eb9cab6d59a56735529b4e92904e4ba7ef3b179ac18add271cd15ebc33def",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-09",
+      "writeFingerprint": "5412bc17c6db612ccc7b148d07996c44b2e5a7f51d9c43fd9483d2135811ce8b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-10",
+      "writeFingerprint": "d28514a6ee163f12aa9132e985c3d0f29a4ac0dbff369c48ebada3e5c2e9bc39",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-11",
+      "writeFingerprint": "919093a1ba6887d34979e9b1602f86ed7b8e2864c08809ab5b712708f40ba354",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "duel-finisher-member-12",
+      "writeFingerprint": "3c4047b62d313b49ab39b404e9f6eec90cb055c52daa9eb93dfeff43315a8176",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-01",
+      "writeFingerprint": "e38042f164cbb10ba186d2fa61a3f98f4dbc44a6246fb898fa9b5ea41f9c484d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-02",
+      "writeFingerprint": "f313ee46e1e0d8727d6dfff0d6cec24edcf43f5fd8e1b42e9705c034dbe68093",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-03",
+      "writeFingerprint": "9f400a4e1776f54e4388c1c27bc0af4917f6a18665d7b6f39be7b703c92b137a",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-04",
+      "writeFingerprint": "fb67d25441a617e7417715982913a6f850a0cc917c06043b3abe58c4085f7240",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-05",
+      "writeFingerprint": "9419149d3b10abec191b7103ba3f64c8eb83593c2e031f3ba4884eaece512fae",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-06",
+      "writeFingerprint": "49949312dfaec9061f3ed34a4da81db832534ddb6a4e1a3d9ef1f9a5838e3cb5",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-07",
+      "writeFingerprint": "0ac3d01edee366a0cf4fc0ff9c42e6e1a22cb63bcb39f93225d5cea8136823c6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-08",
+      "writeFingerprint": "f173ee593f3c335140a7692c9addb326e16be162c5601a7fe877a8f05baaa7f3",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-09",
+      "writeFingerprint": "520b2ca4bb3f5d33ea5887de2407c732d2e052fcaffc6d112896ab682cbcb702",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-10",
+      "writeFingerprint": "de0c654304596e9edb28de79fbf274b1f72f73dd5997898e7083e1db4dbb8456",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-11",
+      "writeFingerprint": "2fb2f018a57f4047ea3e6e76ff2c759fd093ca7af4b83c9c7a44f54cfdff8343",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-12",
+      "writeFingerprint": "428d428883541a6e86a8190b54a8ec93d366819f0718e29f6ae56fc31b285843",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-13",
+      "writeFingerprint": "19d6dfd200587e831a739c8dfdbad55c4dbeee7af82dfcccdd410e0c10319571",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-14",
+      "writeFingerprint": "e0548cea61ae70f31a43bb73cfdc5e273795031aaf819421642ec8b4ce01dbdd",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-15",
+      "writeFingerprint": "8b201d5541bcda84adf64f2b2e9d349c603b2f64da72a8b27d502fbb2482b0b6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-16",
+      "writeFingerprint": "5a963c299071f6ca7686367505ced6f7d3c28e1683a30f1076467f2546cebb53",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-17",
+      "writeFingerprint": "e2b412bad451d09ee6ffa5856ff1c6c2f4b8c0b779b5e858186800cfed6803b9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-18",
+      "writeFingerprint": "41f4eca27b1dafa0a4c43e52ffe03a853f2420902e42e519f7876118fca65693",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-19",
+      "writeFingerprint": "6f229de48989a4ef71b73e937eeba10cecf8b0351b461b302a120cbc8d4f5208",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-20",
+      "writeFingerprint": "1c53bdae7401a70a5b50d07040c509132c98cae983bc2bd82aa75d8eb55baa6d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-21",
+      "writeFingerprint": "63e7caaa275054cf0a4c27dc9c19b3c6eb070a54cc31941b5a0ebb0576898932",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-22",
+      "writeFingerprint": "79ce2ce6b2ecefc345ee39510b0760115d3e3df038725bb97086d3c7ae59b9e5",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-23",
+      "writeFingerprint": "4848a17e2fd6df21baf5907a767d7ae32ff5e0653c13e70f3028773edf4d5d23",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-24",
+      "writeFingerprint": "38d0e0efdfa97c4c00c6e87c34a9db2fbb6ce6cea3bb3ea573b3e98d6a40879b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-25",
+      "writeFingerprint": "0934a5bd7fc5536ea778697cf94f1dbe29b22cbcce513d5233b2ed5197c193a3",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-26",
+      "writeFingerprint": "bc400320e8abaf15313cd66c04f51cca472bb45360fd7381e2550d259817620c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-27",
+      "writeFingerprint": "3ca1cd44042ed4ea4195a810a93ab184004044f934d252f75bede9141e866780",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-28",
+      "writeFingerprint": "f32def0985992330ccee3b9e6edeefc6fe1630e93d1925acfa631d78ed46f547",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-29",
+      "writeFingerprint": "98892f3b59f194670cc65a48ca3b2da82b19ead92193f9443e96dbb9a7b27627",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-30",
+      "writeFingerprint": "6d0a917cec8805d0afe3ad1a9fc234dd256dafe6f8523d3f153fedd03c9ed3ec",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-31",
+      "writeFingerprint": "87774a6e42e87a35cd869ec9ce0fdec58a04692b940ddcd72cb0abd566c88c39",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-32",
+      "writeFingerprint": "0b2165bc5c770eb40eedb2a8d8d41b0cd69e5051e450ec8ed1708d7dff8400cd",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-33",
+      "writeFingerprint": "c30c918e458c184103a92c7c4ce0b62314142b1fd6d5b7dc434dab629737120c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-34",
+      "writeFingerprint": "3af404e1135e81462a424554203d679606a4c1c91a227cbc1f9db495ed6ba17e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-35",
+      "writeFingerprint": "9868d58b675b678d782f5fcac4c6d9060bb53e60db08b24c7a0790b6a30a6260",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-36",
+      "writeFingerprint": "745a31c33ba15488defd8cc52b0bd088697c45cb732f87bc13b3fe3d3e2d8e61",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-37",
+      "writeFingerprint": "07701e8f974d45f90f65c695202ea15f2c50f5cce9a83be895112fd18b07fbce",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-38",
+      "writeFingerprint": "7b848aeeea56bec0e416fcca6708330e7e5690078d98a6f26e224769306f9c26",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-39",
+      "writeFingerprint": "505c04f727b18048d28e105a321ae6664e22802b2a9af0f9220f1ab549990bd4",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-40",
+      "writeFingerprint": "b69846ca02bd4cc548ccb2c5e2ce6c3ff0211e9e271778034cf18020607a9bb1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-41",
+      "writeFingerprint": "d8ef07e7e04a9c45e5a0ac51c2ca1d4e6c1adfac82fb9941dc501961b4f6d163",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-42",
+      "writeFingerprint": "4978677fe2c4aecda53706e4cb63f9ca092f47fb1637dca876316df19d50a8cd",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-43",
+      "writeFingerprint": "7dfea3b49a054bde3806d9953dfb909b3e94961f3d3ffbf8f5603a13e70ee91b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-44",
+      "writeFingerprint": "75727eba7c00568983dc5220b78eb9024be993aad980b10d11e43008396ef001",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "escape-health-member-45",
+      "writeFingerprint": "bb54a80014096756d06498e51e8c27c3ab57b570d14277d007fcea38f84979c9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ai-add-random-member-01",
+      "writeFingerprint": "e1988230765f41494bbd4de7d480dcc41592da2a8f099f91677af9e5a2ad2978",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ai-add-random-member-02",
+      "writeFingerprint": "101f6860c29a60cb9aa399c4fa2acddf4a157983f28af77d39901d5a36072562",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ai-add-random-member-03",
+      "writeFingerprint": "7698d3abbb5575c91f60b427223d5534951da11f9702e23a6ec69bf7ff29b088",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ai-add-random-member-04",
+      "writeFingerprint": "ce625b22743a7d45f591e45618e4567a173a274fc27831f7eb283bcc203cebcd",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ai-add-random-member-05",
+      "writeFingerprint": "6bcd02da22a6ef8bd481c9ecca681d86bf9bf21fdc3be4128783cb4613291efb",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ai-add-random-member-06",
+      "writeFingerprint": "736133cecc63d1ce134297ea08d341510bac7eb15a1a1dfa77c20999b95d11f0",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-01",
+      "writeFingerprint": "5d78be785acf23fd4070cf33d6b1d6d798c08e61da60beeee4e06a3b87a2bb0d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-02",
+      "writeFingerprint": "03d57ae4c2f246d4e7bd20ba9be10156b8aa9ebb442441b2e0b826623ac23dbc",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-03",
+      "writeFingerprint": "99741b062303e2f88f0ad6e17ef694dff4c17b9b1fa6c43d6f76a6568f05af24",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-04",
+      "writeFingerprint": "68ca0e25c7466120f36f95e8983e6d12c49297a6a736c6cd0b063f8b5baad804",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-05",
+      "writeFingerprint": "e093dd46b518e9d57ccd321216339060e24c1f06daaa17a982cc1ff102d6ced1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-06",
+      "writeFingerprint": "8d8d2c3966d1ff639544d5f5af483f61c8667f8bb0ce1695e8403d12e15062c4",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-07",
+      "writeFingerprint": "37c5db96bad6aa3fb5f6b595ea9daf4953eecd9313fae91f54c2f4adffe73bf8",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-08",
+      "writeFingerprint": "60bbfcc120e8e3f17ee957ed2606721ec7a4628e5ebe6b7a393398b520f1222d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-09",
+      "writeFingerprint": "2b01ca24ce7ff85d2608361ee1f3eea9eec2f3b39a33351f60cdd9a760c0dd10",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-10",
+      "writeFingerprint": "0a725c5e9d421daa82e0e9457ac697e681fd32d12832453db47bd4ec2a905cc9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-11",
+      "writeFingerprint": "04243a1e3beec925c9a4c2b71f9cad0f97bfc0f8de9b265a76943228c6328a6e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-12",
+      "writeFingerprint": "0d623593335022832600ea075d1eeb2c6dd761520eee27033d1efc09f6c7505e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-13",
+      "writeFingerprint": "50cf2d69ee8029febe1e4164ff5d38116348f0c731203c5bbd3725129a9edfa3",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-14",
+      "writeFingerprint": "98746597cffd9c8161e0b86cee3c75608f35a2696e76d68f81068f7ef67accbc",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-15",
+      "writeFingerprint": "4f467229ea257f76b3bcbce1f175dff712b0cdcde6f9a926f2431620433f912d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-16",
+      "writeFingerprint": "aa3e8b370a5ac3a76ecafb8bbe92537c56e0236dae43c36a034408c63c498288",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-17",
+      "writeFingerprint": "64b13df8f9c49b0c53783b5dea08363dc893316070f0965f687e89603a08f8da",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-18",
+      "writeFingerprint": "6cce7442554991de1ff79ad254f1c527d5eb08bcea277e8121674c53cc52defc",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-19",
+      "writeFingerprint": "f0f8940a1bd1428d386fa4fade080414b4d9b429962a026dabd2a5c363d60bd3",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-20",
+      "writeFingerprint": "f8e3884ea3b1bc713339e75afd0f096afbd1bee5b531aa1d8e8231ab06e91c19",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-21",
+      "writeFingerprint": "9431b98bf2ab151c857f34af229c01eb013f0a1bade82f30a84a0e7bd8fde07a",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-22",
+      "writeFingerprint": "6830bdd0b872d7125394d95af3804e3d7d2e06155fba36f166d5eb8db4b80fa9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-23",
+      "writeFingerprint": "6f9f9f92aa33048fdf8f7c217106fb2d6cd3cd14517565f30efaf408386c46d3",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-24",
+      "writeFingerprint": "46024ef93e6459e8f1d2835f9e254c98d20f8547f394ee7e0bc91fc3dc0755bd",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-25",
+      "writeFingerprint": "5ac7d8188831a3f6539b1e0e14fa1ea2d409342689704d1e86f8f82bbaf0454e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-26",
+      "writeFingerprint": "edf8ef0424e0774858b3aa5b5b4b1a99cfcc06f6bca81dbeee09494413738780",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-27",
+      "writeFingerprint": "d36462d75f6789ebf07882ac71e441de17d4880368b90e06a824b33b165f6686",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-28",
+      "writeFingerprint": "d8b7a062cbe870e4a90371c32b0ac4eee98a54f5f0f847b6d5b9f3af22d6b1e9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-29",
+      "writeFingerprint": "549edb0b59fa8044fd08f07c60f6270c42b96d8c863bd41b8293de7d765768bf",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-30",
+      "writeFingerprint": "8599de507392f9d403d48be3639a8f29fe3bf514b57841cedd95189ba2504f72",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-31",
+      "writeFingerprint": "a81922c1d60e20988044ff7d342fed4f3c68f2931ee3ae0bba026eb24ebba751",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-32",
+      "writeFingerprint": "273d316140a6780113f833ab9a2dd498dfb9097761b3966da27808679a825d48",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-33",
+      "writeFingerprint": "f306bd6404f8e9e904413c692967d2d61d51bd531f09e8b1c1f0cff270d58cf9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-34",
+      "writeFingerprint": "41c60322f42efc27a8e6f55ddc7b64fe6ff3c46f3c4dff1d4e7b0ad1ac9f822b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-35",
+      "writeFingerprint": "4bada6c83b3f21268fe2dd3e249b949b8848de26a6a3687b63b7dd4cb91e6289",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-36",
+      "writeFingerprint": "f12d61c3de41d7a7d0fb24398e85cf273aa6037808f5bfcb6f446320bc0ee7b6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-37",
+      "writeFingerprint": "dbda27378bbca5b7cb53a42b3aaffaa34c033fcb96cb2a19d5cabc4d209ed937",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-38",
+      "writeFingerprint": "684c1b5d7414569421095c3ab1004019b2713a6fc293126a2b5eb8767d4fbbc3",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-39",
+      "writeFingerprint": "c47ec68458e132e8c58cc991f54b7c87bb71c758df7c58a9f62497b2c6ff0198",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-40",
+      "writeFingerprint": "b3d68e9d68cbcfd1d68cf2263e07c1c8dd45b164d1dc3b22c23367c82c741473",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-41",
+      "writeFingerprint": "7886ad7d4b374598091527a2c8a6270d3463402bd3313b19f534dcd4c03c8394",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-42",
+      "writeFingerprint": "8760a34e27c79a1c850c77b9c7ad0d832409f25e0677fb0b334d8f4da227178e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-43",
+      "writeFingerprint": "236e34959187b070d03acc4fa3c9c1d6d2a0e1985a23b5b5fcab6ec962041f56",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-44",
+      "writeFingerprint": "c5ee0ff496bd329fff18889612f15d62dbcd9267b12e0b8e58b818afb3f48da4",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-45",
+      "writeFingerprint": "07526ffbd4a30af72c73dc31904ac8ed311107a747dd529311eba9f3058593de",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-46",
+      "writeFingerprint": "9e81e4cecce93a18b4a7eb297bb74af55191f409b6dc66af05fb3e337deb17a4",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-47",
+      "writeFingerprint": "5b85261f517140b94e1dd954da267d21095219f8ec0b246c101f25def67b6dfc",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-48",
+      "writeFingerprint": "660894a351efa8b52617142b818badb5712a627a5b4af15ca895949f0a918d59",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-49",
+      "writeFingerprint": "38262eeded512a56565789db044e8cf61ea89cf781513c6cc8f949e9eb85e4ce",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-50",
+      "writeFingerprint": "d98deef06c382bd7e9a00a2e02aac7afd60b9f4fa90ba59ff36cf71d3a0f6176",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-51",
+      "writeFingerprint": "b201189f84922962e21b9aab0a08685e81d49cc68217b9308d761cb4dd23d494",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-52",
+      "writeFingerprint": "6c98b1329c4ba36600efaeed0e9ee7eec52b4daa9422340cff4c7606b73ed001",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-53",
+      "writeFingerprint": "baf398ddec85992540fdc56a2756042b4025cf6e3e5bc91c4dd2e14e4344ef35",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-54",
+      "writeFingerprint": "bfe287cfa82f2c1354fccc00e5c962daae8b81505dfa1c3d89f680376286ff7e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-55",
+      "writeFingerprint": "2da310d34366b950e4bd7d0b47d27b6d227e2f30463e2a6a110e6feee1d9f1a1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-56",
+      "writeFingerprint": "0059d6a2265a847ebeedb04120bca9fdbf154c44d7f0170b8e8b8e9d21ece9c1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-57",
+      "writeFingerprint": "63ecd3322e271e5ed49a21903e6f7cc803e2dea0ae1da3ee64233d836c0babc0",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-58",
+      "writeFingerprint": "c847b8c42b98596b8b58b6da29192e32a8305d07096e67fd87053a5f3881ae4f",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-59",
+      "writeFingerprint": "821e432f9cfb9a8db4b873fefa196a8ce32165909366ff4a76610c3dd58fffe2",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-60",
+      "writeFingerprint": "da848053c3369db363eec9fa7a47daf742b9926764490091387cc5029a8d9d17",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-61",
+      "writeFingerprint": "9acbb05de46c33a0915ff87baba054840508049c2e15acd3f1e556da67dea415",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-62",
+      "writeFingerprint": "49378cbe98cb99e1e3dbd74af9ad7039d31bd6ab4f12c6e1497214a070a9d95e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-duration-member-63",
+      "writeFingerprint": "fdfd346dca34f4981a33ac79ea357e64c7ccced8ec49bd2404e8eeb4148f5596",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-01",
+      "writeFingerprint": "5e652355c99ad941df1ec50ba4df403945b58d5383b0312c995e32c95c61a655",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-02",
+      "writeFingerprint": "27224f2842f4c180a218d7c8cf0e162c4b5ec0f02ce11a6f28898cfb0a0b670e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-03",
+      "writeFingerprint": "ab0efbbc1e6d49009af451bfe28f0663d9e98bf615cd28e713c857579f87e863",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-04",
+      "writeFingerprint": "cd4bc52d325bc606d50c102504537b91778159886f1fd7a2b96e3110955fdd85",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-05",
+      "writeFingerprint": "12e6cb585a7d859a52d258d89bc429f31d68f839552abf2c1a464b0f95d8c3d4",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-06",
+      "writeFingerprint": "24900602a4ad068cd2fc100fb493509427d43850f78b8f8a2eeef41bd74168ff",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-07",
+      "writeFingerprint": "b8984b7bce8df01f02de3e7c32f479ad1293692893f0f1cdec17a6f419328e82",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-08",
+      "writeFingerprint": "901c932bcb959a538a8380c2201c81bfa189578a616021d9645d7549060bd07b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-09",
+      "writeFingerprint": "6337ddea5f39e494b854c4dfa5aa822d2326b6fb23eae2b694c1b5e3503f34dd",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-10",
+      "writeFingerprint": "aa006b6c3ad820230dbdebbe5a713bba2c83c80e290efcdfdc104b05eaafb4e1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-11",
+      "writeFingerprint": "5c55db9b62f8e7e1719ca17a54091a3ac3709f8d31a10a509e4a23806b586e83",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-12",
+      "writeFingerprint": "5f1635a3156d5a85b913e1e8448b0b941e856566d9de02ed50a549dd11a0772a",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-13",
+      "writeFingerprint": "e901db12eb15379969c4f51bbb703582acf228984b2d84971c156080f9fa58fc",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-14",
+      "writeFingerprint": "8a215a622f21f79d7c7cb88d9be5c81b3362fb7e00c3afde66bc04597311ccfe",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-15",
+      "writeFingerprint": "c8fc8711336a22966e0405333a185fc2c6941af1e591e38a3d37748cab19a23b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-16",
+      "writeFingerprint": "6f0a5deb487033ddaaa9407c567079491e657e063e191e98494d0eb500dbf9db",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-17",
+      "writeFingerprint": "70ea4158220a529ec3bdfbca8c2c1fa4b6ca466f2eb12bca9cd140bc74872720",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-18",
+      "writeFingerprint": "4fa2417c77912767ce569ed4ee4306718f0767a76f072094c7ef7050674e3d72",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-19",
+      "writeFingerprint": "7ef1941b5162ca3e86dedbdd10ea188196ea60ff9a1e235b26ae3e8dab7f28b6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-20",
+      "writeFingerprint": "c7c43c1320260a53b89780883ff7999b0ad2fb9bbdba6d6744176421d1a90cc8",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-21",
+      "writeFingerprint": "89ab50226d551bedba723b80b8fb79e882b21493e6188d5cd85291e89e116af1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-22",
+      "writeFingerprint": "4fd2d89b1c4173de0c72e5d90117ce33ba1cbce1599e06470605b86cf234c94f",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-23",
+      "writeFingerprint": "80514cb62525706316391262cfa86f9006a47423a528483795a859b5756c903e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-24",
+      "writeFingerprint": "6cbc81d39178d33136472281c57a4011fad910b3c8140f8d242d365dbbc8a6d0",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-25",
+      "writeFingerprint": "f47b45731c927f6f42d2986cffda48843d4e34c68831c890e14310144b5c1c97",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-26",
+      "writeFingerprint": "8c281485f8f8cca6bcc5b0c9f958a226861f8e9d48aaf27e1bab4740ab52e786",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-27",
+      "writeFingerprint": "f7712ba7f26e9c2ffbf1fb145daeea75a08e4b2ef267c4218a1d8c7074699f93",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-28",
+      "writeFingerprint": "fd9faa7b9f0f9653f83e024e56d5e79b293b20bd0664f0efff346fddbfec30e1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-29",
+      "writeFingerprint": "812c981bdb156692fa62adb048e9879a476ae72eec17a3140172769a3ff095bf",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-30",
+      "writeFingerprint": "78bd9abdd7037cf7910024f7d8bc4e4b03cfd359058fe190bada3c082d2fae24",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-31",
+      "writeFingerprint": "5a28824cd7342382102da0a96ea21f9720edb6e5a9d2db6bebeeb3268114ccad",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-32",
+      "writeFingerprint": "7912fa0ce8dd248f2e8dc43c2d6c9b28bfa2cc335072d08cdce2529c9400eb66",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-33",
+      "writeFingerprint": "21927ff95c01acc717effe30e1a2f380b9d4022aa709963e3b7fc1fc3b7a6473",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-34",
+      "writeFingerprint": "299532104add40f5741803e69904713a221d3a34392b8f82a5d5cd7efd174b2c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-35",
+      "writeFingerprint": "67325aad7788ac9e84d348338ec2750c3f9b3c9a076bffd6305fc9985479bb3f",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-36",
+      "writeFingerprint": "79de0b1ed8bf0405f409ee3c1742fcc28b249eff166f5f5ec402f378bd4f8c7d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "battle-wait-member-37",
+      "writeFingerprint": "3a0af02a181b681e1781f3120116cd65ab74e2acf7d49ad89398257361c9956f",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "seed-rank-visibility-member-01",
+      "writeFingerprint": "9d5cfb52cfd948e9a7c057f7e096da0bd72cec1290c729e222bbcefae2af6560",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "seed-rank-visibility-member-02",
+      "writeFingerprint": "8ca4a1cdb4cccbc093b1de2cc6fd1a480210285e3414f8874451530b40c6bab1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "seed-rank-visibility-member-03",
+      "writeFingerprint": "ff035296183cc40269bfca674e0e0e75102a0b88a1ce7962bac4181962e875b9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "seed-rank-visibility-member-04",
+      "writeFingerprint": "c6df18d093a5c7f1c4b319132de321948877fc2a155d6c0870e0af95f59642ea",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "junk-shop-initial-affordability",
+      "writeFingerprint": "44637c1ba340fb61aad2a42c708059ffe2ae3f5ad9809a62c906990d3ca2d64c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "junk-shop-list-affordability",
+      "writeFingerprint": "55928b707ab0b61e58590263d5869338441fa285a41f93d432331f45c46ddbdb",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "junk-shop-purchase-affordability",
+      "writeFingerprint": "0890d687acf45f6980026795572fd39e93726d56dd2e6af7ededc571685f3273",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "junk-shop-payment",
+      "writeFingerprint": "169ac968b7c5e08c99c7fe8bf333ca0c25f3a4b85e528b26c40a1ef91d74e2ed",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "junk-shop-display",
+      "writeFingerprint": "e01fd0a5d7ebc0e3eebd263a962951137905a5c8c23cc587717e2044ae6cbad0",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "fire-single-target-delay",
+      "writeFingerprint": "c569e8534c70b9a5be5678c178642e599f0eee143beff560297f587777d217d5",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-magic-contact-hook",
+      "writeFingerprint": "de089e3979a6c0b5ee8a72b0ff3f3d2dc802c7fc6fb6ae76ec9b6def23019139",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-physical-contact-hook",
+      "writeFingerprint": "c6777165f57dc97e81afafa6ff30b4499ac38cdb850ec9f9e6f5860a977a17a4",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-devour-miss-hook",
+      "writeFingerprint": "f9bda2f1cf3a40b1ee37d1f99a81350e22f96179859cbba41c5c57da5673cae6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-battle-status-names-low",
+      "writeFingerprint": "c2eb0b0c83d7da6921d36f0e29a5b9ccaa0c6e65ce6033ba14564070482378ea",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-battle-status-names-middle",
+      "writeFingerprint": "0aabc44d9f8da39ed59d21aaba34138f9bb4bdf0d99e045f91f0d3a670a87750",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-battle-status-names-high",
+      "writeFingerprint": "ec0140d03b7a9052ccc948d6d86c69d4ba59d35ea65700b2f3528d83987d55b8",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-vit-zero-name",
+      "writeFingerprint": "f87bfb4648d252fb4b354b2ab4c2d99e90d0e35b928d139a5d149de5cf1d9917",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-94",
+      "writeFingerprint": "01cb729156b106ab478c80a6716ef4145b884ec179a36737e0d001becc4739b5",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-96",
+      "writeFingerprint": "b970ce9db1c4ee5d352b0530fc1a8c999287a4d8217c703499951e311fc5cb55",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-98",
+      "writeFingerprint": "ddda192c9c714cfce8f16dc32f44f5a091964f002fc159794fcae8c9fa35c65c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-100",
+      "writeFingerprint": "7ff98f4f5aecf668eb52a0db0c1d7d189078c8c6fdeded8b8a36b1b583814da8",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-102",
+      "writeFingerprint": "7e399b5d98c43d876cc5ac03db03d2d405cac62a62a6a6fc62c8b959e41b86ec",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-104",
+      "writeFingerprint": "dd2e9d35ae2310813d0cc00c002981a1adfae9a417e97e82dbb46c545ef3fb37",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-106",
+      "writeFingerprint": "32d52b7eb4593f350a00d39879dcdf5adec787ca6e468100eda4587ad7bd3f38",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-108",
+      "writeFingerprint": "315491f161e88d15dbe0090b6ee3554e974622f7bbf40cfc8e9d5bd222480af5",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-110",
+      "writeFingerprint": "3d5a56a568d71273a647a947dbee22916855194d861aefbed3d8f84ae346dc5e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-112",
+      "writeFingerprint": "14bbf293aceb6d37a7bcc5cf9f804e8e98ae0193dd5218eb97be21e69d543fd3",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-114",
+      "writeFingerprint": "fb0b77d4cfccd6ffe99d99f798be19abfbc5d6072238ecdd65e37fc58a171b77",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-116",
+      "writeFingerprint": "1c4cb3ab82201e4294f9ecd006dcc62d3b48491d19eac602ca8199cb66e97ce4",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-118",
+      "writeFingerprint": "665d7b2ffcca340e912cd2daea51d01869d9d33cb5d8bee5739e3336857773ec",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-120",
+      "writeFingerprint": "f50454dd87e97aa45cfde72ffe3456a1d589cf49eeca11e5f2b35ea7a16b656d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-122",
+      "writeFingerprint": "34dfbc00f31d4f5402ce2c524f1522fa2dce9318c8c1f384bf7ac043a8e2e709",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-124",
+      "writeFingerprint": "503328f4bb9590f60c070c002447e5605a0315bf47159e562566a858d8a5e77e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-126",
+      "writeFingerprint": "13c1b13d06beb41ffe131fd3bcbda0706a8f2b48cf647e90349c82ab33ae1686",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-128",
+      "writeFingerprint": "3f4ee18e7c4320e774e714a0de21c9ab4e67a049eef97a75557d243201c9ed7c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-130",
+      "writeFingerprint": "541dbd7a8fc92e95a6d9c7db7aff830c77837fc4bd07a670fe442f1734599e64",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-132",
+      "writeFingerprint": "3521d91d0af6602aa48cd4b07dadc36f9f1cba8b7d9e6a41cf5fdc1a32bd547d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-134",
+      "writeFingerprint": "817332f8e13c8daf9cdb66c31644a843e2d482b6e207141fc173ec34f4f6a543",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-136",
+      "writeFingerprint": "e895da2555e3dee0df76d8cc8d24085d554d5f26e3076b3d2d68764e516c789b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-138",
+      "writeFingerprint": "af3750ce315639523e1d120d9ebc623e938d577ac4201e20064149706445db7e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-140",
+      "writeFingerprint": "c71cb65257b78a04a8fa757e5c781e2afcf87e5192b4c95fe244e83f45c7086d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-142",
+      "writeFingerprint": "b8496205401ed3ebb76fb50bf0d298595468880799fecf1a838cd11d6c96e710",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-144",
+      "writeFingerprint": "ca6be2682283ee1893057480107e05b64ee47f20e68bf84b7766c37825437d88",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-146",
+      "writeFingerprint": "159c15e32e45dcb3a255d25f224a6d5e81e84b661239ce104dba063b95f7d932",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-148",
+      "writeFingerprint": "0fea84c8f3c8366ebf5cc2ed6d203238d4082a813e514585e6b21ce2a825ab00",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-150",
+      "writeFingerprint": "74d5ca43ab9374b79bb2f9c45bf8d36cfaf19423e278aed2724580f410a782f1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-152",
+      "writeFingerprint": "20647a93d1d45b770b9fff62c080300ab005278da9b83379737577bd0b31a961",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-154",
+      "writeFingerprint": "c235de72f9ed6df0649a8c5a3f46791991726d376280aa7dc4c488e8dc0fbb49",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-156",
+      "writeFingerprint": "7b7355eb55a798eb37ad2deb2ec5e955dd1ddf154bc5ee7f40ae3b4e7b32b202",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-158",
+      "writeFingerprint": "8b466cf1e30fda499f65fb13f62499b6a2156b61b65051524645d4bc47bd1ad8",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-160",
+      "writeFingerprint": "56db15886f91745136e9e65100cb5416df5139fc655ac42739169c1dd1abe9d5",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-162",
+      "writeFingerprint": "2c529ce1b94608595b4f14a0cbc63b7bbaed1ffb7cff69d77ea3a6ad28f5c1c5",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-164",
+      "writeFingerprint": "d67b1c8147a2f05d2f2197d490fccb7030f40c4a71c9bd5d6fceec39cde65fe8",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-166",
+      "writeFingerprint": "6b50e4ba3fc8bb5b63d9d6558bf2852d6a1bfd116a530016da3c6626e6920041",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-168",
+      "writeFingerprint": "7a916594d601c8b91181f21872efa1d45e7e36eb316c1d7670fc56733187c8bf",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-170",
+      "writeFingerprint": "79f66ca2ba6cd64041dc5ff6758f2398a6342610e5548914d43d57a61203bd51",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-172",
+      "writeFingerprint": "fa47a1624fb7c48826c391b09bb797aadb49f075c020c66713014c3a285bb9f7",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-174",
+      "writeFingerprint": "f6f944612a6c4eb7a9c67d0683d6b95bcccdd2e888e74469332e44db0b454721",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-176",
+      "writeFingerprint": "d35252efb1bbdec6830033d80c7499093b27a52d2b32e38565f2a2161a35067f",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-178",
+      "writeFingerprint": "881be627810bab0c26f4ec60ff93981caaa2f8773a3d6c4c0b2a9191116e70ee",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-180",
+      "writeFingerprint": "bde4d04cab61f34dcc456fae048d3162e22df120b949ac7d18b6b3773b20125e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-182",
+      "writeFingerprint": "5787559221f9eb6fa4a88ef665ed569388d1efdcc3e08972762a228f8da63e11",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-184",
+      "writeFingerprint": "dfd75c644df126020dbff2016f2db9a592e9dcbc45c938473a5d9e4cb2b4e2c9",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-186",
+      "writeFingerprint": "9799c3ae0a9003f9f45da467df7e5d187d78f00831e0723df9a2372d59acd05f",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-188",
+      "writeFingerprint": "1a8ccac6b3678627d1b4de60e8ee040862893f96f77d5dfc8316d0f94a86f8d6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-190",
+      "writeFingerprint": "390b1af00b7a9175bcfd8bc0c3b17b19b298d31d62dce1f6204db9bbfe0cc33d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-192",
+      "writeFingerprint": "081fee55a085341316205c080756184822977f531a2a4da68d4a66f7b8ad9cf0",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-194",
+      "writeFingerprint": "068d08f43460203c3939ad09f7d1896bd04aa56c73f0e1edc908112743a03d14",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-196",
+      "writeFingerprint": "3e9318501e9fa2c064db11bfb9d19f31c79d17fe30353b67782b15299a06c8db",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-198",
+      "writeFingerprint": "ff9ea5378d551b3590cfe8b98c0728ac4c2ef543d4babd509f2985a1710f35fc",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-200",
+      "writeFingerprint": "0c2176bf4a508bc5cd4fce79a6f1017184f8814ea2c994058be7c1cca1188c76",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-202",
+      "writeFingerprint": "1bd5f19bb68bb09e442aa1a959dbfd222d7076e10cadd1ce2a198fa37978d7b7",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-204",
+      "writeFingerprint": "c5d35e175a93ff30eb48e72bc6ef20e34b3d8dc6d8eb4f792c55a728559b0480",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-206",
+      "writeFingerprint": "74ffe226ebe68d109b669a67fbb9be8b7cf7e0f7a8e662dccdd27ced75657457",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-208",
+      "writeFingerprint": "d93ea1f1737ccc702bd6acf9a64dfe84a0d8bd2faee1091d68c4a52ffedc9215",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-210",
+      "writeFingerprint": "fcfef8d0b1d49c1f207549e248ef7b1bbd18b4bb2851f913059691c532edaacd",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-helper-212",
+      "writeFingerprint": "f5c7933ddd20efbe56a98c448b8acb14884d310e2f7c56b3eadbf3017aa5574e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-devour-stub-216",
+      "writeFingerprint": "c5a0a82b0e26ff28f86ff4a5b27f9d8e6a8f565dc715a81c86f62f01a81d01d6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-devour-stub-218",
+      "writeFingerprint": "1b49a1eefb3bce8dda8cf18c8eba0b10a5bf789996306bee12d57450281eb0f5",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-devour-stub-220",
+      "writeFingerprint": "4d5fca646d3acbb7d72ef206c33018019fcb75ee2d0d86742f8472d04787c605",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-devour-stub-222",
+      "writeFingerprint": "3d16d59e54577d7d5cfd2735e9e45a09024fd68bba7ada0e31c8b9ee29ff5d8d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-devour-stub-224",
+      "writeFingerprint": "e8e05389588819ba0b0842d764b2559d39dec17e63c4fecda3defce5f38de9ba",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-magic-stub-229",
+      "writeFingerprint": "9720206bc4e2179ec351c615dd41515d0ddc4a0a720fcccf1de80eedc0b78167",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-magic-stub-231",
+      "writeFingerprint": "d0f22109bbc63b7b72796bd0ae14ec2955970027ea5bdf0b04677f045b3e6353",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-magic-stub-233",
+      "writeFingerprint": "d41dd0e3a2052edc104ee96c755512e2000c0c29d0701ae5c5af2652a209dc81",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-magic-stub-235",
+      "writeFingerprint": "c496e7fe7affa1e23062dc0ee7c044f29940d5bbe93373e515ccaf5ee239906b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-magic-stub-237",
+      "writeFingerprint": "76dfa3e110e2130f8066ab21d1b8db16bcf478f78670ffd5b59aa01fe18e4283",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-magic-stub-239",
+      "writeFingerprint": "726d7f22e05a27bf4c9bb07a07c9240558bfdca2bdceac287b21a67b737730de",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-magic-stub-241",
+      "writeFingerprint": "c20237c9a83f57954b3bcd4f86b70fc4f393a9adcf53b27336920993ff2b16ff",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-magic-stub-243",
+      "writeFingerprint": "13b5e2f012c4cac91e9dc14870de1f065ebc5e80cca0f82b994568a263d40e76",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-magic-stub-245",
+      "writeFingerprint": "a578609c0f768d281182b92155f2bb5c3ad02150f548636d92366fd8992e2a02",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-physical-stub-249",
+      "writeFingerprint": "d215cbe782e426b54c83e2bc7c2b2c8e51caad13f44a4960b3e116d4f8458c23",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-physical-stub-251",
+      "writeFingerprint": "dc9b6cc3727d8730daddb944669d6352f8e0dce9606e7be455f144ff82dc86d2",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-physical-stub-253",
+      "writeFingerprint": "2d336e4dc3404cc4319a7f6f4a414bc9e9a9e44313f79ce533b63e1257fd5660",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-physical-stub-255",
+      "writeFingerprint": "1e730e03cc1dba556d8c04c3513fcac4a89398f9d4c36cf3973eede0525f2eef",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "status-immunity-physical-stub-257",
+      "writeFingerprint": "beeb1c7bb740a43356d60b2958d0136caf7738779c0149f4850eac01d1ae9b50",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "draw-point-data-anchor",
+      "writeFingerprint": "c6434837377bfa5b9172607555c382fa113660361c9687b1bebc03ebe374d7d5",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-01",
+      "writeFingerprint": "700eb930e6f225763b66094b17932d90a799ea0693a20dd8b888d942c843769b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-02",
+      "writeFingerprint": "b479149cdf2223a330703219a61cd92b63857704797cd03eb6ee601b85f94d1b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-03",
+      "writeFingerprint": "6e9c4fb3dd22898f08f167d486e3a77af8d98e809108e9536ca5a7a3addaa053",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-04",
+      "writeFingerprint": "cef263af8192af587cb26c23782c39ea6ffc357c8c75b88092beac15c8e498f2",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-05",
+      "writeFingerprint": "aadbec19c32b15884f2fc36f34627797808ea234c59c18a151cb73c49f3a9db6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-06",
+      "writeFingerprint": "fd9645343953bf480fff59e47acb25c3ab80fa45b72294997cd96d5b81cea04d",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-07",
+      "writeFingerprint": "2d7a5275997217cad48d2a91cf16d891b88aa69ee732c9c86d5e1b40c94d20ac",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-08",
+      "writeFingerprint": "132558a6046d18699a818143bdccf16b9a77d017e8eedd063c9afc723f21319e",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-09",
+      "writeFingerprint": "a7de4b2fb831b500bfb2410954f0c59aa9be76f7b42efa857ce29b491dca40c6",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-10",
+      "writeFingerprint": "28861ddf2dd5844d7aeb7e83f5435ca2ff5a7a005438d280af449f687f7bae35",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-11",
+      "writeFingerprint": "54bad86014c2632b454b5c9af4e81b208d458a72fe279e44c3e3f0c900eeab3c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-12",
+      "writeFingerprint": "197cae45daa62ec246516918e4e61903b9f1284925286a66ebcf8d78870cf9aa",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-13",
+      "writeFingerprint": "e0ca9532946678f0bcf7eb5b1d8a0a16d71ea3505be35b300f9617490e7ebf3a",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-14",
+      "writeFingerprint": "4be8220c77e8d3029efabcb022bb68736cb53c73434d7e4cd6110a32a6ddb87b",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "ice-effect-binding-member-15",
+      "writeFingerprint": "ac600dd792a6b6df3766c10defd13247720d4729c7825018237b3327940e8c62",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
+    }
+  ],
+  "sourceAttributions": [
+    {
+      "source": "LoadLibrary cronosrework/fujineffects/fujineffects.dll",
+      "requiresFeatures": [
+        "consumable-reflect",
+        "arctic-wind-presentation",
+        "smoke-grenade-presentation",
+        "greater-potion-presentation",
+        "cure-potion-presentation",
+        "cura-curaga-presentation",
+        "bio-cinematic"
+      ]
+    },
+    {
+      "source": "FFNx ff8_fps_limiter=2",
+      "requiresFeatures": [
+        "battle-stage-pacing"
+      ]
+    },
+    {
+      "source": "FFNx use_external_sfx=true",
+      "requiresFeatures": [
+        "arctic-wind-presentation"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": "battle-stage-pacing",
+      "sourceLibraries": ["battle30fps/8_battlecode/ff8battle30.dll"],
+      "name": {
+        "en": "Battle presentation and stage pacing",
+        "ru": "Темп отображения боя и движения арен"
+      },
+      "description": {
+        "en": "Runs battle logic at 15 Hz and presentation at 30 Hz. Applies the authored sky and texture steps, camera shake, color fades, wind and geometry.",
+        "ru": "Запускает логику боя с частотой 15 Гц, а отображение — 30 Гц. Применяет заданные авторами шаги неба и текстур, тряску камеры, переходы цвета, ветер и геометрию."
+      },
+      "requiresAll": [
+        "battle-stage-pacing-501070",
+        "battle-stage-pacing-50cb5b",
+        "battle-stage-pacing-50cb64",
+        "battle-stage-pacing-50cb71",
+        "battle-stage-pacing-51a006",
+        "battle-stage-pacing-5181a7",
+        "battle-stage-pacing-51835f",
+        "battle-stage-pacing-518527",
+        "battle-stage-pacing-518ca8",
+        "battle-stage-pacing-518d1d",
+        "battle-stage-pacing-518cdd",
+        "battle-stage-pacing-518e56",
+        "battle-stage-pacing-518ebc",
+        "battle-stage-pacing-518e8d",
+        "battle-stage-pacing-518fa5",
+        "battle-stage-pacing-519023",
+        "battle-stage-pacing-51272b",
+        "battle-stage-pacing-5127a0",
+        "battle-stage-pacing-512760",
+        "battle-stage-pacing-5128e9",
+        "battle-stage-pacing-51294e",
+        "battle-stage-pacing-51291f",
+        "battle-stage-pacing-512a15",
+        "battle-stage-pacing-512a93",
+        "battle-stage-pacing-50e088",
+        "battle-stage-pacing-50e319",
+        "battle-stage-pacing-50e348",
+        "battle-stage-pacing-50e183",
+        "battle-stage-pacing-50e295",
+        "battle-stage-pacing-50e1f5",
+        "battle-stage-pacing-50e1fa",
+        "battle-stage-pacing-50e22a",
+        "battle-stage-pacing-50e244",
+        "battle-stage-pacing-50e2aa",
+        "battle-stage-pacing-515805",
+        "battle-stage-pacing-515765",
+        "battle-stage-pacing-51576a",
+        "battle-stage-pacing-51579a",
+        "battle-stage-pacing-5157b4",
+        "battle-stage-pacing-51581a"
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-presentation-30hz-v1",
+          "path": "tables/battle-presentation-rate.json"
+        },
+        {
+          "contract": "native-battle-stage-motion-v1",
+          "path": "tables/battle-stage-motion.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "battle-draw-quantity",
+      "name": {
+        "en": "Battle Draw quantity",
+        "ru": "Количество магии при вытягивании в бою"
+      },
+      "description": {
+        "en": "Subtracts the monster's Draw slot resistance before dividing by five and raises the battle Draw cap to 100. The cap comes from the forced GameplayCustomizer Draw option.",
+        "ru": "Вычитает сопротивление ячейки Draw монстра до деления на пять и повышает предел вытягивания в бою до 100. Предел задан обязательной настройкой GameplayCustomizer."
+      },
+      "requiresAll": [
+        "battle-draw-slot-resistance"
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-draw-v1",
+          "path": "rules/battle-draw-quantity.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "battle-damage-formulas",
+      "name": {
+        "en": "Battle damage formulas",
+        "ru": "Формулы урона в бою"
+      },
+      "description": {
+        "en": "Uses 285 as the defense base in the affected physical and magical formulas, doubles the caster's Magic stat in the shared spell formula, and removes that formula's enemy half-damage step.",
+        "ru": "Использует 285 как базу защиты в изменённых физических и магических формулах, удваивает Магию заклинателя в общей формуле и отменяет в ней деление урона противника пополам."
+      },
+      "requiresAll": [
+        "gunblade-vitality-base",
+        "physical-vitality-base",
+        "physical-hit-critical-vitality-base",
+        "magic-spirit-base",
+        "magic-caster-stat",
+        "enemy-magic-half-damage"
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/physical-defense-base.json"
+        },
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/magic-defense-base.json"
+        },
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/magic-doubles-caster-stat.json"
+        },
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/halve-enemy-magic-damage.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "average-element-defense",
+      "name": {
+        "en": "Mixed-element defense",
+        "ru": "Защита от нескольких стихий"
+      },
+      "description": {
+        "en": "Attacks with several elements use the target's average defense against those elements. Applies to physical, magic and GF attacks.",
+        "ru": "Атаки нескольких стихий используют среднюю защиту цели от этих стихий. Правило применяется к физическим атакам, магии и атакам GF."
+      },
+      "requiresAll": [
+        "element-defense-average-member-01",
+        "element-defense-average-member-02",
+        "element-defense-average-member-03",
+        "element-defense-average-member-04",
+        "element-defense-average-member-05",
+        "element-defense-average-member-06",
+        "element-defense-average-member-07",
+        "element-defense-average-member-08",
+        "element-defense-average-member-09",
+        "element-defense-average-member-10",
+        "element-defense-average-member-11",
+        "element-defense-average-member-12",
+        "element-defense-average-member-13",
+        "element-defense-average-member-14",
+        "element-defense-average-member-15",
+        "element-defense-average-member-16",
+        "element-defense-average-member-17",
+        "element-defense-average-member-18",
+        "element-defense-average-member-19",
+        "element-defense-average-member-20",
+        "element-defense-average-member-21",
+        "element-defense-average-member-22",
+        "element-defense-average-member-23",
+        "element-defense-average-member-24",
+        "element-defense-average-member-25",
+        "element-defense-average-member-26",
+        "element-defense-average-member-27",
+        "element-defense-average-member-28",
+        "element-defense-average-member-29",
+        "element-defense-average-member-30",
+        "element-defense-average-member-31",
+        "element-defense-average-member-32",
+        "element-defense-average-member-33",
+        "element-defense-average-member-34"
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/average-element-defense.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "gunblade-accuracy",
+      "name": {
+        "en": "Gunblade accuracy",
+        "ru": "Точность ганблейда"
+      },
+      "description": {
+        "en": "Squall and Seifer roll physical accuracy with their Gunblades. Trigger timing still affects a successful hit.",
+        "ru": "Атаки ганблейда Скволла и Сейфера проверяют физическую точность. Тайминг курка влияет на результат успешного удара."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/gunblade-accuracy.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "maximum-hit-accuracy",
+      "name": {
+        "en": "Accuracy at 255 Hit",
+        "ru": "Точность при показателе 255"
+      },
+      "description": {
+        "en": "A Hit stat of 255 still uses the normal accuracy calculation. Attacks against targets with Sleep or Stop retain their guaranteed hit.",
+        "ru": "При показателе точности 255 применяется обычный расчёт попадания. Удары по целям со Сном или Стопом по-прежнему гарантированно попадают."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/maximum-hit-accuracy.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "duel-finisher-flag",
+      "name": {
+        "en": "Duel finisher flags",
+        "ru": "Флаги завершения Duel"
+      },
+      "description": {
+        "en": "A flagged ordinary Duel move finishes the combo after hitting its selected target. Cronos applies this rule to Meteor Strike.",
+        "ru": "Обычный приём Duel с флагом завершает серию после удара по выбранной цели. В Cronos это правило применяется к Meteor Strike."
+      },
+      "requiresAll": [
+        "duel-finisher-member-01",
+        "duel-finisher-member-02",
+        "duel-finisher-member-03",
+        "duel-finisher-member-04",
+        "duel-finisher-member-05",
+        "duel-finisher-member-06",
+        "duel-finisher-member-07",
+        "duel-finisher-member-08",
+        "duel-finisher-member-09",
+        "duel-finisher-member-10",
+        "duel-finisher-member-11",
+        "duel-finisher-member-12"
+      ],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/duel-finisher-flag.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "requiresResources": [
+        {
+          "path": "kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        }
+      ]
+    },
+    {
+      "id": "duel-pause-lock",
+      "name": {
+        "en": "Duel pause lock",
+        "ru": "Блокировка паузы во время Duel"
+      },
+      "description": {
+        "en": "The pause button cannot start a pause while the Duel window is registered. It can still resume a paused battle.",
+        "ru": "Кнопка паузы не ставит бой на паузу, пока открыто окно Duel. Уже поставленный на паузу бой можно продолжить."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/duel-pause-lock.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "primary-damage-cap",
+      "name": {
+        "en": "Primary damage cap",
+        "ru": "Предел основного урона"
+      },
+      "description": {
+        "en": "Raises the primary damage cap to 65,535, as required by the Cronos profile's GameplayCustomizer settings.",
+        "ru": "Повышает предел основного урона до 65 535 согласно обязательной настройке GameplayCustomizer в профиле Cronos."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-primary-damage-limit-v1",
+          "path": "tables/primary-damage-limit.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "rare-item-slots",
+      "name": {
+        "en": "Rare Item drop and Mug probabilities",
+        "ru": "Вероятности добычи и кражи с умением «Редкие предметы»"
+      },
+      "description": {
+        "en": "While Rare Item is active, rolls of 0–119, 120–199, 200–229 and 230–255 select the four item slots for drops and Mug.",
+        "ru": "С умением «Редкие предметы» значения 0–119, 120–199, 200–229 и 230–255 выбирают четыре ячейки добычи и кражи."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/rare-item-slots.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "escape-by-enemy-health",
+      "name": {
+        "en": "Escape by enemy health",
+        "ru": "Побег с учётом здоровья противников"
+      },
+      "description": {
+        "en": "Escape becomes easier as enemies lose HP. The minimum, out of 255, is 5 for difficult escapes, 11 for standard escapes and 23 for easier escapes. Encounter restrictions still apply.",
+        "ru": "По мере потери HP противниками сбежать становится легче. Минимальный порог из 255 равен 5 для сложного побега, 11 для обычного и 23 для лёгкого. Запреты отдельных боёв сохраняются."
+      },
+      "requiresAll": [
+        "escape-health-member-01",
+        "escape-health-member-02",
+        "escape-health-member-03",
+        "escape-health-member-04",
+        "escape-health-member-05",
+        "escape-health-member-06",
+        "escape-health-member-07",
+        "escape-health-member-08",
+        "escape-health-member-09",
+        "escape-health-member-10",
+        "escape-health-member-11",
+        "escape-health-member-12",
+        "escape-health-member-13",
+        "escape-health-member-14",
+        "escape-health-member-15",
+        "escape-health-member-16",
+        "escape-health-member-17",
+        "escape-health-member-18",
+        "escape-health-member-19",
+        "escape-health-member-20",
+        "escape-health-member-21",
+        "escape-health-member-22",
+        "escape-health-member-23",
+        "escape-health-member-24",
+        "escape-health-member-25",
+        "escape-health-member-26",
+        "escape-health-member-27",
+        "escape-health-member-28",
+        "escape-health-member-29",
+        "escape-health-member-30",
+        "escape-health-member-31",
+        "escape-health-member-32",
+        "escape-health-member-33",
+        "escape-health-member-34",
+        "escape-health-member-35",
+        "escape-health-member-36",
+        "escape-health-member-37",
+        "escape-health-member-38",
+        "escape-health-member-39",
+        "escape-health-member-40",
+        "escape-health-member-41",
+        "escape-health-member-42",
+        "escape-health-member-43",
+        "escape-health-member-44",
+        "escape-health-member-45"
+      ],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/escape-health.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "ai-add-random",
+      "name": {
+        "en": "Random addition in enemy AI",
+        "ru": "Случайное сложение в ИИ противников"
+      },
+      "description": {
+        "en": "The enemy AI's Add Variable instruction consumes one battle random byte when its operand is 203.",
+        "ru": "Команда сложения переменной в ИИ противника использует один байт боевого RNG при операнде 203."
+      },
+      "requiresAll": [
+        "ai-add-random-member-01",
+        "ai-add-random-member-02",
+        "ai-add-random-member-03",
+        "ai-add-random-member-04",
+        "ai-add-random-member-05",
+        "ai-add-random-member-06"
+      ],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/ai-add-random.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "battle-crt-random",
+      "name": {
+        "en": "Shared CRT battle random stream",
+        "ru": "Общий поток CRT для боевого RNG"
+      },
+      "description": {
+        "en": "Native battle rolls use the low byte of the shared CRT random stream. The stream also serves native presentation and direct CRT draws.",
+        "ru": "Для нативных боевых бросков используется младший байт общего потока CRT. Тот же поток обслуживает нативное представление и прямые выборки CRT."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/battle-crt-random.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "blind-and-silence-duration",
+      "name": {
+        "en": "Timed Blind and Silence",
+        "ru": "Длительность Слепоты и Молчания"
+      },
+      "description": {
+        "en": "When an action applies Blind or Silence, the status lasts for 25 base duration units on party members and 20 on enemies. Enemies also receive the reviewed durations for other timed statuses. Blind and Silence clear when the party leaves battle.",
+        "ru": "Когда действие накладывает Слепоту или Молчание, статус длится 25 базовых единиц у группы и 20 у противников. У противников также действует проверенная таблица длительностей других временных статусов. Слепота и Молчание у группы снимаются после боя."
+      },
+      "requiresAll": [
+        "status-duration-member-01",
+        "status-duration-member-02",
+        "status-duration-member-03",
+        "status-duration-member-04",
+        "status-duration-member-05",
+        "status-duration-member-06",
+        "status-duration-member-07",
+        "status-duration-member-08",
+        "status-duration-member-09",
+        "status-duration-member-10",
+        "status-duration-member-11",
+        "status-duration-member-12",
+        "status-duration-member-13",
+        "status-duration-member-14",
+        "status-duration-member-15",
+        "status-duration-member-16",
+        "status-duration-member-17",
+        "status-duration-member-18",
+        "status-duration-member-19",
+        "status-duration-member-20",
+        "status-duration-member-21",
+        "status-duration-member-22",
+        "status-duration-member-23",
+        "status-duration-member-24",
+        "status-duration-member-25",
+        "status-duration-member-26",
+        "status-duration-member-27",
+        "status-duration-member-28",
+        "status-duration-member-29",
+        "status-duration-member-30",
+        "status-duration-member-31",
+        "status-duration-member-32",
+        "status-duration-member-33",
+        "status-duration-member-34",
+        "status-duration-member-35",
+        "status-duration-member-36",
+        "status-duration-member-37",
+        "status-duration-member-38",
+        "status-duration-member-39",
+        "status-duration-member-40",
+        "status-duration-member-41",
+        "status-duration-member-42",
+        "status-duration-member-43",
+        "status-duration-member-44",
+        "status-duration-member-45",
+        "status-duration-member-46",
+        "status-duration-member-47",
+        "status-duration-member-48",
+        "status-duration-member-49",
+        "status-duration-member-50",
+        "status-duration-member-51",
+        "status-duration-member-52",
+        "status-duration-member-53",
+        "status-duration-member-54",
+        "status-duration-member-55",
+        "status-duration-member-56",
+        "status-duration-member-57",
+        "status-duration-member-58",
+        "status-duration-member-59",
+        "status-duration-member-60",
+        "status-duration-member-61",
+        "status-duration-member-62",
+        "status-duration-member-63"
+      ],
+      "mount": [
+        {
+          "contract": "native-status-timing-v1",
+          "path": "rules/status-duration.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "true-wait-battle-clocks",
+      "name": {
+        "en": "Wait during battle selection",
+        "ru": "Ожидание при выборе в бою"
+      },
+      "description": {
+        "en": "Uses Wait for the battle clocks. Target selection and action lists freeze ATB, GF charge and the escape clock. Selphie's Slots and the main command list allow them to advance. Escape rolls once per completed hold interval. Opening Config records Wait in the saved battle-mode setting and locks that control.",
+        "ru": "В бою действует режим ожидания. Выбор цели и списки действий останавливают ATB, заряд GF и отсчёт побега. Слоты Селфи и основной список команд пропускают время. За каждый полный интервал удержания выполняется один бросок побега. При открытии настроек режим ожидания записывается в параметры боя, и это поле блокируется."
+      },
+      "requiresAll": [
+        "battle-wait-member-01",
+        "battle-wait-member-02",
+        "battle-wait-member-03",
+        "battle-wait-member-04",
+        "battle-wait-member-05",
+        "battle-wait-member-06",
+        "battle-wait-member-07",
+        "battle-wait-member-08",
+        "battle-wait-member-09",
+        "battle-wait-member-10",
+        "battle-wait-member-11",
+        "battle-wait-member-12",
+        "battle-wait-member-13",
+        "battle-wait-member-14",
+        "battle-wait-member-15",
+        "battle-wait-member-16",
+        "battle-wait-member-17",
+        "battle-wait-member-18",
+        "battle-wait-member-19",
+        "battle-wait-member-20",
+        "battle-wait-member-21",
+        "battle-wait-member-22",
+        "battle-wait-member-23",
+        "battle-wait-member-24",
+        "battle-wait-member-25",
+        "battle-wait-member-26",
+        "battle-wait-member-27",
+        "battle-wait-member-28",
+        "battle-wait-member-29",
+        "battle-wait-member-30",
+        "battle-wait-member-31",
+        "battle-wait-member-32",
+        "battle-wait-member-33",
+        "battle-wait-member-34",
+        "battle-wait-member-35",
+        "battle-wait-member-36",
+        "battle-wait-member-37"
+      ],
+      "mount": [
+        {
+          "contract": "native-status-timing-v1",
+          "path": "rules/battle-wait.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "enemy-double-triple-protection",
+      "sourceLibraries": ["gameenhancement/doubletripleimmune/doubletripleimmune.dll"],
+      "name": {
+        "en": "Double and Triple on enemies",
+        "ru": "Double и Triple у противников"
+      },
+      "description": {
+        "en": "Only the enemy models in the selected table can receive Double and Triple. Their own battle scripts determine which spells they cast.",
+        "ru": "Double и Triple можно наложить только на виды противников из выбранной таблицы. Их боевые скрипты определяют, какие заклинания они используют."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-status-timing-v1",
+          "path": "rules/enemy-double-triple-protection.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "steal-deathblow-double-cut",
+      "sourceLibraries": [
+        "cronosrework/doublecut/doublecut.dll",
+        "cronosrework/steal/steal.dll",
+        "difficultybalance/deathblow/deathblow.dll"
+      ],
+      "name": {
+        "en": "Steal, Deathblow and 2x Cut",
+        "ru": "Steal, Deathblow и 2x Cut"
+      },
+      "description": {
+        "en": "Steal uses Mug’s theft rules without dealing damage. Deathblow uses the equipped weapon, doubles damage and subtracts 30 from Hit. Equipping 2x Cut gives Attack two strikes when the equipped model has the 2x Cut sequence.",
+        "ru": "Steal крадёт предметы по правилам Mug без урона. Deathblow использует экипированное оружие, удваивает урон и снижает точность на 30. Экипированная способность 2x Cut даёт команде Attack два удара, если у модели есть соответствующая последовательность."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        },
+        {
+          "path": "cronos/deathblow.csv",
+          "sha256": "68340cb77e50fce7a273f6d03c32250eff8382d1f54294898d2e868f414fc471"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-command-variants-v1",
+          "path": "tables/battle-command-variants.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "distract",
+      "sourceLibraries": [
+        "difficultybalance/distract/distract.dll"
+      ],
+      "name": {
+        "en": "Distract",
+        "ru": "Distract"
+      },
+      "description": {
+        "en": "Turns the target away and pauses its ATB, including a queued ordinary turn. Confuse resistance can prevent the turn. Physical contact or the target’s own turn can release the pause.",
+        "ru": "Разворачивает цель спиной и приостанавливает её ATB, включая уже готовый обычный ход. Сопротивление Confuse может помешать развороту. Физическая атака или собственный ход цели могут снять паузу."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        },
+        {
+          "path": "cronos/distract.csv",
+          "sha256": "4ca7f0bf01af1b9e653ac123190229fe91b6569f6806c4001551077955d7469c"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-command-variants-v1",
+          "path": "tables/battle-command-variants/34.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "darkside-ordinary-rules",
+      "sourceLibraries": ["difficultybalance/darksidetuning/darksidetuning.dll"],
+      "name": {
+        "en": "Darkside damage and HP cost",
+        "ru": "Урон и расход HP команды Darkside"
+      },
+      "description": {
+        "en": "Darkside triples attack damage, uses the actor’s normal Hit and costs 10% of maximum HP even on a miss.",
+        "ru": "Darkside утраивает урон атаки, использует обычную точность бойца и расходует 10% максимальных HP даже при промахе."
+      },
+      "notice": {
+        "en": "Memoria’s Darkside command already applies the values in the selected table.",
+        "ru": "Команда Darkside в Memoria уже использует значения выбранной таблицы."
+      },
+      "reviewedEquivalent": true,
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "cronos/darkside_tuning.csv",
+          "sha256": "7d7e3d9023e0d9985acc7c006a9ab2746ee0141fd6e3b85b3c645ac984b4eafe"
+        }
+      ],
+      "mount": [],
+      "defaultEnabled": false
+    },
+    {
+      "id": "defend-ordinary-rules",
+      "sourceLibraries": ["difficultybalance/defendtuning/defendtuning.dll"],
+      "name": {
+        "en": "Defend physical and magic protection",
+        "ru": "Физическая и магическая защита команды Defend"
+      },
+      "description": {
+        "en": "Defend blocks ordinary physical hits and halves magic damage after Shell. Hostile status resistance keeps its normal value.",
+        "ru": "Defend блокирует обычные физические попадания и вдвое уменьшает магический урон после Shell. Сопротивление враждебным статусам сохраняет обычное значение."
+      },
+      "notice": {
+        "en": "Memoria’s Defend command already applies the values in the selected table.",
+        "ru": "Команда Defend в Memoria уже использует значения выбранной таблицы."
+      },
+      "reviewedEquivalent": true,
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "cronos/defend_tuning.csv",
+          "sha256": "a9b9a0111929977f47096572f27864a9a333b0611ae1130c4736ccc766f3ef15"
+        }
+      ],
+      "mount": [],
+      "defaultEnabled": false
+    },
+    {
+      "id": "compact-battle-item-list",
+      "sourceLibraries": ["qualityoflife/battleitempack/battleitempack.dll"],
+      "name": {
+        "en": "Compact battle item list",
+        "ru": "Компактный список боевых предметов"
+      },
+      "description": {
+        "en": "Battle items with stock occupy consecutive rows in the saved battle item order. Extra battle items follow the original items in ID order.",
+        "ru": "Имеющиеся боевые предметы занимают соседние строки в сохранённом порядке. Дополнительные боевые предметы идут за обычными по номеру."
+      },
+      "notice": {
+        "en": "Memoria builds the item menu from the current inventory and tracks W-Item selections by item ID.",
+        "ru": "Memoria строит меню по текущему запасу и запоминает выбор W-Item по номеру предмета."
+      },
+      "reviewedEquivalent": true,
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        }
+      ],
+      "mount": [],
+      "defaultEnabled": false
+    },
+    {
+      "id": "duel-sparse-links",
+      "sourceLibraries": [
+        "gameenhancement/duelemptyrow/duelemptyrow.dll"
+      ],
+      "name": {
+        "en": "Empty Duel move links",
+        "ru": "Пустые переходы в Duel"
+      },
+      "description": {
+        "en": "A missing successor in a Duel move set leaves that choice empty. Valid successors, including Punch Rush, retain their order.",
+        "ru": "Отсутствующий переход в наборе приёмов Duel оставляет выбор пустым. Доступные приёмы, включая Punch Rush, сохраняют свой порядок."
+      },
+      "notice": {
+        "en": "Memoria reads the selected kernel’s Duel move links for the manual and automatic selectors.",
+        "ru": "Memoria читает переходы между приёмами Duel из выбранного kernel для ручного и автоматического выбора."
+      },
+      "reviewedEquivalent": true,
+      "requiresAll": [],
+      "mount": [],
+      "defaultEnabled": false
+    },
+    {
+      "id": "targetless-action-failure",
+      "sourceLibraries": [
+        "gameenhancement/notargetfails/notargetfails.dll"
+      ],
+      "name": {
+        "en": "Actions that lose their target",
+        "ru": "Действия, потерявшие цель"
+      },
+      "description": {
+        "en": "If an action reaches execution with no valid target for any cast, show its failed action and return the unused item or magic. Each of the two items in W-Item resolves independently.",
+        "ru": "Когда у всех применений команды к моменту исполнения исчезли цели, в бою показывается неудавшееся действие. Неиспользованный предмет или магия сохраняется. Оба предмета W-Item обрабатываются отдельно."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/targetless-action-failure.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "holy-water-miss-feedback",
+      "sourceLibraries": ["gameenhancement/holywaternomiss/holywaternomiss.dll"],
+      "name": {
+        "en": "Holy Water against undead enemies",
+        "ru": "Святая вода против нежити"
+      },
+      "description": {
+        "en": "Suppresses the Miss popup for Holy Water on enemies with innate Zombie. The item and enemy reactions still resolve normally.",
+        "ru": "Скрывает надпись Miss при применении Святой воды к противнику с врождённым статусом Зомби. Действие предмета и реакции противника сохраняются."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-effect-presentation-v1",
+          "path": "tables/effect-presentation/holy-water-miss.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "startup-artwork",
+      "sourceLibraries": ["cronosrework/splash/cronossplash.dll"],
+      "name": {
+        "en": "Cronos startup artwork",
+        "ru": "Заставка Cronos"
+      },
+      "description": {
+        "en": "Shows the supplied Cronos image once before the Squaresoft logo. Each fade lasts half a second and the full image stays on screen for 4.5 seconds.",
+        "ru": "Показывает заставку Cronos один раз перед логотипом Squaresoft. Изображение появляется и исчезает за полсекунды и полностью видно 4,5 секунды."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-startup-slides-v1",
+          "path": "shell/startup-slides.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "magazine-page-line-spacing",
+      "sourceLibraries": ["cronosrework/mngrprework/booklinespacing.dll"],
+      "name": {
+        "en": "Book line spacing",
+        "ru": "Межстрочный интервал в книгах"
+      },
+      "description": {
+        "en": "Books and reference pages use the line spacing specified on each page.",
+        "ru": "Книги и справочные страницы используют межстрочный интервал, заданный для каждой страницы."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-menu-rules-v1",
+          "path": "rules/magazine-page-line-spacing.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "seed-rank-visibility",
+      "name": {
+        "en": "SeeD rank after graduation",
+        "ru": "Ранг SeeD после выпуска"
+      },
+      "description": {
+        "en": "After graduation, the main menu shows the SeeD rank and access to written tests independently of salary payments. Laguna sequences continue to hide the rank.",
+        "ru": "После выпуска основное меню показывает ранг SeeD и даёт доступ к письменным тестам независимо от выплаты зарплаты. В эпизодах Лагуны ранг скрыт."
+      },
+      "requiresAll": [
+        "seed-rank-visibility-member-01",
+        "seed-rank-visibility-member-02",
+        "seed-rank-visibility-member-03",
+        "seed-rank-visibility-member-04"
+      ],
+      "mount": [
+        {
+          "contract": "native-menu-rules-v1",
+          "path": "rules/seed-rank-visibility.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "junk-shop-price-width",
+      "name": {
+        "en": "Junk Shop pricing",
+        "ru": "Цены мастерской"
+      },
+      "description": {
+        "en": "Reads the full 16-bit weapon remodel price for the quote, funds check and debit, including Haggle.",
+        "ru": "Использует полную 16-битную цену переделки оружия при показе цены, проверке средств и списании, с учётом умения «Торг»."
+      },
+      "requiresAll": [
+        "junk-shop-initial-affordability",
+        "junk-shop-list-affordability",
+        "junk-shop-purchase-affordability",
+        "junk-shop-payment",
+        "junk-shop-display"
+      ],
+      "mount": [
+        {
+          "contract": "native-menu-rules-v1",
+          "path": "rules/remodel-price-width.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "garden-hall-reward-message",
+      "name": {
+        "en": "Garden hall reward message",
+        "ru": "Сообщение о награде в коридоре Сада"
+      },
+      "description": {
+        "en": "Uses the Cronos message for the 500 gil reward in the Balamb Garden hall.",
+        "ru": "Использует сообщение Cronos о награде в 500 гилей в коридоре Баламб-Сада."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-field-script-v1",
+          "path": "field-scripts/bghall2a.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "refinement-guardian-level",
+      "name": {
+        "en": "GF levels for refinement",
+        "ru": "Требования к уровню GF при обработке"
+      },
+      "description": {
+        "en": "A recipe checks its minimum level against the highest-level acquired GF that learned the chosen refinement ability.",
+        "ru": "Рецепт сравнивает минимальный уровень с уровнем самого развитого полученного GF, выучившего выбранное умение обработки."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-menu-rules-v1",
+          "path": "rules/refinement-guardian-level.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "sorceress-succession-information",
+      "name": {
+        "en": "Sorceress Succession information",
+        "ru": "Справка о наследии колдуний"
+      },
+      "description": {
+        "en": "Opening Information unlocks Sorceress Succession after the player has unlocked The Great Hyne. The unlock is saved.",
+        "ru": "После открытия справки о Великом Хайне раздел «Информация» открывает справку о наследии колдуний и сохраняет её."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-menu-rules-v1",
+          "path": "rules/sorceress-succession-information.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "fire-single-target-delay",
+      "name": {
+        "en": "Fire particle timing",
+        "ru": "Тайминг частиц Fire"
+      },
+      "description": {
+        "en": "Fire's four flames appear closer together when it hits a single target.",
+        "ru": "При попадании Fire по одной цели четыре вспышки появляются с меньшим интервалом."
+      },
+      "requiresAll": [
+        "fire-single-target-delay"
+      ],
+      "mount": [
+        {
+          "contract": "native-effect-presentation-v1",
+          "path": "tables/effect-presentation/fire-single-target-delay.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "status-immunity-feedback",
+      "sourceLibraries": ["qualityoflife/immunemessage/immunemessagesync.dll"],
+      "name": {
+        "en": "Status immunity feedback",
+        "ru": "Сообщения об иммунитете к эффектам"
+      },
+      "description": {
+        "en": "Shows the selected kernel’s status immunity text alongside physical, magic and GF contacts and the eater’s Devour status miss. Each Double or Triple cast can show its own message.",
+        "ru": "Показывает выбранный текст иммунитета при физическом попадании, магии, атаке GF и промахе эффекта Devour у применившего его персонажа. Каждый каст Double или Triple может показать своё сообщение."
+      },
+      "requiresAll": [
+        "status-immunity-magic-contact-hook",
+        "status-immunity-physical-contact-hook",
+        "status-immunity-devour-miss-hook",
+        "status-immunity-battle-status-names-low",
+        "status-immunity-battle-status-names-middle",
+        "status-immunity-battle-status-names-high",
+        "status-immunity-vit-zero-name",
+        "status-immunity-helper-94",
+        "status-immunity-helper-96",
+        "status-immunity-helper-98",
+        "status-immunity-helper-100",
+        "status-immunity-helper-102",
+        "status-immunity-helper-104",
+        "status-immunity-helper-106",
+        "status-immunity-helper-108",
+        "status-immunity-helper-110",
+        "status-immunity-helper-112",
+        "status-immunity-helper-114",
+        "status-immunity-helper-116",
+        "status-immunity-helper-118",
+        "status-immunity-helper-120",
+        "status-immunity-helper-122",
+        "status-immunity-helper-124",
+        "status-immunity-helper-126",
+        "status-immunity-helper-128",
+        "status-immunity-helper-130",
+        "status-immunity-helper-132",
+        "status-immunity-helper-134",
+        "status-immunity-helper-136",
+        "status-immunity-helper-138",
+        "status-immunity-helper-140",
+        "status-immunity-helper-142",
+        "status-immunity-helper-144",
+        "status-immunity-helper-146",
+        "status-immunity-helper-148",
+        "status-immunity-helper-150",
+        "status-immunity-helper-152",
+        "status-immunity-helper-154",
+        "status-immunity-helper-156",
+        "status-immunity-helper-158",
+        "status-immunity-helper-160",
+        "status-immunity-helper-162",
+        "status-immunity-helper-164",
+        "status-immunity-helper-166",
+        "status-immunity-helper-168",
+        "status-immunity-helper-170",
+        "status-immunity-helper-172",
+        "status-immunity-helper-174",
+        "status-immunity-helper-176",
+        "status-immunity-helper-178",
+        "status-immunity-helper-180",
+        "status-immunity-helper-182",
+        "status-immunity-helper-184",
+        "status-immunity-helper-186",
+        "status-immunity-helper-188",
+        "status-immunity-helper-190",
+        "status-immunity-helper-192",
+        "status-immunity-helper-194",
+        "status-immunity-helper-196",
+        "status-immunity-helper-198",
+        "status-immunity-helper-200",
+        "status-immunity-helper-202",
+        "status-immunity-helper-204",
+        "status-immunity-helper-206",
+        "status-immunity-helper-208",
+        "status-immunity-helper-210",
+        "status-immunity-helper-212",
+        "status-immunity-devour-stub-216",
+        "status-immunity-devour-stub-218",
+        "status-immunity-devour-stub-220",
+        "status-immunity-devour-stub-222",
+        "status-immunity-devour-stub-224",
+        "status-immunity-magic-stub-229",
+        "status-immunity-magic-stub-231",
+        "status-immunity-magic-stub-233",
+        "status-immunity-magic-stub-235",
+        "status-immunity-magic-stub-237",
+        "status-immunity-magic-stub-239",
+        "status-immunity-magic-stub-241",
+        "status-immunity-magic-stub-243",
+        "status-immunity-magic-stub-245",
+        "status-immunity-physical-stub-249",
+        "status-immunity-physical-stub-251",
+        "status-immunity-physical-stub-253",
+        "status-immunity-physical-stub-255",
+        "status-immunity-physical-stub-257"
+      ],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/status-immunity-feedback.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "draw-point-data",
+      "name": {
+        "en": "Draw point definitions",
+        "ru": "Содержимое точек вытягивания"
+      },
+      "description": {
+        "en": "Uses the reviewed 256 Draw point entries for field and world interactions, including spell, stock size and replenishment.",
+        "ru": "Использует 256 проверенных записей для точек вытягивания на локациях и карте мира, включая заклинание, размер запаса и пополнение."
+      },
+      "requiresAll": [
+        "draw-point-data-anchor"
+      ],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        }
+      ],
+      "mount": [],
+      "decode": [
+        {
+          "contract": "native-draw-point-data-v1",
+          "section": "draw-point-data-anchor",
+          "documentSha256": "c655e19dabbc116abf5c1130018c0a1b18143b4cc8086b47d6baacfd9a204b06"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "level-limited-stat-junctions",
+      "name": {
+        "en": "Level-limited stat junctions",
+        "ru": "Привязка магии с учётом уровня"
+      },
+      "description": {
+        "en": "The character's level limits how many stocked spells count toward HP, Strength, Vitality, Magic, Spirit, Speed and Luck.",
+        "ru": "При привязке к HP, силе, выносливости, магии, духу, скорости и удаче учитывается столько единиц магии, сколько у персонажа уровней, в пределах его запаса."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-battle-draw-v1",
+          "path": "rules/stat-junction-stock.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "guardian-force-field-recovery",
+      "name": {
+        "en": "Guardian Force recovery",
+        "ru": "Восстановление HP у GF"
+      },
+      "description": {
+        "en": "Resting and walking leave Guardian Forces at their current HP. Healing items still work.",
+        "ru": "В гостинице и при ходьбе у GF сохраняется текущее количество HP. Лечащие предметы действуют как обычно."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gf-rules-v1",
+          "path": "rules/gf-field-recovery.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "battle-status-display",
+      "name": {
+        "en": "Status display during effects",
+        "ru": "Показ статусов во время эффектов"
+      },
+      "description": {
+        "en": "Status icons and Doom and Petrifying timers remain visible during battle effects, subject to the effect and character visibility flags.",
+        "ru": "Значки статусов и отсчёты смертного приговора и окаменения видны во время боевых эффектов, пока видны сам персонаж и его статусы."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-status-timing-v1",
+          "path": "rules/battle-status-display.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "target-missing-hp-power",
+      "name": {
+        "en": "Reaper spell power",
+        "ru": "Сила заклинания Reaper"
+      },
+      "description": {
+        "en": "Reaper gains magic power as its target loses HP. Its base power is 22 and reaches 40 when the target has 10% HP left.",
+        "ru": "Чем меньше HP осталось у цели, тем сильнее Reaper. Базовая сила равна 22 и достигает 40 при остатке в 10% HP."
+      },
+      "sourceLibraries": ["gameenhancement/missinghppower/missinghppower.dll"],
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-action-formulas-v1",
+          "path": "rules/target-missing-hp-power.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "counted-field-item-transfers",
+      "sourceLibraries": ["cronosrework/additemcount/additemcount.dll"],
+      "name": {
+        "en": "Counted field item transfers",
+        "ru": "Количество переданных предметов в поле"
+      },
+      "description": {
+        "en": "Field scripts use the live inventory for item grants and withdrawals. The calling object receives the actual quantity transferred.",
+        "ru": "Полевые скрипты используют текущий инвентарь при выдаче и изъятии предметов. Вызывающий объект получает фактически переданное количество."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/counted-field-item-transfers.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "battle-experience-distribution",
+      "name": {
+        "en": "Party and GF experience",
+        "ru": "Опыт партии и GF"
+      },
+      "description": {
+        "en": "Active party members earn experience according to their own levels. Eligible recruited reserves earn one third of the original average. Living GFs earn experience only below their owner's level.",
+        "ru": "Участники боя получают опыт с учётом собственного уровня. Подходящие члены резерва получают треть исходного среднего значения. Живые GF получают опыт, пока их уровень ниже уровня владельца."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/battle-experience-distribution.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "healing-stat",
+      "name": {
+        "en": "Spirit-based healing",
+        "ru": "Лечение от Духа"
+      },
+      "description": {
+        "en": "Cure-type magic uses both Magic and Spirit, with a higher weight for Spirit. The same weighted stats determine the offensive input when revival magic or an item targets a living Zombie.",
+        "ru": "Лечащая магия учитывает Магию и Дух, причём Дух влияет сильнее. Те же характеристики определяют силу атаки, когда заклинание или предмет воскрешения направлены на живую цель под Зомби."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/healing-stat.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "protected-common-cards",
+      "sourceLibraries": ["cronosrework/tripletriadprotectlevel1/tripletriadprotectlevel1.dll"],
+      "name": {
+        "en": "Level 1 card protection",
+        "ru": "Защита карт 1-го уровня"
+      },
+      "description": {
+        "en": "Keeps at least one copy of each owned level 1 card during Triple Triad exchanges and Card Mod. Extra copies remain eligible for exchange or refinement.",
+        "ru": "Сохраняет последний экземпляр каждой имеющейся карты 1-го уровня при обмене в Triple Triad и переработке карт. Лишние экземпляры можно обменивать и перерабатывать."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/protected-common-cards.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "triple-triad-turn-clock",
+      "sourceLibraries": ["cronosrework/tripletriadclock/tripletriadclock.dll"],
+      "name": {
+        "en": "Triple Triad turn clock",
+        "ru": "Таймер ходов Triple Triad"
+      },
+      "description": {
+        "en": "Selected challengers set the player's time bank and add time after each completed move. Running out of time loses the round under the current trade rule.",
+        "ru": "Некоторые соперники задают запас времени игрока. После каждого завершённого хода время прибавляется. Если время истекает, игрок проигрывает партию с действующим правилом обмена."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/triple-triad-turn-clock.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "triple-triad-random-level",
+      "sourceLibraries": ["cronosrework/tripletriadrandomlevel/tripletriadrandomlevel.dll"],
+      "name": {
+        "en": "Level-based Random",
+        "ru": "Случайный уровень карт"
+      },
+      "description": {
+        "en": "Under Random, the opponent draws common cards and the player chooses a hand from a rolled opponent level. Lower levels can fill the hand. If they still offer too few cards, the player can choose from their whole collection.",
+        "ru": "При правиле «Случайно» соперник получает обычные карты, а игрок сам выбирает руку среди карт выпавшего уровня соперника. Если карт не хватает, доступны карты более низких уровней. Если и их недостаточно, можно выбрать карты из всей коллекции."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/triple-triad-random-level.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "limit-once-per-turn",
+      "name": {
+        "en": "One Limit roll per turn",
+        "ru": "Один бросок на предел за ход"
+      },
+      "description": {
+        "en": "The first Limit check in each character's ATB cycle sets that turn's availability. Returning to the same character keeps the result, including a failed roll. The player's saved preference is preserved.",
+        "ru": "Первая проверка предела в цикле ATB каждого персонажа определяет его доступность на этот ход. При возврате к персонажу результат сохраняется, в том числе неудачный. Сохранённая настройка игрока не меняется."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/limit-once-per-turn.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "return-damage-routing",
+      "sourceLibraries": ["gameenhancement/returndamageignoresdefense/returndamageignoresdefense.dll"],
+      "name": {
+        "en": "Return Damage before mitigation",
+        "ru": "Возврат урона до снижения защитой"
+      },
+      "description": {
+        "en": "Return Damage records affected physical and magical attacks before target mitigation. The returned share follows the usual Return Damage rule.",
+        "ru": "Возврат урона учитывает некоторые физические и магические атаки до снижения урона защитой цели. Доля возвращаемого урона определяется обычным правилом способности."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/return-damage-routing.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "poison-elemental-affinity",
+      "sourceLibraries": ["gameenhancement/elementalpoison/elementalpoison.dll"],
+      "name": {
+        "en": "Elemental Poison damage",
+        "ru": "Стихийный урон от яда"
+      },
+      "description": {
+        "en": "Poison ticks use the target's Poison elemental defense. Vulnerability increases damage, immunity prevents damage, and absorption restores HP.",
+        "ru": "Периодический урон от Яда учитывает стихийную защиту цели от яда. Уязвимость увеличивает урон, иммунитет предотвращает его, а поглощение восстанавливает HP."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/poison-elemental-affinity.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "signed-elemental-defense",
+      "sourceLibraries": ["gameenhancement/negativeelemdef/negativeelemdef.dll"],
+      "name": {
+        "en": "Elemental defense and weaknesses",
+        "ru": "Стихийная защита и уязвимости"
+      },
+      "description": {
+        "en": "Elemental defense uses the signed values supplied by the selected mod for magic, characters, and Guardian Forces. These values also guide manual junctions, Auto-Junction, and the defense readouts.",
+        "ru": "Стихийная защита учитывает бонусы и уязвимости, заданные модом для магии, персонажей и GF. Эти значения используются при ручной и автоматической привязке и отображаются в меню."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "cronos/elemdef.csv",
+          "sha256": "62147a9c9e6c21e59055be389bdc33d1c77596e1186a8ec92d45629688d5f91d"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-elemental-defense-v1",
+          "path": "rules/elemental-defense.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "refinement-unlock-notice",
+      "sourceLibraries": ["qualityoflife/refineunlockmessage/refineunlockmessage.dll"],
+      "name": {
+        "en": "Refinement unlock notices",
+        "ru": "Уведомления о новых рецептах"
+      },
+      "description": {
+        "en": "Shows up to two newly unlocked recipes per Guardian Force in the battle results when learned-GF refinement levels are enabled.",
+        "ru": "Если для переработки требуется уровень GF, в результатах боя показывается до двух новых рецептов на каждого GF."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        },
+        {
+          "path": "menu/mngrp.bin",
+          "sha256": "9f7bd609744e8c7eab03e530e937e2f5d1bddefa680a6fac4b86847ed19aa595"
+        },
+        {
+          "path": "menu/mngrphd.bin",
+          "sha256": "30949200effcfa37f9417f4d83f657368c4af0fde8d24965324bb0a2d4e8bc65"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-menu-rules-v1",
+          "path": "rules/refinement-unlock-notice.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "shiny-enemy-variants",
+      "sourceLibraries": ["cronosrework/shiny/shiny.dll"],
+      "name": {
+        "en": "Shiny monsters",
+        "ru": "Редкая окраска монстров"
+      },
+      "description": {
+        "en": "Uses the party’s Luck to roll once per species in random encounters. Shiny monsters use the selected palettes and reward rules.",
+        "ru": "В случайном бою для каждого вида монстров один раз разыгрывается редкая окраска с учётом удачи отряда. Для таких монстров действуют выбранные палитры и правила наград."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "cronos/shiny.csv",
+          "sha256": "17aaceb96976f4238d14af96d76a252b596e30597dcfc203e1d47f43db6b7e4d"
+        },
+        {
+          "path": "cronos/shiny_palettes.bin",
+          "sha256": "b2928d020c1f1bfdbd930c2e3c3615bf4e30dd3ae62fcd2c682ec2d52ceb6c98"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-enemy-variants-v1",
+          "path": "rules/shiny-enemy-variants.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "guardian-force-boost-tuning",
+      "sourceLibraries": ["difficultybalance/gfboosttuning/gfboosttuning.dll"],
+      "name": {
+        "en": "Guardian Force Boost timing",
+        "ru": "Параметры Boost для GF"
+      },
+      "description": {
+        "en": "Uses the selected starting and reset percentages, display, and safe and red window lengths. A summon with no Boost press uses the selected untouched percentage.",
+        "ru": "Использует начальное и сбрасываемое значения Boost, отображение и длительность безопасного окна и красного крестика из таблицы мода. Если Boost не нажимали, действует отдельный процент."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "cronos/gf_boost_tuning.csv",
+          "sha256": "b9346793db2cc933dc06e53960f0d6374033457fda51b806fff5b3690eaa53bc"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-guardian-boost-v1",
+          "path": "rules/guardian-boost.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "quistis-devour",
+      "sourceLibraries": ["gameenhancement/quistisdevour/quistisdevour.dll"],
+      "name": {
+        "en": "Quistis’s Devour Limit",
+        "ru": "Лимит Квистис Devour"
+      },
+      "description": {
+        "en": "Lets Quistis choose Devour or Blue Magic. Uses the selected Devour chances, victory spoils, and quantities for teaching Blue Magic.",
+        "ru": "Квистис может выбрать Devour или Blue Magic. Шанс Devour, трофеи за победу и количество предметов для изучения Blue Magic берутся из таблицы мода."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "cronos/quistis_devour.csv",
+          "sha256": "a9974737307ee7ea4761268ed3fbb72133489dd3d3b140267a16317bc452cc29"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-devour-rules-v1",
+          "path": "rules/devour.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "omega-fixed-level",
+      "name": {
+        "en": "Omega Weapon level",
+        "ru": "Уровень Omega Weapon"
+      },
+      "description": {
+        "en": "Omega Weapon enters battle at level 100.",
+        "ru": "Omega Weapon вступает в бой на 100-м уровне."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-enemy-fixed-level-v1",
+          "path": "tables/enemy-levels/omega.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "gf-junction-lesson-unavailable",
+      "name": {
+        "en": "GF Junction lesson notice",
+        "ru": "Сообщение об уроке привязки GF"
+      },
+      "description": {
+        "en": "Shows a dismissible notice in the GF Junction lesson because the selected kernel changes its demonstration abilities.",
+        "ru": "Показывает сообщение вместо урока привязки GF, поскольку выбранный kernel изменяет умения из демонстрации."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-tutorial-unavailability-v1",
+          "path": "tables/tutorial-unavailability.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "guardian-force-ability-identities",
+      "name": {
+        "en": "GF ability identities",
+        "ru": "Идентификаторы умений GF"
+      },
+      "description": {
+        "en": "Preserves original GF ability identities in Memoria and translates the reviewed kernel, New Game and teaching item references.",
+        "ru": "Сохраняет исходные идентификаторы умений GF в Memoria и переводит проверенные ссылки в kernel, новой игре и предметах обучения."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gf-ability-identities-v1",
+          "path": "tables/gf-ability-identities.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "psx-organ-interaction",
+      "name": {
+        "en": "PSX organ interaction",
+        "ru": "Орган из версии PSX"
+      },
+      "description": {
+        "en": "Preserves the organ and waterway interactions selected by the Cronos profile.",
+        "ru": "Сохраняет взаимодействия с органом и механизмами водного пути в профиле Cronos."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-field-script-v1",
+          "path": "field-scripts/fewor2.json"
+        },
+        {
+          "contract": "native-field-script-v1",
+          "path": "field-scripts/fewater1.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "consumable-reflect",
+      "sourceLibraries": [
+        "gameenhancement/oneshotreflect/oneshotreflect.dll"
+      ],
+      "name": {
+        "en": "Single-use Reflect",
+        "ru": "Одноразовый Reflect"
+      },
+      "description": {
+        "en": "Reflect deflects one eligible spell and breaks on impact.",
+        "ru": "Reflect отражает одно подходящее заклинание. При попадании барьер разрушается."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/consumable-reflect.json"
+        },
+        {
+          "contract": "native-battle-status-barriers-v1",
+          "path": "tables/battle-status-barriers/reflect.json"
+        },
+        {
+          "contract": "native-effect-presentation-v1",
+          "path": "tables/effect-presentation/359-entity-shatter.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "summon-item-guardian-recovery",
+      "sourceLibraries": [
+        "cronosrework/mooglecharm/mooglecharm.dll"
+      ],
+      "name": {
+        "en": "Moogle Charm recovery",
+        "ru": "Лечение GF предметом Moogle Charm"
+      },
+      "description": {
+        "en": "Moogle Charm restores 22% of maximum HP to each GF junctioned to the target, including knocked-out GFs.",
+        "ru": "Moogle Charm восстанавливает 22% максимального HP каждому GF, привязанному к цели, и оживляет павших GF."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/summon-item-recovery.json"
+        },
+        {
+          "contract": "native-effect-presentation-v1",
+          "path": "tables/effect-presentation/096-summon-recovery-timing.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "multi-item-command",
+      "sourceLibraries": ["gameenhancement/witemsplit/witemsplit.dll"],
+      "name": {
+        "en": "W-Item and split item actions",
+        "ru": "W-Item и раздельное применение предметов"
+      },
+      "description": {
+        "en": "An equipped W-Item command offers Single and Double. Double reserves two items and resolves each separately, with reactions between them. Availability follows learned GF abilities. The reviewed Cronos New Game profile has no learning path for this command.",
+        "ru": "Экипированная команда W-Item предлагает один или два предмета. Двойной выбор резервирует два предмета и применяет их по очереди, с реакциями между ходами. Доступность зависит от выученных умений GF. В проверенном профиле новой игры Cronos путь изучения этой команды отсутствует."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/multi-item-command.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "stock-identities",
+      "name": {
+        "en": "Saved item and spell stock",
+        "ru": "Запасы предметов и магии"
+      },
+      "description": {
+        "en": "When changing profiles, preserve the quantities of items and spells that keep their role. Remove the stock of replaced entries.",
+        "ru": "При смене профиля сохраняет количество предметов и заклинаний с прежним назначением и сбрасывает запас заменённых."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        },
+        {
+          "path": "menu/mitem.bin",
+          "sha256": "031532de4a72e991caec44a67904d569e54bf8fb7a168386f3df1adf48ff99cf"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "saved-stock-identities-v1",
+          "path": "tables/saved-stock-identities.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "arctic-wind-presentation",
+      "name": {
+        "en": "Arctic Wind presentation",
+        "ru": "Анимация Arctic Wind"
+      },
+      "description": {
+        "en": "Arctic Wind uses its selected camera, sound, and target-centered ice trail.",
+        "ru": "Arctic Wind использует камеру и звук из мода и создаёт ледяной след у цели."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        },
+        {
+          "path": "fujineffects/effect_350.fxprog",
+          "sha256": "2068072794cc23d340d43c0c3ae7db56c49f97e3afe4450791a646daff79598c"
+        },
+        {
+          "path": "sfx/battle_1338.ogg",
+          "sha256": "78b124e461f0384b052590666bb317e594fe95f1b2e12cb179fc0770065fed5a"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/350-native-program-alias.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "smoke-grenade-presentation",
+      "name": {
+        "en": "Smoke Grenade presentation",
+        "ru": "Анимация Smoke Grenade"
+      },
+      "description": {
+        "en": "Smoke Grenade launches a canister with a smoke trail and emits a cloud at the landing point.",
+        "ru": "Smoke Grenade запускает гранату с дымовым следом и создаёт облако дыма при приземлении."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        },
+        {
+          "path": "magic/smokegr.tim",
+          "sha256": "bd98810c9a42d2a751c2835dac05d185df0db788990426572457e647a0387028"
+        },
+        {
+          "path": "fujineffects/effect_360.fxprog",
+          "sha256": "51f71511eaed77f9c27587152e4afb3734d5d77291254bde371418947cd6174d"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/360-native-program-alias.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "greater-potion-presentation",
+      "name": {
+        "en": "Greater Potion presentation",
+        "ru": "Анимация Greater Potion"
+      },
+      "description": {
+        "en": "Greater Potion uses two rings, the selected camera timing, and its authored particle motion.",
+        "ru": "Greater Potion использует два кольца, время камеры и движение частиц из мода."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        },
+        {
+          "path": "fujineffects/effect_355.fxprog",
+          "sha256": "21b82a2523c818fd2ae6178643f6ecf9378b1800d333f74b2b17bf9878fd392b"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/355-native-program-alias.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "cure-potion-presentation",
+      "name": {
+        "en": "Cure and Potion presentation",
+        "ru": "Анимации Cure и Potion"
+      },
+      "description": {
+        "en": "Cure and Potion use their selected camera timing. Cure uses its new texture, and Potion uses the authored ring and particles.",
+        "ru": "Cure и Potion используют время камеры из мода. Cure использует новую текстуру, а Potion — изменённые кольцо и частицы."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        },
+        {
+          "path": "magic/curesq.tim",
+          "sha256": "af485fc7237e933beaac7a33af3b752410c8459b218d7574064c068f5ec3cc8e"
+        },
+        {
+          "path": "fujineffects/effect_353.fxprog",
+          "sha256": "7bd3cf07abae6945117874db58d10ef2a72e42e3e7282f6871044e3952a3f7ff"
+        },
+        {
+          "path": "fujineffects/effect_356.fxprog",
+          "sha256": "c70bd95e3797ad888713ce96681930c50f0560517140fa67921103519cb2dfdf"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/353-native-program-alias.json"
+        },
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/356-native-program-alias.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "cura-curaga-presentation",
+      "name": {
+        "en": "Cura and Curaga presentation",
+        "ru": "Анимации Cura и Curaga"
+      },
+      "description": {
+        "en": "Cura and Curaga use the selected textures and camera timing. Cura also uses its selected aura shape.",
+        "ru": "Cura и Curaga используют текстуры и время камеры из мода. Cura также использует изменённую форму ауры."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        },
+        {
+          "path": "magic/curasq.tim",
+          "sha256": "513bd3d5084275b8bef2cbedd55d1a39b8ab8815a7906a38eb490e38e3c65f4e"
+        },
+        {
+          "path": "magic/curagasq.tim",
+          "sha256": "ef98bc2c476daea743d6f7d0644175b7eb9280e446631ce1a368d8083bbe62c1"
+        },
+        {
+          "path": "fujineffects/effect_357.fxprog",
+          "sha256": "ad97c7891bc4e43d83691ef0d39b47bfb82edae308997cf628c2fe12eacd15fd"
+        },
+        {
+          "path": "fujineffects/effect_358.fxprog",
+          "sha256": "1e085ac2f9678979192003bf5c50c45dd087edae853e4a660eddad352b21e192"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/357-native-program-alias.json"
+        },
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/358-native-program-alias.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "bio-cinematic",
+      "name": {
+        "en": "Bio cinematic",
+        "ru": "Анимация Bio"
+      },
+      "description": {
+        "en": "Bio uses its own cinematic files with the existing Disease Breath renderer.",
+        "ru": "Bio использует собственные файлы анимации и эффект Disease Breath."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+        },
+        {
+          "path": "magic/mag348_b.00",
+          "sha256": "b6cec6c63f27d5f98902ed1231b1574d10154e19f46250f2831883c409b7309d"
+        },
+        {
+          "path": "magic/mag348_b.01",
+          "sha256": "7f152bf3c71db21ae9945ab39c2662732819624757cb011dd53cfdfe66f915cf"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-cinematic-program-alias-v1",
+          "path": "tables/effect-presentation/349-cinematic-program-alias.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "ice-spell-effects",
+      "name": {
+        "en": "Shiva spell effects",
+        "ru": "Эффекты заклинаний Шивы"
+      },
+      "description": {
+        "en": "Three new ice spells use the Blizzard, Blizzara and Blizzaga animations with the alternate textures supplied by Cronos.",
+        "ru": "Три новых ледяных заклинания используют анимации Blizzard, Blizzara и Blizzaga с текстурами из Cronos."
+      },
+      "requiresAll": [
+        "ice-effect-binding-member-01",
+        "ice-effect-binding-member-02",
+        "ice-effect-binding-member-03",
+        "ice-effect-binding-member-04",
+        "ice-effect-binding-member-05",
+        "ice-effect-binding-member-06",
+        "ice-effect-binding-member-07",
+        "ice-effect-binding-member-08",
+        "ice-effect-binding-member-09",
+        "ice-effect-binding-member-10",
+        "ice-effect-binding-member-11",
+        "ice-effect-binding-member-12",
+        "ice-effect-binding-member-13",
+        "ice-effect-binding-member-14",
+        "ice-effect-binding-member-15"
+      ],
+      "mount": [
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/346-native-program-alias.json"
+        },
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/347-native-program-alias.json"
+        },
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/348-native-program-alias.json"
+        }
+      ],
+      "defaultEnabled": true
+    }
+  ]
+}

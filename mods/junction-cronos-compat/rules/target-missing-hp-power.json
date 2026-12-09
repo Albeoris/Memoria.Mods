@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "formulas": [
+    {
+      "attackType": 30,
+      "damage": "Magic",
+      "statuses": "Apply",
+      "targetMissingHpPower": {
+        "maximumBonus": 18,
+        "missingPercentForMaximum": 90
+      }
+    }
+  ]
+}

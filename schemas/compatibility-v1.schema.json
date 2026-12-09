@@ -53,6 +53,20 @@
         { "required": ["directiveFingerprint"], "properties": { "directiveFingerprint": { "$ref": "#/$defs/digest" } } }
       ]
     },
+    "profileAdmission": {
+      "type": "object",
+      "required": ["parentArchiveSha256", "substitutedRequirements"],
+      "additionalProperties": false,
+      "properties": {
+        "parentArchiveSha256": { "$ref": "#/$defs/digest" },
+        "substitutedRequirements": {
+          "type": "array",
+          "maxItems": 64,
+          "uniqueItems": true,
+          "items": { "type": "string", "format": "uuid", "not": { "const": "00000000-0000-0000-0000-000000000000" } }
+        }
+      }
+    },
     "metadata": {
       "type": "object",
       "required": ["id", "kind", "parent", "targetProfile", "executableSha256", "fingerprintFormat", "requiredCapabilities", "sections"],
@@ -63,9 +77,13 @@
         "targetProfile": { "$ref": "#/$defs/id" },
         "executableSha256": { "$ref": "#/$defs/digest" },
         "fingerprintFormat": { "const": "hext-rva-write-le-v1" },
-        "requiredCapabilities": { "type": "array", "minItems": 1, "maxItems": 32, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
-        "sections": { "type": "array", "minItems": 1, "maxItems": 1024, "items": { "$ref": "#/$defs/section" } }
-      }
+        "requiredCapabilities": { "type": "array", "minItems": 1, "maxItems": 128, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+        "sections": { "type": "array", "minItems": 1, "maxItems": 1024, "items": { "$ref": "#/$defs/section" } },
+        "profileAdmission": { "$ref": "#/$defs/profileAdmission" }
+      },
+      "if": { "required": ["profileAdmission"] },
+      "then": { "properties": { "requiredCapabilities": { "contains": { "const": "junction-profile-admission-v1" } } } },
+      "else": { "properties": { "requiredCapabilities": { "not": { "contains": { "const": "junction-profile-admission-v1" } } } } }
     },
     "release": {
       "$ref": "#/$defs/metadata",
@@ -75,6 +93,8 @@
         "manifestSha256": { "$ref": "#/$defs/digest" },
         "latest": { "$ref": "official-v1.schema.json#/$defs/release" }
       },
+      "if": { "required": ["profileAdmission"] },
+      "then": { "properties": { "target": { "const": { "game": "FFVIII", "editions": ["Classic"], "languages": ["en"] } } } },
       "unevaluatedProperties": false
     },
     "catalog": {
@@ -101,7 +121,13 @@
       "additionalProperties": false,
       "properties": {
         "path": { "$ref": "#/$defs/path" },
-        "sha256": { "$ref": "#/$defs/digest" }
+        "sha256": { "$ref": "#/$defs/digest" },
+        "alternateSha256": {
+          "type": ["array", "null"],
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/digest" }
+        }
       }
     },
     "mount": {
@@ -109,9 +135,22 @@
       "required": ["contract", "path"],
       "additionalProperties": false,
       "properties": {
-        "contract": { "$ref": "#/$defs/id" },
+        "contract": { "$ref": "#/$defs/id", "not": { "const": "native-draw-point-data-v1" } },
         "path": { "$ref": "#/$defs/path", "pattern": "\\.json$" }
       }
+    },
+    "decode": {
+      "type": "object",
+      "required": ["contract", "section"],
+      "additionalProperties": false,
+      "properties": {
+        "contract": { "$ref": "#/$defs/id" },
+        "section": { "$ref": "#/$defs/id" },
+        "documentSha256": { "$ref": "#/$defs/digest" }
+      },
+      "if": { "properties": { "contract": { "const": "native-draw-point-data-v1" } } },
+      "then": { "required": ["documentSha256"] },
+      "else": { "not": { "required": ["documentSha256"] } }
     },
     "feature": {
       "type": "object",
@@ -121,11 +160,25 @@
         "id": { "$ref": "#/$defs/id" },
         "name": { "$ref": "#/$defs/translations" },
         "description": { "$ref": "#/$defs/translations" },
-        "requiresAll": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+        "notice": { "$ref": "#/$defs/translations" },
+        "reviewedEquivalent": { "type": "boolean" },
+        "sourceLibraries": { "type": "array", "minItems": 1, "maxItems": 64, "uniqueItems": true, "items": { "allOf": [{ "$ref": "#/$defs/path" }, { "pattern": "^[^A-Z\\\\]+\\.dll$" }] } },
+        "requiresAll": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+        "covers": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
         "requiresResources": { "type": ["array", "null"], "maxItems": 64, "items": { "$ref": "#/$defs/resource" } },
-        "mount": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/mount" } },
+        "mount": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/mount" } },
+        "decode": { "type": ["array", "null"], "maxItems": 8, "uniqueItems": true, "items": { "$ref": "#/$defs/decode" } },
         "defaultEnabled": { "type": "boolean" }
-      }
+      },
+      "dependentRequired": { "reviewedEquivalent": ["notice"] },
+      "if": { "required": ["notice"] },
+      "then": { "properties": {
+        "mount": { "maxItems": 0 }, "decode": { "maxItems": 0 }, "covers": { "maxItems": 0 }, "defaultEnabled": { "const": false }
+      } },
+      "else": { "anyOf": [
+        { "properties": { "mount": { "minItems": 1 } } },
+        { "required": ["decode"], "properties": { "decode": { "type": "array", "minItems": 1 } } }
+      ] }
     },
     "manifest": {
       "$ref": "#/$defs/metadata",
@@ -133,8 +186,14 @@
       "properties": {
         "schemaVersion": { "const": 1 },
         "version": { "$ref": "official-v1.schema.json#/$defs/version" },
-        "features": { "type": "array", "minItems": 1, "maxItems": 256, "items": { "$ref": "#/$defs/feature" } }
+        "features": { "type": "array", "minItems": 1, "maxItems": 1024, "items": { "$ref": "#/$defs/feature" } }
       },
+      "if": { "not": { "required": ["profileAdmission"] } },
+      "then": { "properties": { "features": { "items": { "properties": { "requiresAll": { "minItems": 1 } } } } } },
+      "allOf": [{
+        "if": { "properties": { "features": { "contains": { "required": ["sourceLibraries"] } } } },
+        "then": { "required": ["profileAdmission"], "properties": { "requiredCapabilities": { "contains": { "const": "junction-source-libraries-v1" } } } }
+      }],
       "unevaluatedProperties": false
     }
   }

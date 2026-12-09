@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "tuning": [
+    { "setting": "IndividualBattleExperience", "value": 1 },
+    { "setting": "ReserveExperienceDivisor", "value": 3 },
+    { "setting": "GuardianExperienceBelowOwnerLevel", "value": 1 }
+  ]
+}

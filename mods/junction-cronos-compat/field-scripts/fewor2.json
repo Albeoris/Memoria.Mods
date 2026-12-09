@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "fieldId": 594,
+  "fieldName": "fewor2",
+  "baseProgramSha256": "23cec064deec69c34b328f1c0f8fe4bd76c472adf860b1840eeb06848ff8e06e",
+  "languages": [
+    "en"
+  ],
+  "dialogue": {
+    "organKeys": {
+      "en": "{Key Confirm} Do\n{Key Cards} Re\n{Key Menu} Mi\n{Key Cancel} Fa\n{Key 34} So\n{Key 35} La\n{Key EscapeKey1} Ti\n{Key EscapeKey2} Do\n\n{Key EndConcertKey} Stop playing"
+    }
+  },
+  "edits": [
+    {
+      "scriptPointer": 41,
+      "operation": 206,
+      "title": "Show the eight organ keys",
+      "expect": [
+        117440515
+      ],
+      "actions": [
+        {"text": "organKeys"}
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "name": "organKey5_sol",
+      "scriptOnly": true,
+      "handlers": [
+        {
+          "name": "keys",
+          "event": "update",
+          "actions": [
+            {"label": "poll"},
+            {"opcode": "PSHM_B", "parameter": 1025},
+            {"opcode": "PSHN_L", "parameter": 1},
+            {"opcode": "CAL", "parameter": 6},
+            {"opcode": "JPF", "target": "next"},
+            {"opcode": "PSHN_L", "parameter": 4},
+            {"opcode": "KEYSCAN"},
+            {"opcode": "PSHI_L", "parameter": 0},
+            {"opcode": "JPF", "target": "release"},
+            {"opcode": "PSHM_B", "parameter": 1032},
+            {"opcode": "JPF", "target": "play"},
+            {"opcode": "JMP", "target": "next"},
+            {"label": "play"},
+            {"opcode": "PSHN_L", "parameter": 1},
+            {"opcode": "POPM_B", "parameter": 1032},
+            {"opcode": "PSHN_L", "parameter": 127},
+            {"opcode": "PSHN_L", "parameter": 128},
+            {"opcode": "PSHN_L", "parameter": 16},
+            {"opcode": "EFFECTPLAY2", "parameter": 4},
+            {"opcode": "PSHM_B", "parameter": 1027},
+            {"opcode": "PSHN_L", "parameter": 2},
+            {"opcode": "CAL", "parameter": 6},
+            {"opcode": "JPF", "target": "remember"},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 377},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 1027},
+            {"label": "remember"},
+            {"opcode": "PSHM_B", "parameter": 377},
+            {"opcode": "PSHN_L", "parameter": 16},
+            {"opcode": "CAL", "parameter": 13},
+            {"opcode": "POPM_B", "parameter": 377},
+            {"opcode": "JMP", "target": "next"},
+            {"label": "release"},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 1032},
+            {"label": "next"},
+            {"opcode": "JMP", "target": "poll"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "organKey6_la",
+      "scriptOnly": true,
+      "handlers": [
+        {
+          "name": "keys",
+          "event": "update",
+          "actions": [
+            {"label": "poll"},
+            {"opcode": "PSHM_B", "parameter": 1025},
+            {"opcode": "PSHN_L", "parameter": 1},
+            {"opcode": "CAL", "parameter": 6},
+            {"opcode": "JPF", "target": "next"},
+            {"opcode": "PSHN_L", "parameter": 8},
+            {"opcode": "KEYSCAN"},
+            {"opcode": "PSHI_L", "parameter": 0},
+            {"opcode": "JPF", "target": "release"},
+            {"opcode": "PSHM_B", "parameter": 1033},
+            {"opcode": "JPF", "target": "play"},
+            {"opcode": "JMP", "target": "next"},
+            {"label": "play"},
+            {"opcode": "PSHN_L", "parameter": 1},
+            {"opcode": "POPM_B", "parameter": 1033},
+            {"opcode": "PSHN_L", "parameter": 127},
+            {"opcode": "PSHN_L", "parameter": 128},
+            {"opcode": "PSHN_L", "parameter": 32},
+            {"opcode": "EFFECTPLAY2", "parameter": 5},
+            {"opcode": "PSHM_B", "parameter": 1027},
+            {"opcode": "PSHN_L", "parameter": 2},
+            {"opcode": "CAL", "parameter": 6},
+            {"opcode": "JPF", "target": "remember"},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 377},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 1027},
+            {"label": "remember"},
+            {"opcode": "PSHM_B", "parameter": 377},
+            {"opcode": "PSHN_L", "parameter": 32},
+            {"opcode": "CAL", "parameter": 13},
+            {"opcode": "POPM_B", "parameter": 377},
+            {"opcode": "JMP", "target": "next"},
+            {"label": "release"},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 1033},
+            {"label": "next"},
+            {"opcode": "JMP", "target": "poll"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "organKey7_ti",
+      "scriptOnly": true,
+      "handlers": [
+        {
+          "name": "keys",
+          "event": "update",
+          "actions": [
+            {"label": "poll"},
+            {"opcode": "PSHM_B", "parameter": 1025},
+            {"opcode": "PSHN_L", "parameter": 1},
+            {"opcode": "CAL", "parameter": 6},
+            {"opcode": "JPF", "target": "next"},
+            {"opcode": "PSHN_L", "parameter": 1},
+            {"opcode": "KEYSCAN"},
+            {"opcode": "PSHI_L", "parameter": 0},
+            {"opcode": "JPF", "target": "release"},
+            {"opcode": "PSHM_B", "parameter": 1034},
+            {"opcode": "JPF", "target": "play"},
+            {"opcode": "JMP", "target": "next"},
+            {"label": "play"},
+            {"opcode": "PSHN_L", "parameter": 1},
+            {"opcode": "POPM_B", "parameter": 1034},
+            {"opcode": "PSHN_L", "parameter": 127},
+            {"opcode": "PSHN_L", "parameter": 128},
+            {"opcode": "PSHN_L", "parameter": 64},
+            {"opcode": "EFFECTPLAY2", "parameter": 6},
+            {"opcode": "PSHM_B", "parameter": 1027},
+            {"opcode": "PSHN_L", "parameter": 2},
+            {"opcode": "CAL", "parameter": 6},
+            {"opcode": "JPF", "target": "remember"},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 377},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 1027},
+            {"label": "remember"},
+            {"opcode": "PSHM_B", "parameter": 377},
+            {"opcode": "PSHN_L", "parameter": 64},
+            {"opcode": "CAL", "parameter": 13},
+            {"opcode": "POPM_B", "parameter": 377},
+            {"opcode": "JMP", "target": "next"},
+            {"label": "release"},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 1034},
+            {"label": "next"},
+            {"opcode": "JMP", "target": "poll"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "organKey8_upperDo",
+      "scriptOnly": true,
+      "handlers": [
+        {
+          "name": "keys",
+          "event": "update",
+          "actions": [
+            {"label": "poll"},
+            {"opcode": "PSHM_B", "parameter": 1025},
+            {"opcode": "PSHN_L", "parameter": 1},
+            {"opcode": "CAL", "parameter": 6},
+            {"opcode": "JPF", "target": "next"},
+            {"opcode": "PSHN_L", "parameter": 2},
+            {"opcode": "KEYSCAN"},
+            {"opcode": "PSHI_L", "parameter": 0},
+            {"opcode": "JPF", "target": "release"},
+            {"opcode": "PSHM_B", "parameter": 1035},
+            {"opcode": "JPF", "target": "play"},
+            {"opcode": "JMP", "target": "next"},
+            {"label": "play"},
+            {"opcode": "PSHN_L", "parameter": 1},
+            {"opcode": "POPM_B", "parameter": 1035},
+            {"opcode": "PSHN_L", "parameter": 127},
+            {"opcode": "PSHN_L", "parameter": 128},
+            {"opcode": "PSHN_L", "parameter": 128},
+            {"opcode": "EFFECTPLAY2", "parameter": 7},
+            {"opcode": "PSHM_B", "parameter": 1027},
+            {"opcode": "PSHN_L", "parameter": 2},
+            {"opcode": "CAL", "parameter": 6},
+            {"opcode": "JPF", "target": "remember"},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 377},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 1027},
+            {"label": "remember"},
+            {"opcode": "PSHM_B", "parameter": 377},
+            {"opcode": "PSHN_L", "parameter": 128},
+            {"opcode": "CAL", "parameter": 13},
+            {"opcode": "POPM_B", "parameter": 377},
+            {"opcode": "JMP", "target": "next"},
+            {"label": "release"},
+            {"opcode": "PSHN_L", "parameter": 0},
+            {"opcode": "POPM_B", "parameter": 1035},
+            {"label": "next"},
+            {"opcode": "JMP", "target": "poll"}
+          ]
+        }
+      ]
+    }
+  ]
+}

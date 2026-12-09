@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "refinementUnlockNotification": {
+    "maximumNoticesPerGuardian": 2,
+    "messages": {
+      "en": "{guardian} can now refine {output}!",
+      "ru": "Теперь {guardian} может создать {output}!"
+    }
+  }
+}

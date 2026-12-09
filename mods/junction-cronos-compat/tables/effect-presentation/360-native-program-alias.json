@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "effect": 360,
+  "operation": "cannon-smoke-alias",
+  "sourceEffect": 151,
+  "texture": "smokegr.tim",
+  "cameraDurationMultiplier": 2,
+  "smoke": {
+    "paletteRow": 249,
+    "hold": 12,
+    "thinRandom": 10,
+    "thinTicks": 14,
+    "cloud": {
+      "count": 140,
+      "delay": 5,
+      "jitter": 60,
+      "speedMinimum": 60,
+      "speedRandom": 200,
+      "riseMinimum": 20,
+      "riseRandom": 170,
+      "brake": 5,
+      "startSize": 768,
+      "minimumSize": 3072,
+      "randomSize": 2560,
+      "grow": 4,
+      "firstFrame": 2,
+      "frameCount": 14,
+      "spin": 6,
+      "driftUp": 4,
+      "turbulence": 6,
+      "swell": 4,
+      "red": 118,
+      "green": 118,
+      "blue": 118,
+      "subtract": 118,
+      "shadeRandom": 30,
+      "topLight": 40
+    },
+    "canister": {
+      "size": 1024,
+      "spin": 300,
+      "shade": 40,
+      "subtract": 255,
+      "frame": 9
+    },
+    "trail": {
+      "perPoint": 2,
+      "jitter": 60,
+      "size": 896,
+      "randomSize": 512,
+      "grow": 80,
+      "life": 12,
+      "rise": 6,
+      "shade": 110,
+      "subtract": 120
+    }
+  }
+}

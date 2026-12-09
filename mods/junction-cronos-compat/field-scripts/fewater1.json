@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "fieldId": 589,
+  "fieldName": "fewater1",
+  "baseProgramSha256": "8c2d75150b17335615938780463b93a7e02fe0694f17d9b5a98c1173dd80d8e5",
+  "languages": [
+    "en"
+  ],
+  "edits": [
+    {
+      "scriptPointer": 33,
+      "operation": 179,
+      "title": "Give each key its own barrier",
+      "expect": [
+        117440513,
+        117440586,
+        369098761
+      ],
+      "actions": []
+    },
+    {
+      "scriptPointer": 33,
+      "operation": 188,
+      "title": "Select the barrier for this key",
+      "expect": [
+        117440588
+      ],
+      "actions": [
+        {"opcode": "PSHN_L", "parameter": 74}
+      ]
+    },
+    {
+      "scriptPointer": 33,
+      "operation": 190,
+      "title": "Give each key its own barrier",
+      "expect": [
+        117440513,
+        117440590,
+        369098761
+      ],
+      "actions": []
+    },
+    {
+      "scriptPointer": 33,
+      "operation": 199,
+      "title": "Select the barrier for this key",
+      "expect": [
+        117440592
+      ],
+      "actions": [
+        {"opcode": "PSHN_L", "parameter": 76}
+      ]
+    },
+    {
+      "scriptPointer": 33,
+      "operation": 201,
+      "title": "Give each key its own barrier",
+      "expect": [
+        117440513,
+        117440594,
+        369098761
+      ],
+      "actions": []
+    },
+    {
+      "scriptPointer": 33,
+      "operation": 210,
+      "title": "Select the barrier for this key",
+      "expect": [
+        117440596
+      ],
+      "actions": [
+        {"opcode": "PSHN_L", "parameter": 78}
+      ]
+    },
+    {
+      "scriptPointer": 33,
+      "operation": 212,
+      "title": "Give each key its own barrier",
+      "expect": [
+        117440513,
+        117440598,
+        369098761
+      ],
+      "actions": []
+    },
+    {
+      "scriptPointer": 33,
+      "operation": 215,
+      "title": "Apply the upper four key bits",
+      "expect": [],
+      "actions": [
+        {"opcode": "PSHM_B", "parameter": 377},
+        {"opcode": "PSHN_L", "parameter": 16},
+        {"opcode": "CAL", "parameter": 12},
+        {"opcode": "JPF", "target": "barrier4"},
+        {"opcode": "JMP", "target": "note5"},
+        {"label": "barrier4"},
+        {"opcode": "PSHN_L", "parameter": 1},
+        {"opcode": "PSHN_L", "parameter": 80},
+        {"opcode": "REQEW", "parameter": 9},
+        {"label": "note5"},
+        {"opcode": "PSHM_B", "parameter": 377},
+        {"opcode": "PSHN_L", "parameter": 32},
+        {"opcode": "CAL", "parameter": 12},
+        {"opcode": "JPF", "target": "barrier5"},
+        {"opcode": "JMP", "target": "note6"},
+        {"label": "barrier5"},
+        {"opcode": "PSHN_L", "parameter": 1},
+        {"opcode": "PSHN_L", "parameter": 82},
+        {"opcode": "REQEW", "parameter": 9},
+        {"label": "note6"},
+        {"opcode": "PSHM_B", "parameter": 377},
+        {"opcode": "PSHN_L", "parameter": 64},
+        {"opcode": "CAL", "parameter": 12},
+        {"opcode": "JPF", "target": "barrier6"},
+        {"opcode": "JMP", "target": "note7"},
+        {"label": "barrier6"},
+        {"opcode": "PSHN_L", "parameter": 1},
+        {"opcode": "PSHN_L", "parameter": 84},
+        {"opcode": "REQEW", "parameter": 9},
+        {"label": "note7"},
+        {"opcode": "PSHM_B", "parameter": 377},
+        {"opcode": "PSHN_L", "parameter": 128},
+        {"opcode": "CAL", "parameter": 12},
+        {"opcode": "JPF", "target": "barrier7"},
+        {"opcode": "JMP", "target": "note8"},
+        {"label": "barrier7"},
+        {"opcode": "PSHN_L", "parameter": 1},
+        {"opcode": "PSHN_L", "parameter": 86},
+        {"opcode": "REQEW", "parameter": 9},
+        {"label": "note8"}
+      ],
+      "anchor": 167772537
+    },
+    {
+      "scriptPointer": 33,
+      "operation": 216,
+      "title": "Require all eight notes for the complete chord",
+      "expect": [
+        117440527
+      ],
+      "actions": [
+        {"opcode": "PSHN_L", "parameter": 255}
+      ]
+    }
+  ]
+}

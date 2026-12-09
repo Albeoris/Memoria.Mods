@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "wait": {
+    "pauseInActionLists": true,
+    "pauseForTarget": true,
+    "pauseForMagicCastCount": true,
+    "pauseForSlotSearch": false,
+    "pauseDuringEscape": true,
+    "forceWait": true,
+    "pauseEscapeClock": true
+  }
+}

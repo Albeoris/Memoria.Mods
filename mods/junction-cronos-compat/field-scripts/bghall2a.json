@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "fieldId": 169,
+  "fieldName": "bghall2a",
+  "baseProgramSha256": "1a51630e394b31b37255e7e0b095add8502605ccafc225e718ed8a9288de67b3",
+  "languages": ["en"],
+  "edits": [
+    {
+      "scriptPointer": 94,
+      "operation": 944,
+      "expect": [117440598],
+      "actions": [
+        {
+          "opcode": "PSHN_L",
+          "parameter": 16
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "effect": 96,
+  "operation": "summon-recovery-timing",
+  "summonRecoveryTiming": {
+    "holdTicks": 0,
+    "musicRecoveryStep": 127,
+    "cameraSegment": 10,
+    "cameraSpeedLimit": 128,
+    "stageRecoveryStep": 512,
+    "enemyRecoveryStep": 512
+  }
+}

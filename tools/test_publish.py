@@ -216,6 +216,10 @@ class PublicationTests(unittest.TestCase):
         folder, original = self.create_compatibility()
         for field, value, message in (
             ("requiresAll", ["absent"], "distinct declared sections"),
+            ("requiresAll", [], "distinct declared sections"),
+            ("covers", ["absent"], "distinct required sections"),
+            ("covers", ["example", "example"], "distinct required sections"),
+            ("covers", None, "distinct required sections"),
             ("mount", [{"contract": "unknown", "path": "rules/example.json"}], "declared native contract"),
             ("mount", [{"contract": "native-gf-rules-v1", "path": "../example.json"}], "Non-portable resource path"),
         ):
@@ -258,6 +262,51 @@ class PublicationTests(unittest.TestCase):
         self.run_publication()
         self.assertEqual(second, self.host.read_catalog(COMPATIBILITY_FILE))
 
+    def test_profile_admission_is_pinned_in_manifest_and_hidden_index(self):
+        folder, source = self.create_compatibility()
+        source["parent"]["versionRange"] = "[2.13,2.13]"
+        source["target"]["editions"] = ["Classic"]
+        source["requiredCapabilities"].append("junction-profile-admission-v1")
+        source["requiredCapabilities"].append("junction-source-libraries-v1")
+        source["features"][0]["requiresAll"] = []
+        source["features"][0]["sourceLibraries"] = ["content/example.dll"]
+        requirement = "a2342001-0203-4000-8000-0123456789ab"
+        admission = {"parentArchiveSha256": "e" * 64, "substitutedRequirements": [requirement]}
+        source["profileAdmission"] = admission
+        path = folder / "compatibility.json"
+        descriptor = read_descriptor(folder)
+
+        for field, value, message in (
+            ("requiredCapabilities", ["native-gf-rules-v1"], "must be declared together"),
+            ("profileAdmission", None, "Invalid compatibility profile admission"),
+            ("profileAdmission", {**admission, "parentArchiveSha256": "bad"}, "Invalid compatibility profile admission"),
+            ("profileAdmission", {**admission, "substitutedRequirements": [requirement, requirement.upper()]}, "Invalid compatibility profile substitute requirements"),
+            ("profileAdmission", {**admission, "substitutedRequirements": [source["parent"]["id"]]}, "Invalid compatibility profile substitute requirements"),
+            ("target", {**source["target"], "editions": ["Classic", "Remastered"]}, "exact Classic English parent version"),
+            ("parent", {**source["parent"], "versionRange": "[2.13,2.130]"}, "exact Classic English parent version"),
+            ("parent", {**source["parent"], "id": "bad"}, "Invalid compatibility parent ID"),
+            ("executableSha256", "bad", "Invalid compatibility target or fingerprint format"),
+            ("sections", [{**source["sections"][0], "writeFingerprint": "bad"}], "Invalid compatibility section fingerprint"),
+        ):
+            with self.subTest(field=field, value=value):
+                path.write_bytes(json_bytes({**source, field: value}))
+                with self.assertRaisesRegex(ValueError, message):
+                    build(folder, self.root / "archive", descriptor, "1.0.0", "[1.2.3,)")
+
+        path.write_bytes(json_bytes(source))
+        archive, entry = build(folder, self.root / "archive", descriptor, "1.0.0", "[1.2.3,)")
+        self.assertEqual(admission, entry["profileAdmission"])
+        with ZipFile(archive) as package:
+            runtime_manifest = json.loads(package.read("payload/compatibility.json"))
+            self.assertEqual(admission, runtime_manifest["profileAdmission"])
+            self.assertEqual(["content/example.dll"], runtime_manifest["features"][0]["sourceLibraries"])
+
+        self.configure_release("example-compat", engineVersionRange="[1.2.3,)")
+        self.commit()
+        self.run_publication()
+        self.assertEqual([], self.host.read_catalog()["components"])
+        self.assertEqual([entry], self.host.read_catalog(COMPATIBILITY_FILE)["components"])
+
     def test_junction_parent_ranges_use_bounded_exact_decimal_order(self):
         _, manifest = self.create_compatibility()
         for value in ("[2.13,2.9]", "[2.10,2.1]", "[9999999999999999999.123456789,9999999999999999999.123456790]"):
@@ -267,6 +316,56 @@ class PublicationTests(unittest.TestCase):
             manifest["parent"]["versionRange"] = value
             with self.assertRaisesRegex(ValueError, "parent version range"):
                 validate_compatibility_metadata(manifest)
+
+    def test_compatibility_decodes_only_its_declared_section_and_reviews_alternate_resources(self):
+        folder, source = self.create_compatibility()
+        contract = "native-draw-point-definition-v1"
+        source["requiredCapabilities"] = [contract]
+        feature = source["features"][0]
+        feature["mount"] = []
+        feature["covers"] = []
+        feature["decode"] = [{"contract": contract, "section": "example"}]
+        feature["requiresResources"][0]["alternateSha256"] = ["e" * 64]
+        (folder / "rules/example.json").unlink()
+        manifest_path = folder / "compatibility.json"
+        manifest_path.write_bytes(json_bytes(source))
+        descriptor = read_descriptor(folder)
+        archive, _ = build(folder, self.root / "archive", descriptor, "1.0.0", "[1.2.3,)")
+        with ZipFile(archive) as package:
+            self.assertEqual(["mod.manifest.json", "payload/compatibility.json", "payload/mod.json"], package.namelist())
+        feature["requiresResources"][0]["alternateSha256"] = ["D" * 64]
+        manifest_path.write_bytes(json_bytes(source))
+        with self.assertRaisesRegex(ValueError, "alternate compatibility resource digests"):
+            build(folder, self.root / "archive", descriptor, "1.0.0", "[1.2.3,)")
+        feature["requiresResources"][0]["alternateSha256"] = ["e" * 64]
+        feature["decode"][0]["section"] = "unselected"
+        manifest_path.write_bytes(json_bytes(source))
+        with self.assertRaisesRegex(ValueError, "declared decoder contract and section"):
+            build(folder, self.root / "archive", descriptor, "1.0.0", "[1.2.3,)")
+
+    def test_notice_only_feature_cannot_enable_a_payload_or_claim_unreviewed_coverage(self):
+        folder, source = self.create_compatibility()
+        feature = source["features"][0]
+        feature["mount"] = []
+        feature["notice"] = {"en": "The reviewed behavior is already supplied by the destination."}
+        feature["reviewedEquivalent"] = True
+        feature["defaultEnabled"] = False
+        (folder / "rules/example.json").unlink()
+        manifest_path = folder / "compatibility.json"
+        manifest_path.write_bytes(json_bytes(source))
+        descriptor = read_descriptor(folder)
+        archive, _ = build(folder, self.root / "archive", descriptor, "1.0.0", "[1.2.3,)")
+        with ZipFile(archive) as package:
+            self.assertEqual(["mod.manifest.json", "payload/compatibility.json", "payload/mod.json"], package.namelist())
+        feature["defaultEnabled"] = True
+        manifest_path.write_bytes(json_bytes(source))
+        with self.assertRaisesRegex(ValueError, "notice cannot enable"):
+            build(folder, self.root / "archive", descriptor, "1.0.0", "[1.2.3,)")
+        feature["defaultEnabled"] = False
+        del feature["notice"]
+        manifest_path.write_bytes(json_bytes(source))
+        with self.assertRaisesRegex(ValueError, "equivalence requires a compatibility notice"):
+            build(folder, self.root / "archive", descriptor, "1.0.0", "[1.2.3,)")
 
     def test_reject_player_owned_configuration(self):
         folder = self.create_mod("artwork")

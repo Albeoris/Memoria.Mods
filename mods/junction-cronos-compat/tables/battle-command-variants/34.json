@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "variants": [
+    {
+      "command": 34,
+      "actionId": 7,
+      "kind": "RearFacing",
+      "rearFacing": {
+        "resistancePercent": 100,
+        "immuneAlwaysResists": true,
+        "freezePercent": 100,
+        "delayReadyTurn": true
+      }
+    }
+  ]
+}

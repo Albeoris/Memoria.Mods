@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "effect": 359,
+  "operation": "entity-shatter",
+  "shatter": {
+    "model": 8,
+    "scale": 5120,
+    "turn": 0,
+    "wholeTicks": 3,
+    "sound": 114,
+    "breakSound": null,
+    "speed": 20,
+    "speedRandom": 16,
+    "rise": 12,
+    "gravity": 4,
+    "spin": 160,
+    "life": 14,
+    "fadeAfter": 6,
+    "burstModel": 4,
+    "burstScale": 1024,
+    "burstTicks": 0
+  }
+}
