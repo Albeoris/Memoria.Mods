@@ -1,4 +1,9 @@
 {
+  "memoria-rare-item-fix": {
+    "editions": ["Classic", "Remastered"],
+    "engineVersionRange": "[1.0.22,)",
+    "releaseNotes": "Rare Item now improves the chance of rarer drops and steals, including the fourth slot. The overall chance of receiving an item stays the same."
+  },
   "memoria-angel-wing-tactics": {
     "engineVersionRange": "[0.9.30,)",
     "releaseNotes": "Double and Triple allow up to two and three distinct spells, respectively. Angel Wing opens with useful support or a debuff, then picks the strongest attacks. Activating Angel Wing clears Invincible."

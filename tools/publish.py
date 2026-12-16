@@ -546,7 +546,7 @@ def publish(root, host, resolve_minimum=latest_engine_range):
                 if minimum is None:
                     minimum = current["latest"]["engineVersionRange"] if current else resolve_minimum()
             archive, component = build(folder, Path(temporary), descriptor, version, minimum, host.repository,
-                                       release_configuration.get("releaseNotes", ""))
+                                       release_configuration.get("releaseNotes", ""), editions=release_configuration.get("editions"))
             if descriptor.get("dependencies"):
                 versions = {entry["id"]: entry["latest"]["version"] for entry in catalogs[LANGUAGE_FILE].get("dependencies", [])}
                 component["dependencies"] = [{"id": dependency, "version": versions[dependency]} for dependency in descriptor["dependencies"]]

@@ -8,7 +8,7 @@ Each artifact has a direct HTTPS Release URL, its ZIP's byte `size`, `unpackedSi
 
 The ZIP contains `mod.manifest.json` at its root, the mod's source files including `mod.json` under `payload/`, and an optional root `NOTICE.md`. The manifest contains `schemaVersion`, `sourceId`, `componentId`, `runtimePackageId`, `version`, `engineVersionRange`, `target`, and `files`. Every file record contains its payload-relative `path` with slash separators, byte `size`, lowercase `sha256`, and `mutable` set to `false`. The manifest inventory covers payload files. The player controls activation through local settings. The publisher rejects any payload path containing a `mod.ini` segment, regardless of casing.
 
-Ordinary official packages target `FFVIII` Classic in every language (`["*"]`). The publisher accepts normalized NuGet engine ranges with an inclusive minimum and no upper bound.
+Ordinary official packages target `FFVIII` Classic in every language (`["*"]`) by default. An optional `editions` list in the package's `releases.json` entry selects Classic, Remastered or both. The publisher accepts normalized NuGet engine ranges with an inclusive minimum and no upper bound.
 
 Both generated documents conform to [the version 1 JSON Schema](schemas/official-v1.schema.json).
 

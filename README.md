@@ -22,6 +22,8 @@ For engine extension points and built-in packages, follow [Designing reusable mo
 
 ## Publishing
 
+Ordinary mods target Classic by default. To offer the same payload on both editions, include `"editions": ["Classic", "Remastered"]` in the mod's entry in `releases.json`. This sets the target in both the catalog and the ZIP manifest. Language packs and compatibility companions specify their own targets.
+
 1. Put each independently published mod in its own `mods/` subfolder. Copy the [Girl Next Door descriptor](mods/girl-next-door/mod.json) as a starting point. Choose a globally unique lowercase hyphenated ID with a publisher prefix (`memoria-` for these official mods), and keep it stable after publication. The `package` field only controls menu grouping.
 2. Put redistributable native resources beside `mod.json` or in its subdirectories. The player's local `mod.ini` is reserved for their settings. Keep it, original game assets and engine binaries out of the package. Put any required attribution in `NOTICE.md` beside `mod.json`.
 3. Set `engineVersionRange` to `[minimum,)` in [releases.json](releases.json) under the descriptor ID if the package needs a specific engine version. When omitted, the first release uses the latest stable Memoria FFVIII release and subsequent versions inherit the published minimum.

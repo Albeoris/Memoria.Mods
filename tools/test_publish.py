@@ -678,7 +678,7 @@ class PublicationTests(unittest.TestCase):
         self.commit()
         self.run_publication()
         initial = self.host.read_catalog()
-        self.configure_release("artwork", engineVersionRange="[1.0.1,)", releaseNotes="New engine contract.")
+        self.configure_release("artwork", engineVersionRange="[1.0.1,)", releaseNotes="New engine contract.", editions=["Classic", "Remastered"])
         self.commit()
         self.run_publication()
         updated = self.host.read_catalog()
@@ -688,6 +688,8 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual("1.0.1", latest["version"])
         self.assertEqual("[1.0.1,)", latest["engineVersionRange"])
         self.assertEqual("New engine contract.", latest["releaseNotes"])
+        self.assertEqual(["Classic", "Remastered"], updated["components"][0]["target"]["editions"])
+        self.assertEqual(["Classic"], updated["components"][1]["target"]["editions"])
 
     def test_package_group_can_change_without_resetting_identity(self):
         folder = self.create_mod("artwork")

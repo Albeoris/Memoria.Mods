@@ -456,7 +456,9 @@ def read_release_configuration(root):
     require(isinstance(configuration, dict), "Release configuration must be keyed by descriptor ID")
     for component_id, release in configuration.items():
         require(COMPONENT_ID.fullmatch(component_id) and isinstance(release, dict)
-                and set(release) <= {"version", "engineVersionRange", "releaseNotes"}, f"Invalid release configuration for {component_id}")
+                and set(release) <= {"version", "engineVersionRange", "releaseNotes", "editions"}, f"Invalid release configuration for {component_id}")
+        if "editions" in release:
+            validate_target({"game": "FFVIII", "editions": release["editions"], "languages": ["*"]})
         if "version" in release:
             version_key(release["version"])
         if "engineVersionRange" in release:
@@ -634,12 +636,16 @@ def validate_archive(path, manifest, notice_size):
         return sum(item.file_size for item in archive.infolist())
 
 
-def build(folder, output, descriptor, version, minimum, repository=REPOSITORY, release_notes=""):
+def build(folder, output, descriptor, version, minimum, repository=REPOSITORY, release_notes="", editions=None):
     version_key(version)
     engine_range(minimum)
     paths, notice = payload_files(folder)
     validate_items(paths)
     component = catalog_metadata(descriptor)
+    if editions is not None:
+        require("kind" not in descriptor, "Only ordinary mods can override the default editions in releases.json")
+        component["target"]["editions"] = editions
+        validate_target(component["target"])
     generated = {}
     compatibility = descriptor.get("kind") == "compatibility"
     if compatibility:
@@ -712,7 +718,7 @@ def main():
     if descriptor.get("kind") == "compatibility":
         require(args.engine_version_range or release.get("engineVersionRange"), "Compatibility releases require an explicit engine capability floor")
     minimum = args.engine_version_range or release.get("engineVersionRange") or latest_engine_range()
-    archive, component = build(args.folder, args.output, descriptor, version, minimum, release_notes=release.get("releaseNotes", ""))
+    archive, component = build(args.folder, args.output, descriptor, version, minimum, release_notes=release.get("releaseNotes", ""), editions=release.get("editions"))
     if descriptor.get("dependencies"):
         component["dependencies"] = [{"id": dependency, "version": configuration.get(dependency, {}).get("version", "1.0.0")} for dependency in descriptor["dependencies"]]
     metadata = archive.with_suffix(".catalog-entry.json")
