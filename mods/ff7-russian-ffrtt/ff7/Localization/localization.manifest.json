@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "payloadKind": "localization",
+  "projectId": "6a385b30-c51c-415a-84fa-09a70cd98b7d",
+  "baseProjectId": null,
+  "sourceLanguage": "en",
+  "sourceReferenceLanguage": null,
+  "targetLanguage": "ru",
+  "fieldScriptBaseLanguage": "en",
+  "sourceColumn": "Source [en]",
+  "targetColumn": "Target",
+  "referenceLanguages": {},
+  "mappingVersion": "ff7-1",
+  "compatibleVariants": [
+    "FF7:en"
+  ],
+  "format": "json",
+  "layout": "split",
+  "payloads": [
+    {
+      "path": "Localization/FF7/ff7.character.json",
+      "category": "FF7",
+      "file": "ff7.character",
+      "worksheets": {
+        "FF7": "FF7"
+      }
+    },
+    {
+      "path": "Localization/FF7/ff7.exe.json",
+      "category": "FF7",
+      "file": "ff7.exe",
+      "worksheets": {
+        "FF7": "FF7"
+      }
+    },
+    {
+      "path": "Localization/FF7/ff7.field.json",
+      "category": "FF7",
+      "file": "ff7.field",
+      "worksheets": {
+        "FF7": "FF7"
+      }
+    },
+    {
+      "path": "Localization/FF7/ff7.kernel.json",
+      "category": "FF7",
+      "file": "ff7.kernel",
+      "worksheets": {
+        "FF7": "FF7"
+      }
+    },
+    {
+      "path": "Localization/FF7/ff7.scene.json",
+      "category": "FF7",
+      "file": "ff7.scene",
+      "worksheets": {
+        "FF7": "FF7"
+      }
+    },
+    {
+      "path": "Localization/FF7/ff7.tutorial.json",
+      "category": "FF7",
+      "file": "ff7.tutorial",
+      "worksheets": {
+        "FF7": "FF7"
+      }
+    },
+    {
+      "path": "Localization/FF7/ff7.ui.json",
+      "category": "FF7",
+      "file": "ff7.ui",
+      "worksheets": {
+        "FF7": "FF7"
+      }
+    },
+    {
+      "path": "Localization/FF7/ff7.world.json",
+      "category": "FF7",
+      "file": "ff7.world",
+      "worksheets": {
+        "FF7": "FF7"
+      }
+    }
+  ],
+  "artwork": [],
+  "extensionsPath": null,
+  "packageName": "FFVII · FFRTT"
+}

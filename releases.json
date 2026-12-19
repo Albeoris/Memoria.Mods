@@ -20,6 +20,12 @@
     "engineVersionRange": "[0.8.15,)",
     "releaseNotes": "Boost costs 200 AP and has a localized description. FFVIII summons are limited to 9,999 damage until their GF learns Boost."
   },
+  "ff7-russian-ffrtt": {
+    "version": "1.3.6",
+    "editions": ["Classic", "Remastered"],
+    "engineVersionRange": "[0.9.40,)",
+    "releaseNotes": "Adds the FFRTT Russian text translation for FINAL FANTASY VII with English game resources. Select it separately under Language. Existing font preferences are preserved."
+  },
   "russian-ffrtt": {
     "version": "3.20.7",
     "engineVersionRange": "[0.9.34,)",

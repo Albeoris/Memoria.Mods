@@ -642,6 +642,9 @@ def build(folder, output, descriptor, version, minimum, repository=REPOSITORY, r
     paths, notice = payload_files(folder)
     validate_items(paths)
     component = catalog_metadata(descriptor)
+    # The catalog target is the host installation. The category selects the game's library tab.
+    if "ff7/Localization/localization.manifest.json" in paths and "Localization/localization.manifest.json" not in paths:
+        component["category"] = "FFVII"
     if editions is not None:
         require("kind" not in descriptor, "Only ordinary mods can override the default editions in releases.json")
         component["target"]["editions"] = editions

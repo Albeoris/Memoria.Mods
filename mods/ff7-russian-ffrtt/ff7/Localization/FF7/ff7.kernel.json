@@ -1,0 +1,3807 @@
+{
+  "FF7": {
+    "ff7.kernel": {
+      "$en_ff7.kernel_accessory.description.0": {
+        "Target": "“Сила” +10 "
+      },
+      "$en_ff7.kernel_accessory.description.1": {
+        "Target": "“Живучесть” +10"
+      },
+      "$en_ff7.kernel_accessory.description.10": {
+        "Target": "Защищает от [Отравление]"
+      },
+      "$en_ff7.kernel_accessory.description.11": {
+        "Target": "Защищает от [Тьма]"
+      },
+      "$en_ff7.kernel_accessory.description.12": {
+        "Target": "Защищает от [Сон]"
+      },
+      "$en_ff7.kernel_accessory.description.13": {
+        "Target": "Защищает от [Отравление/Тьма]"
+      },
+      "$en_ff7.kernel_accessory.description.14": {
+        "Target": "Защищает от [Паралич/Окаменение/Окоченение]"
+      },
+      "$en_ff7.kernel_accessory.description.15": {
+        "Target": "Защищает от [Жаба/Мини]"
+      },
+      "$en_ff7.kernel_accessory.description.16": {
+        "Target": "Автоматически накладывает [Спешка] "
+      },
+      "$en_ff7.kernel_accessory.description.17": {
+        "Target": "Защищает от [Берсерк/Ярость/Уныние]"
+      },
+      "$en_ff7.kernel_accessory.description.18": {
+        "Target": "Защищает от всех ненормальных статусов"
+      },
+      "$en_ff7.kernel_accessory.description.19": {
+        "Target": "Обнуляет атаки [Огнем]"
+      },
+      "$en_ff7.kernel_accessory.description.2": {
+        "Target": "“Магия” +10"
+      },
+      "$en_ff7.kernel_accessory.description.20": {
+        "Target": "Обнуляет атаки [Холодом]"
+      },
+      "$en_ff7.kernel_accessory.description.21": {
+        "Target": "Обнуляет атаки [Молнией]"
+      },
+      "$en_ff7.kernel_accessory.description.22": {
+        "Target": "Поглощает [Огонь/Холод/Молния/Земля]"
+      },
+      "$en_ff7.kernel_accessory.description.23": {
+        "Target": "Защита от [Быстрая смерть/Камень/Окоченение]"
+      },
+      "$en_ff7.kernel_accessory.description.24": {
+        "Target": "Автоматически накладывает [Берсерк]"
+      },
+      "$en_ff7.kernel_accessory.description.25": {
+        "Target": "Повышает все параметры, но…"
+      },
+      "$en_ff7.kernel_accessory.description.26": {
+        "Target": "Автоматически накладывает [Барьер/МБарьер]"
+      },
+      "$en_ff7.kernel_accessory.description.27": {
+        "Target": "Восстанавливает ХП при ходьбе"
+      },
+      "$en_ff7.kernel_accessory.description.28": {
+        "Target": "Автоматически накладывает [Зеркало]"
+      },
+      "$en_ff7.kernel_accessory.description.29": {
+        "Target": "Поглощает атаки [Водой]"
+      },
+      "$en_ff7.kernel_accessory.description.3": {
+        "Target": "“Дух” +10"
+      },
+      "$en_ff7.kernel_accessory.description.30": {
+        "Target": "Повышает способности к Краже"
+      },
+      "$en_ff7.kernel_accessory.description.31": {
+        "Target": "Повышает способности к Манипуляции"
+      },
+      "$en_ff7.kernel_accessory.description.4": {
+        "Target": "“Ловкость” +10"
+      },
+      "$en_ff7.kernel_accessory.description.5": {
+        "Target": "“Удача” +10"
+      },
+      "$en_ff7.kernel_accessory.description.6": {
+        "Target": "“Сила” и “Живучесть” +30"
+      },
+      "$en_ff7.kernel_accessory.description.7": {
+        "Target": "Поглощает [Яд], защищает от [Отравление]"
+      },
+      "$en_ff7.kernel_accessory.description.8": {
+        "Target": "“Живучесть” и “Дух” +50"
+      },
+      "$en_ff7.kernel_accessory.description.9": {
+        "Target": "“Магия” и “Дух” +30"
+      },
+      "$en_ff7.kernel_accessory.name.0": {
+        "Target": "Наруч силы"
+      },
+      "$en_ff7.kernel_accessory.name.1": {
+        "Target": "Бронежилет"
+      },
+      "$en_ff7.kernel_accessory.name.10": {
+        "Target": "Звёздный кулон"
+      },
+      "$en_ff7.kernel_accessory.name.11": {
+        "Target": "Серебряные очки"
+      },
+      "$en_ff7.kernel_accessory.name.12": {
+        "Target": "Повязка"
+      },
+      "$en_ff7.kernel_accessory.name.13": {
+        "Target": "Кольцо мага"
+      },
+      "$en_ff7.kernel_accessory.name.14": {
+        "Target": "Золотое кольцо"
+      },
+      "$en_ff7.kernel_accessory.name.15": {
+        "Target": "Белая пелерина"
+      },
+      "$en_ff7.kernel_accessory.name.16": {
+        "Target": "Туфли рывка"
+      },
+      "$en_ff7.kernel_accessory.name.17": {
+        "Target": "Кольцо мира"
+      },
+      "$en_ff7.kernel_accessory.name.18": {
+        "Target": "Лента"
+      },
+      "$en_ff7.kernel_accessory.name.19": {
+        "Target": "Кольцо огня"
+      },
+      "$en_ff7.kernel_accessory.name.2": {
+        "Target": "Серьга"
+      },
+      "$en_ff7.kernel_accessory.name.20": {
+        "Target": "Кольцо льда"
+      },
+      "$en_ff7.kernel_accessory.name.21": {
+        "Target": "Кольцо молнии"
+      },
+      "$en_ff7.kernel_accessory.name.22": {
+        "Target": "4 стихии"
+      },
+      "$en_ff7.kernel_accessory.name.23": {
+        "Target": "Квант защиты"
+      },
+      "$en_ff7.kernel_accessory.name.24": {
+        "Target": "Кольцо ярости"
+      },
+      "$en_ff7.kernel_accessory.name.25": {
+        "Target": "Кольцо проклятия"
+      },
+      "$en_ff7.kernel_accessory.name.26": {
+        "Target": "Кольцо защиты"
+      },
+      "$en_ff7.kernel_accessory.name.27": {
+        "Target": "Кошачий звонок"
+      },
+      "$en_ff7.kernel_accessory.name.28": {
+        "Target": "Кольцо отражения"
+      },
+      "$en_ff7.kernel_accessory.name.29": {
+        "Target": "Кольцо воды"
+      },
+      "$en_ff7.kernel_accessory.name.3": {
+        "Target": "Талисман"
+      },
+      "$en_ff7.kernel_accessory.name.30": {
+        "Target": "Перчатки вора"
+      },
+      "$en_ff7.kernel_accessory.name.31": {
+        "Target": "Гипно-корона"
+      },
+      "$en_ff7.kernel_accessory.name.4": {
+        "Target": "Перо чокобо"
+      },
+      "$en_ff7.kernel_accessory.name.5": {
+        "Target": "Амулет"
+      },
+      "$en_ff7.kernel_accessory.name.6": {
+        "Target": "Пояс чемпиона"
+      },
+      "$en_ff7.kernel_accessory.name.7": {
+        "Target": "Кольцо яда"
+      },
+      "$en_ff7.kernel_accessory.name.8": {
+        "Target": "Кольцо мощи"
+      },
+      "$en_ff7.kernel_accessory.name.9": {
+        "Target": "Венец"
+      },
+      "$en_ff7.kernel_armor.description.22": {
+        "Target": "Поглощает атаки [Огнем]"
+      },
+      "$en_ff7.kernel_armor.description.23": {
+        "Target": "Поглощает атаки [Холодом]"
+      },
+      "$en_ff7.kernel_armor.description.24": {
+        "Target": "Поглощает атаки [Молнией]"
+      },
+      "$en_ff7.kernel_armor.description.25": {
+        "Target": "Поглощает 1/2 атак [Огнем/Холодом/Молнией]"
+      },
+      "$en_ff7.kernel_armor.description.26": {
+        "Target": "Жен.браслет,ноль [Огонь/Лед/Тяжесть/Святость]"
+      },
+      "$en_ff7.kernel_armor.description.27": {
+        "Target": "Муж.браслет,ноль [Молния/Земля/Вода/Яд]"
+      },
+      "$en_ff7.kernel_armor.description.29": {
+        "Target": "Уменьшает все стихийные атаки в 2 раза"
+      },
+      "$en_ff7.kernel_armor.description.30": {
+        "Target": "Драгоценные часы"
+      },
+      "$en_ff7.kernel_armor.name.0": {
+        "Target": "Бронзовый наруч"
+      },
+      "$en_ff7.kernel_armor.name.1": {
+        "Target": "Стальной наруч"
+      },
+      "$en_ff7.kernel_armor.name.10": {
+        "Target": "Рунный браслет"
+      },
+      "$en_ff7.kernel_armor.name.11": {
+        "Target": "Накидка Эдина"
+      },
+      "$en_ff7.kernel_armor.name.12": {
+        "Target": "Браслет Мага"
+      },
+      "$en_ff7.kernel_armor.name.13": {
+        "Target": "Адамант. наруч"
+      },
+      "$en_ff7.kernel_armor.name.14": {
+        "Target": "Браслет гиганта"
+      },
+      "$en_ff7.kernel_armor.name.15": {
+        "Target": "Имперская защита"
+      },
+      "$en_ff7.kernel_armor.name.16": {
+        "Target": "Браслет защиты"
+      },
+      "$en_ff7.kernel_armor.name.17": {
+        "Target": "Кварта браслет"
+      },
+      "$en_ff7.kernel_armor.name.18": {
+        "Target": "Наруч воина"
+      },
+      "$en_ff7.kernel_armor.name.19": {
+        "Target": "Шин-Ра Бета"
+      },
+      "$en_ff7.kernel_armor.name.2": {
+        "Target": "Титановый наруч"
+      },
+      "$en_ff7.kernel_armor.name.20": {
+        "Target": "Шин-Ра Альфа"
+      },
+      "$en_ff7.kernel_armor.name.21": {
+        "Target": "Четыре слота"
+      },
+      "$en_ff7.kernel_armor.name.22": {
+        "Target": "Огненный браслет"
+      },
+      "$en_ff7.kernel_armor.name.23": {
+        "Target": "Браслет Авроры"
+      },
+      "$en_ff7.kernel_armor.name.24": {
+        "Target": "Браслет молнии"
+      },
+      "$en_ff7.kernel_armor.name.25": {
+        "Target": "Браслет дракона"
+      },
+      "$en_ff7.kernel_armor.name.26": {
+        "Target": "Повязка Минервы"
+      },
+      "$en_ff7.kernel_armor.name.27": {
+        "Target": "Телохранитель"
+      },
+      "$en_ff7.kernel_armor.name.28": {
+        "Target": "Мистайл"
+      },
+      "$en_ff7.kernel_armor.name.29": {
+        "Target": "Зидрих"
+      },
+      "$en_ff7.kernel_armor.name.3": {
+        "Target": "Мифриловый наруч"
+      },
+      "$en_ff7.kernel_armor.name.30": {
+        "Target": "Драгоценные часы"
+      },
+      "$en_ff7.kernel_armor.name.31": {
+        "Target": "Браслет чокобо"
+      },
+      "$en_ff7.kernel_armor.name.4": {
+        "Target": "Графитовый наруч"
+      },
+      "$en_ff7.kernel_armor.name.5": {
+        "Target": "Сереб. браслет"
+      },
+      "$en_ff7.kernel_armor.name.6": {
+        "Target": "Золотой браслет"
+      },
+      "$en_ff7.kernel_armor.name.7": {
+        "Target": "Алмазный наруч"
+      },
+      "$en_ff7.kernel_armor.name.8": {
+        "Target": "Кристалл. наруч"
+      },
+      "$en_ff7.kernel_armor.name.9": {
+        "Target": "Платиновый наруч"
+      },
+      "$en_ff7.kernel_attack.description.0": {
+        "Target": "Восстанавливает ХП "
+      },
+      "$en_ff7.kernel_attack.description.1": {
+        "Target": "Восстанавливает ХП "
+      },
+      "$en_ff7.kernel_attack.description.10": {
+        "Target": "Вызывает или лечит статус [Жаба]"
+      },
+      "$en_ff7.kernel_attack.description.100": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.101": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.102": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.103": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.104": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.11": {
+        "Target": "Усыпляет противника"
+      },
+      "$en_ff7.kernel_attack.description.12": {
+        "Target": "Запутывает противника"
+      },
+      "$en_ff7.kernel_attack.description.128": {
+        "Target": "{color:02}Атакует одного противника"
+      },
+      "$en_ff7.kernel_attack.description.129": {
+        "Target": "{color:02}Атакует и парализует одного противника"
+      },
+      "$en_ff7.kernel_attack.description.13": {
+        "Target": "Сдерживает магию"
+      },
+      "$en_ff7.kernel_attack.description.130": {
+        "Target": "{color:02}Рассеивается после атаки одного противника"
+      },
+      "$en_ff7.kernel_attack.description.131": {
+        "Target": "{color:02}Атакует одного противника"
+      },
+      "$en_ff7.kernel_attack.description.132": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.133": {
+        "Target": "{color:02}Сдувает всех противников"
+      },
+      "$en_ff7.kernel_attack.description.134": {
+        "Target": "{color:02}Разрубает всех противников"
+      },
+      "$en_ff7.kernel_attack.description.135": {
+        "Target": "{color:02}Атакует одного противника"
+      },
+      "$en_ff7.kernel_attack.description.136": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.137": {
+        "Target": "{color:02}Уменьшает МП одного противника"
+      },
+      "$en_ff7.kernel_attack.description.138": {
+        "Target": "{color:02}Сдувает одного противника"
+      },
+      "$en_ff7.kernel_attack.description.139": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.14": {
+        "Target": "Вводит противника в безумие"
+      },
+      "$en_ff7.kernel_attack.description.140": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.141": {
+        "Target": "{color:02}Наносит урон всем противникам"
+      },
+      "$en_ff7.kernel_attack.description.142": {
+        "Target": "{color:02}Восстанавливает ХП всех союзников"
+      },
+      "$en_ff7.kernel_attack.description.143": {
+        "Target": "{color:02}Наводит [Стоп/Тишина] на всех противников"
+      },
+      "$en_ff7.kernel_attack.description.144": {
+        "Target": "{color:02}Излечивает негативные статусы всех союзников "
+      },
+      "$en_ff7.kernel_attack.description.145": {
+        "Target": "{color:02}Накапливает полоску Лимита друзей до максимума"
+      },
+      "$en_ff7.kernel_attack.description.146": {
+        "Target": "{color:02}Делает союзников неуязвимыми"
+      },
+      "$en_ff7.kernel_attack.description.147": {
+        "Target": "{color:02}Полностью восстанавливает всех союзников"
+      },
+      "$en_ff7.kernel_attack.description.148": {
+        "Target": "{color:02}Восстанавливает друзей, делает неуязвимыми"
+      },
+      "$en_ff7.kernel_attack.description.149": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.15": {
+        "Target": "Создает Барьер, стойкий к физическим атакам"
+      },
+      "$en_ff7.kernel_attack.description.150": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.151": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.152": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.153": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.154": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.155": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.156": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.157": {
+        "Target": "{color:02}Атакует и поглощает ХП/МП одного противника"
+      },
+      "$en_ff7.kernel_attack.description.158": {
+        "Target": "{color:02}Атакует противников, иногда наводит [Смерть]"
+      },
+      "$en_ff7.kernel_attack.description.159": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.16": {
+        "Target": "Создает Барьер, стойкий к магическим атакам"
+      },
+      "$en_ff7.kernel_attack.description.160": {
+        "Target": "{color:02}Продолжительно атакует,иногда наводит [Смерть]"
+      },
+      "$en_ff7.kernel_attack.description.161": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.162": {
+        "Target": "{color:02}Большой урон всем противникам"
+      },
+      "$en_ff7.kernel_attack.description.163": {
+        "Target": "{color:02}Атакует одного противника"
+      },
+      "$en_ff7.kernel_attack.description.164": {
+        "Target": "{color:02}Начинает дико сражаться"
+      },
+      "$en_ff7.kernel_attack.description.165": {
+        "Target": "{color:02}Атакует и поглощает ХП/МП одного противника"
+      },
+      "$en_ff7.kernel_attack.description.166": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.167": {
+        "Target": "{color:02}Колдует [Спешка] и повышает “Защита%” друзей"
+      },
+      "$en_ff7.kernel_attack.description.168": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.169": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.17": {
+        "Target": "Отражает магические заклинания до 4-х раз"
+      },
+      "$en_ff7.kernel_attack.description.170": {
+        "Target": "{color:02}Наносит урон, кидая кости"
+      },
+      "$en_ff7.kernel_attack.description.172": {
+        "Target": "{color:02}Что же выпадет следующим…? "
+      },
+      "$en_ff7.kernel_attack.description.173": {
+        "Target": "{color:02}Превращается в Галиана!"
+      },
+      "$en_ff7.kernel_attack.description.174": {
+        "Target": "{color:02}Превращается в Смертельного гиганта! "
+      },
+      "$en_ff7.kernel_attack.description.175": {
+        "Target": "{color:02}Превращается в Адскую маску!"
+      },
+      "$en_ff7.kernel_attack.description.176": {
+        "Target": "{color:02}Превращается в Хаоса!"
+      },
+      "$en_ff7.kernel_attack.description.177": {
+        "Target": "{color:02}Атакует противника после одного удара"
+      },
+      "$en_ff7.kernel_attack.description.178": {
+        "Target": "{color:02}Восстанавливает ХП всех союзников"
+      },
+      "$en_ff7.kernel_attack.description.179": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.18": {
+        "Target": "Создает [Барьер/МБарьер]"
+      },
+      "$en_ff7.kernel_attack.description.180": {
+        "Target": "{color:02}Продолжительно атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.181": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.182": {
+        "Target": "{color:02}Продолжительно атакует противников"
+      },
+      "$en_ff7.kernel_attack.description.183": {
+        "Target": "{color:02}Атакует всех противников"
+      },
+      "$en_ff7.kernel_attack.description.19": {
+        "Target": "Повышает скорость"
+      },
+      "$en_ff7.kernel_attack.description.2": {
+        "Target": "Восстанавливает ХП "
+      },
+      "$en_ff7.kernel_attack.description.20": {
+        "Target": "Уменьшает скорость"
+      },
+      "$en_ff7.kernel_attack.description.21": {
+        "Target": "Останавливает все движения"
+      },
+      "$en_ff7.kernel_attack.description.22": {
+        "Target": "Уничтожает все Барьеры"
+      },
+      "$en_ff7.kernel_attack.description.23": {
+        "Target": "Убирает эффекты магии"
+      },
+      "$en_ff7.kernel_attack.description.24": {
+        "Target": "Вызывает внезапную смерть"
+      },
+      "$en_ff7.kernel_attack.description.25": {
+        "Target": "Позволяет убежать с поля боя"
+      },
+      "$en_ff7.kernel_attack.description.26": {
+        "Target": "Устраняет противников с поля боя"
+      },
+      "$en_ff7.kernel_attack.description.27": {
+        "Target": "Атака стихией Огня"
+      },
+      "$en_ff7.kernel_attack.description.28": {
+        "Target": "Атака стихией Огня"
+      },
+      "$en_ff7.kernel_attack.description.29": {
+        "Target": "Атака стихией Огня"
+      },
+      "$en_ff7.kernel_attack.description.3": {
+        "Target": "Постепенно восстанавливает ХП"
+      },
+      "$en_ff7.kernel_attack.description.30": {
+        "Target": "Атака стихией Льда"
+      },
+      "$en_ff7.kernel_attack.description.31": {
+        "Target": "Атака стихией Льда"
+      },
+      "$en_ff7.kernel_attack.description.32": {
+        "Target": "Атака стихией Льда"
+      },
+      "$en_ff7.kernel_attack.description.33": {
+        "Target": "Атака стихией Молнии"
+      },
+      "$en_ff7.kernel_attack.description.34": {
+        "Target": "Атака стихией Молнии"
+      },
+      "$en_ff7.kernel_attack.description.35": {
+        "Target": "Атака стихией Молнии"
+      },
+      "$en_ff7.kernel_attack.description.36": {
+        "Target": "Атака стихией Земли"
+      },
+      "$en_ff7.kernel_attack.description.37": {
+        "Target": "Атака стихией Земли"
+      },
+      "$en_ff7.kernel_attack.description.38": {
+        "Target": "Атака стихией Земли"
+      },
+      "$en_ff7.kernel_attack.description.39": {
+        "Target": "Атака стихией Яда"
+      },
+      "$en_ff7.kernel_attack.description.4": {
+        "Target": "Исцеляет Отравление"
+      },
+      "$en_ff7.kernel_attack.description.40": {
+        "Target": "Атака стихией Яда"
+      },
+      "$en_ff7.kernel_attack.description.41": {
+        "Target": "Атака стихией Яда"
+      },
+      "$en_ff7.kernel_attack.description.42": {
+        "Target": "Атака стихией Тяжесть. Отнимает 1/4 всех ХП"
+      },
+      "$en_ff7.kernel_attack.description.43": {
+        "Target": "Атака стихией Тяжесть. Отнимает 1/2 всех ХП"
+      },
+      "$en_ff7.kernel_attack.description.44": {
+        "Target": "Атака стихией Тяжесть. Отнимает 3/4 всех ХП "
+      },
+      "$en_ff7.kernel_attack.description.45": {
+        "Target": "Нестихийная атака"
+      },
+      "$en_ff7.kernel_attack.description.46": {
+        "Target": "Нестихийная атака"
+      },
+      "$en_ff7.kernel_attack.description.47": {
+        "Target": "Сильная магия Льда. Иногда наводит [Стоп]"
+      },
+      "$en_ff7.kernel_attack.description.48": {
+        "Target": "Сильная магия Земли. Иногда наводит [Камень]"
+      },
+      "$en_ff7.kernel_attack.description.49": {
+        "Target": "Атака стихией Ветра. Иногда наводит [Конфуз]"
+      },
+      "$en_ff7.kernel_attack.description.5": {
+        "Target": "Лечит необычные статусы"
+      },
+      "$en_ff7.kernel_attack.description.50": {
+        "Target": "Атака стихией Огня"
+      },
+      "$en_ff7.kernel_attack.description.51": {
+        "Target": "Восстанавливает все ХП"
+      },
+      "$en_ff7.kernel_attack.description.52": {
+        "Target": "Экстремальная магическая атака"
+      },
+      "$en_ff7.kernel_attack.description.53": {
+        "Target": "Экстремальная магическая защита"
+      },
+      "$en_ff7.kernel_attack.description.56": {
+        "Target": "Атакует всех противников. Иногда наводит [Стоп]"
+      },
+      "$en_ff7.kernel_attack.description.57": {
+        "Target": "Наносит урон Льдом всем противникам"
+      },
+      "$en_ff7.kernel_attack.description.58": {
+        "Target": "Наносит урон огнем всем противникам"
+      },
+      "$en_ff7.kernel_attack.description.59": {
+        "Target": "Наносит урон Молнией всем противникам"
+      },
+      "$en_ff7.kernel_attack.description.6": {
+        "Target": "Делает сопротивляемым к изменениям"
+      },
+      "$en_ff7.kernel_attack.description.60": {
+        "Target": "Наносит урон всем противникам на земле"
+      },
+      "$en_ff7.kernel_attack.description.61": {
+        "Target": "Разрубает всех противников"
+      },
+      "$en_ff7.kernel_attack.description.62": {
+        "Target": "Наносит урон Водой всем противникам"
+      },
+      "$en_ff7.kernel_attack.description.63": {
+        "Target": "Неблокируемая нестихийная атака"
+      },
+      "$en_ff7.kernel_attack.description.64": {
+        "Target": "Наносит урон [Огнем/Льдом/Молнией]"
+      },
+      "$en_ff7.kernel_attack.description.65": {
+        "Target": "Наносит урон Святостью всем противникам"
+      },
+      "$en_ff7.kernel_attack.description.66": {
+        "Target": "Наносит урон огнем, воскрешает всех союзников"
+      },
+      "$en_ff7.kernel_attack.description.67": {
+        "Target": "Неблокируемая нестихийная атака"
+      },
+      "$en_ff7.kernel_attack.description.68": {
+        "Target": "Изменяет статус всех противников"
+      },
+      "$en_ff7.kernel_attack.description.69": {
+        "Target": "Наносит урон [Огнем/Льдом/Молнией/Землей]"
+      },
+      "$en_ff7.kernel_attack.description.7": {
+        "Target": "Возвращает к жизни"
+      },
+      "$en_ff7.kernel_attack.description.70": {
+        "Target": "Неблокируемая нестихийная атака"
+      },
+      "$en_ff7.kernel_attack.description.71": {
+        "Target": "Экстремальные призывные монстры"
+      },
+      "$en_ff7.kernel_attack.description.72": {
+        "Target": "[Сон/Жаба] на одного противника"
+      },
+      "$en_ff7.kernel_attack.description.73": {
+        "Target": "[При смерти/Мини] на врага с уровнем кратным 4"
+      },
+      "$en_ff7.kernel_attack.description.74": {
+        "Target": "Выкачивает 100 МП из каждого врага"
+      },
+      "$en_ff7.kernel_attack.description.75": {
+        "Target": "Восстанавливает ХП и статус всех союзников"
+      },
+      "$en_ff7.kernel_attack.description.76": {
+        "Target": "[Барьер/МБарбер/Спешка] на всех союзников"
+      },
+      "$en_ff7.kernel_attack.description.77": {
+        "Target": "Воскрешает, восстан. ХП и статус союзнику"
+      },
+      "$en_ff7.kernel_attack.description.78": {
+        "Target": "Увеличивает Защиту и Маг. защ. одного союзника"
+      },
+      "$en_ff7.kernel_attack.description.79": {
+        "Target": "Делает союзника невосприимчивым к смерти"
+      },
+      "$en_ff7.kernel_attack.description.8": {
+        "Target": "Возвращает к жизни и восстанавливает все ХП"
+      },
+      "$en_ff7.kernel_attack.description.80": {
+        "Target": "Наносит урон Огнем одному противнику"
+      },
+      "$en_ff7.kernel_attack.description.81": {
+        "Target": "Уменьшает ХП противника в 2 раза"
+      },
+      "$en_ff7.kernel_attack.description.82": {
+        "Target": "Нестихийный урон всем противникам"
+      },
+      "$en_ff7.kernel_attack.description.83": {
+        "Target": "[Яд/Конфуз/Сон/Тишина/Мини/Жаба] на всех"
+      },
+      "$en_ff7.kernel_attack.description.84": {
+        "Target": "Урон Огнем всем противникам"
+      },
+      "$en_ff7.kernel_attack.description.85": {
+        "Target": "Наносит урон Водой всем противникам"
+      },
+      "$en_ff7.kernel_attack.description.86": {
+        "Target": "Наносит урон Молнией на всех противников"
+      },
+      "$en_ff7.kernel_attack.description.87": {
+        "Target": "Урон [Огнем/Льдом/Молнией] всем врагам"
+      },
+      "$en_ff7.kernel_attack.description.88": {
+        "Target": "Наносит урон равный МаксХП/ХП использующего"
+      },
+      "$en_ff7.kernel_attack.description.89": {
+        "Target": "Нестихийный урон одному противнику"
+      },
+      "$en_ff7.kernel_attack.description.9": {
+        "Target": "Вызывает или лечит статус [Мини]"
+      },
+      "$en_ff7.kernel_attack.description.90": {
+        "Target": "Нестихийный урон одному противнику"
+      },
+      "$en_ff7.kernel_attack.description.91": {
+        "Target": "Наводит [Смерть] на врага с уровнем кратным 5"
+      },
+      "$en_ff7.kernel_attack.description.92": {
+        "Target": "Произносит смертный приговор одному врагу"
+      },
+      "$en_ff7.kernel_attack.description.93": {
+        "Target": "Приговор одному врагу или союзнику"
+      },
+      "$en_ff7.kernel_attack.description.94": {
+        "Target": "Большой нестихийный урон одному врагу"
+      },
+      "$en_ff7.kernel_attack.description.95": {
+        "Target": "Большой урон на всех, пренебрегая защитой"
+      },
+      "$en_ff7.kernel_attack.description.98": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.description.99": {
+        "Target": "{color:02}Атакует противника"
+      },
+      "$en_ff7.kernel_attack.name.0": {
+        "Target": "Лечить"
+      },
+      "$en_ff7.kernel_attack.name.1": {
+        "Target": "Лечить2"
+      },
+      "$en_ff7.kernel_attack.name.10": {
+        "Target": "Лягушка"
+      },
+      "$en_ff7.kernel_attack.name.100": {
+        "Target": "{color:02}Удар воды"
+      },
+      "$en_ff7.kernel_attack.name.101": {
+        "Target": "{color:02}Метеодрайв"
+      },
+      "$en_ff7.kernel_attack.name.102": {
+        "Target": "{color:02}Удар дельфина"
+      },
+      "$en_ff7.kernel_attack.name.103": {
+        "Target": "{color:02}Удар метеора"
+      },
+      "$en_ff7.kernel_attack.name.104": {
+        "Target": "{color:02}Последние небеса"
+      },
+      "$en_ff7.kernel_attack.name.105": {
+        "Target": "{color:02}Конец игры"
+      },
+      "$en_ff7.kernel_attack.name.106": {
+        "Target": "{color:02}Смертельная шутка"
+      },
+      "$en_ff7.kernel_attack.name.107": {
+        "Target": "{color:02}Игрушечный солдат"
+      },
+      "$en_ff7.kernel_attack.name.108": {
+        "Target": "{color:02}Счастливица"
+      },
+      "$en_ff7.kernel_attack.name.109": {
+        "Target": "{color:02}Танец Мога"
+      },
+      "$en_ff7.kernel_attack.name.11": {
+        "Target": "Сон"
+      },
+      "$en_ff7.kernel_attack.name.110": {
+        "Target": "{color:02}Трансформация"
+      },
+      "$en_ff7.kernel_attack.name.111": {
+        "Target": "{color:02}Ящик с Игрушками"
+      },
+      "$en_ff7.kernel_attack.name.112": {
+        "Target": "{color:02}Танец берсерка"
+      },
+      "$en_ff7.kernel_attack.name.113": {
+        "Target": "{color:02}Вспшыка зверя"
+      },
+      "$en_ff7.kernel_attack.name.114": {
+        "Target": "{color:02}Гигаудар"
+      },
+      "$en_ff7.kernel_attack.name.115": {
+        "Target": "{color:02}Напряжение"
+      },
+      "$en_ff7.kernel_attack.name.116": {
+        "Target": "{color:02}Кровавое сочетание"
+      },
+      "$en_ff7.kernel_attack.name.117": {
+        "Target": "{color:02}Кошмар"
+      },
+      "$en_ff7.kernel_attack.name.118": {
+        "Target": "{color:02}Клинок Хаоса"
+      },
+      "$en_ff7.kernel_attack.name.119": {
+        "Target": "{color:02}Удар дьявола"
+      },
+      "$en_ff7.kernel_attack.name.12": {
+        "Target": "Конфуз"
+      },
+      "$en_ff7.kernel_attack.name.120": {
+        "Target": "{color:02}Гибельный контакт"
+      },
+      "$en_ff7.kernel_attack.name.121": {
+        "Target": "{color:02}Удар дьявола"
+      },
+      "$en_ff7.kernel_attack.name.128": {
+        "Target": "{color:02}Храбрец"
+      },
+      "$en_ff7.kernel_attack.name.129": {
+        "Target": "{color:02}Крест-накрест"
+      },
+      "$en_ff7.kernel_attack.name.13": {
+        "Target": "Тишина"
+      },
+      "$en_ff7.kernel_attack.name.130": {
+        "Target": "{color:02}Квант лезвий"
+      },
+      "$en_ff7.kernel_attack.name.131": {
+        "Target": "{color:02}Климхаззард"
+      },
+      "$en_ff7.kernel_attack.name.132": {
+        "Target": "{color:02}Метеоритный дождь"
+      },
+      "$en_ff7.kernel_attack.name.133": {
+        "Target": "{color:02}Гибельный контакт"
+      },
+      "$en_ff7.kernel_attack.name.134": {
+        "Target": "{color:02}Всесокрушение"
+      },
+      "$en_ff7.kernel_attack.name.135": {
+        "Target": "{color:02}Мощный выстрел"
+      },
+      "$en_ff7.kernel_attack.name.136": {
+        "Target": "{color:02}Ручная граната"
+      },
+      "$en_ff7.kernel_attack.name.137": {
+        "Target": "{color:02}Ментальный удар"
+      },
+      "$en_ff7.kernel_attack.name.138": {
+        "Target": "{color:02}Удар молота"
+      },
+      "$en_ff7.kernel_attack.name.139": {
+        "Target": "{color:02}Лазер с орбиты"
+      },
+      "$en_ff7.kernel_attack.name.14": {
+        "Target": "Берсерк"
+      },
+      "$en_ff7.kernel_attack.name.140": {
+        "Target": "{color:02}Исступление"
+      },
+      "$en_ff7.kernel_attack.name.141": {
+        "Target": "{color:02}Катастрофа"
+      },
+      "$en_ff7.kernel_attack.name.142": {
+        "Target": "{color:02}Ветер исцеления"
+      },
+      "$en_ff7.kernel_attack.name.143": {
+        "Target": "{color:02}Печать Зла"
+      },
+      "$en_ff7.kernel_attack.name.144": {
+        "Target": "{color:02}Дыхание Земли"
+      },
+      "$en_ff7.kernel_attack.name.145": {
+        "Target": "{color:02}Клеймо Ярости"
+      },
+      "$en_ff7.kernel_attack.name.146": {
+        "Target": "{color:02}Защитник планеты"
+      },
+      "$en_ff7.kernel_attack.name.147": {
+        "Target": "{color:02}Пульс жизни"
+      },
+      "$en_ff7.kernel_attack.name.148": {
+        "Target": "{color:02}Молитва"
+      },
+      "$en_ff7.kernel_attack.name.149": {
+        "Target": "{color:02}Прорыв"
+      },
+      "$en_ff7.kernel_attack.name.15": {
+        "Target": "Барьер"
+      },
+      "$en_ff7.kernel_attack.name.150": {
+        "Target": "{color:02}Кульбит"
+      },
+      "$en_ff7.kernel_attack.name.151": {
+        "Target": "{color:02}Удар воды"
+      },
+      "$en_ff7.kernel_attack.name.152": {
+        "Target": "{color:02}Метеодрайв"
+      },
+      "$en_ff7.kernel_attack.name.153": {
+        "Target": "{color:02}Удар дельфина"
+      },
+      "$en_ff7.kernel_attack.name.154": {
+        "Target": "{color:02}Удар метеора"
+      },
+      "$en_ff7.kernel_attack.name.155": {
+        "Target": "{color:02}Последние небеса"
+      },
+      "$en_ff7.kernel_attack.name.156": {
+        "Target": "{color:02}Прыжок ввысь"
+      },
+      "$en_ff7.kernel_attack.name.157": {
+        "Target": "{color:02}Дракон"
+      },
+      "$en_ff7.kernel_attack.name.158": {
+        "Target": "{color:02}Гипер Прыжок"
+      },
+      "$en_ff7.kernel_attack.name.159": {
+        "Target": "{color:02}Динамит"
+      },
+      "$en_ff7.kernel_attack.name.16": {
+        "Target": "МБарьер"
+      },
+      "$en_ff7.kernel_attack.name.160": {
+        "Target": "{color:02}Прыжок Дракона"
+      },
+      "$en_ff7.kernel_attack.name.161": {
+        "Target": "{color:02}Потасовка"
+      },
+      "$en_ff7.kernel_attack.name.162": {
+        "Target": "{color:02}Ураган"
+      },
+      "$en_ff7.kernel_attack.name.163": {
+        "Target": "{color:02}Молотящий клык"
+      },
+      "$en_ff7.kernel_attack.name.164": {
+        "Target": "{color:02}Крик Луны"
+      },
+      "$en_ff7.kernel_attack.name.165": {
+        "Target": "{color:02}Кровавый клык"
+      },
+      "$en_ff7.kernel_attack.name.166": {
+        "Target": "{color:02}Звездопад"
+      },
+      "$en_ff7.kernel_attack.name.167": {
+        "Target": "{color:02}Безумная высота"
+      },
+      "$en_ff7.kernel_attack.name.168": {
+        "Target": "{color:02}Рёв Земли"
+      },
+      "$en_ff7.kernel_attack.name.169": {
+        "Target": "{color:02}Космо Память"
+      },
+      "$en_ff7.kernel_attack.name.17": {
+        "Target": "Зеркало"
+      },
+      "$en_ff7.kernel_attack.name.170": {
+        "Target": "{color:02}Кости"
+      },
+      "$en_ff7.kernel_attack.name.171": {
+        "Target": "{color:02}Ящик с Игрушками"
+      },
+      "$en_ff7.kernel_attack.name.172": {
+        "Target": "{color:02}Слоты"
+      },
+      "$en_ff7.kernel_attack.name.173": {
+        "Target": "{color:02}Галиан"
+      },
+      "$en_ff7.kernel_attack.name.174": {
+        "Target": "{color:02}Смертельный гигант"
+      },
+      "$en_ff7.kernel_attack.name.175": {
+        "Target": "{color:02}Адская маска"
+      },
+      "$en_ff7.kernel_attack.name.176": {
+        "Target": "{color:02}Хаос"
+      },
+      "$en_ff7.kernel_attack.name.177": {
+        "Target": "{color:02}Сверхскорость"
+      },
+      "$en_ff7.kernel_attack.name.178": {
+        "Target": "{color:02}Умиротворение"
+      },
+      "$en_ff7.kernel_attack.name.179": {
+        "Target": "{color:02}Пейзажист"
+      },
+      "$en_ff7.kernel_attack.name.18": {
+        "Target": "Стена"
+      },
+      "$en_ff7.kernel_attack.name.180": {
+        "Target": "{color:02}Кровавый пир"
+      },
+      "$en_ff7.kernel_attack.name.181": {
+        "Target": "{color:02}Рукавица"
+      },
+      "$en_ff7.kernel_attack.name.182": {
+        "Target": "{color:02}Гибель живых"
+      },
+      "$en_ff7.kernel_attack.name.183": {
+        "Target": "{color:02}Всё сущее"
+      },
+      "$en_ff7.kernel_attack.name.184": {
+        "Target": "{color:02}Трансформация"
+      },
+      "$en_ff7.kernel_attack.name.185": {
+        "Target": "{color:02}Танец Мога"
+      },
+      "$en_ff7.kernel_attack.name.186": {
+        "Target": "{color:02}Игрушечный солдат"
+      },
+      "$en_ff7.kernel_attack.name.187": {
+        "Target": "{color:02}Счастливица"
+      },
+      "$en_ff7.kernel_attack.name.188": {
+        "Target": "{color:02}Смертельная шутка"
+      },
+      "$en_ff7.kernel_attack.name.189": {
+        "Target": "{color:02}Конец игры"
+      },
+      "$en_ff7.kernel_attack.name.19": {
+        "Target": "Спешка"
+      },
+      "$en_ff7.kernel_attack.name.190": {
+        "Target": "{color:02}Танец берсерка"
+      },
+      "$en_ff7.kernel_attack.name.191": {
+        "Target": "{color:02}Вспшыка зверя"
+      },
+      "$en_ff7.kernel_attack.name.192": {
+        "Target": "{color:02}Гигаудар"
+      },
+      "$en_ff7.kernel_attack.name.193": {
+        "Target": "{color:02}Напряжение"
+      },
+      "$en_ff7.kernel_attack.name.194": {
+        "Target": "{color:02}Кровавое сочетание"
+      },
+      "$en_ff7.kernel_attack.name.195": {
+        "Target": "{color:02}Кошмар"
+      },
+      "$en_ff7.kernel_attack.name.196": {
+        "Target": "{color:02}Клинок Хаоса"
+      },
+      "$en_ff7.kernel_attack.name.197": {
+        "Target": "{color:02}Удар дьявола"
+      },
+      "$en_ff7.kernel_attack.name.198": {
+        "Target": "{color:02}Гибельный контакт"
+      },
+      "$en_ff7.kernel_attack.name.199": {
+        "Target": "{color:02}Удар дьявола"
+      },
+      "$en_ff7.kernel_attack.name.2": {
+        "Target": "Лечить3"
+      },
+      "$en_ff7.kernel_attack.name.20": {
+        "Target": "Вялость"
+      },
+      "$en_ff7.kernel_attack.name.21": {
+        "Target": "Стоп"
+      },
+      "$en_ff7.kernel_attack.name.22": {
+        "Target": "ДБарьер"
+      },
+      "$en_ff7.kernel_attack.name.23": {
+        "Target": "ДеЧары"
+      },
+      "$en_ff7.kernel_attack.name.24": {
+        "Target": "Смерть"
+      },
+      "$en_ff7.kernel_attack.name.25": {
+        "Target": "Уйти"
+      },
+      "$en_ff7.kernel_attack.name.26": {
+        "Target": "Убрать"
+      },
+      "$en_ff7.kernel_attack.name.27": {
+        "Target": "Огонь"
+      },
+      "$en_ff7.kernel_attack.name.28": {
+        "Target": "Огонь2"
+      },
+      "$en_ff7.kernel_attack.name.29": {
+        "Target": "Огонь3"
+      },
+      "$en_ff7.kernel_attack.name.3": {
+        "Target": "Реген"
+      },
+      "$en_ff7.kernel_attack.name.30": {
+        "Target": "Лёд"
+      },
+      "$en_ff7.kernel_attack.name.31": {
+        "Target": "Лёд2"
+      },
+      "$en_ff7.kernel_attack.name.32": {
+        "Target": "Лёд3"
+      },
+      "$en_ff7.kernel_attack.name.33": {
+        "Target": "Молния"
+      },
+      "$en_ff7.kernel_attack.name.34": {
+        "Target": "Молния2"
+      },
+      "$en_ff7.kernel_attack.name.35": {
+        "Target": "Молния3"
+      },
+      "$en_ff7.kernel_attack.name.36": {
+        "Target": "Земля"
+      },
+      "$en_ff7.kernel_attack.name.37": {
+        "Target": "Земля2"
+      },
+      "$en_ff7.kernel_attack.name.38": {
+        "Target": "Земля3"
+      },
+      "$en_ff7.kernel_attack.name.39": {
+        "Target": "Био"
+      },
+      "$en_ff7.kernel_attack.name.4": {
+        "Target": "Антидот"
+      },
+      "$en_ff7.kernel_attack.name.40": {
+        "Target": "Био2"
+      },
+      "$en_ff7.kernel_attack.name.41": {
+        "Target": "Био3"
+      },
+      "$en_ff7.kernel_attack.name.42": {
+        "Target": "Деми"
+      },
+      "$en_ff7.kernel_attack.name.43": {
+        "Target": "Деми2"
+      },
+      "$en_ff7.kernel_attack.name.44": {
+        "Target": "Деми3"
+      },
+      "$en_ff7.kernel_attack.name.45": {
+        "Target": "Комета"
+      },
+      "$en_ff7.kernel_attack.name.46": {
+        "Target": "Комета2"
+      },
+      "$en_ff7.kernel_attack.name.47": {
+        "Target": "Мороз"
+      },
+      "$en_ff7.kernel_attack.name.48": {
+        "Target": "Разлом"
+      },
+      "$en_ff7.kernel_attack.name.49": {
+        "Target": "Торнадо"
+      },
+      "$en_ff7.kernel_attack.name.5": {
+        "Target": "Есуна"
+      },
+      "$en_ff7.kernel_attack.name.50": {
+        "Target": "Вспышка"
+      },
+      "$en_ff7.kernel_attack.name.51": {
+        "Target": "Панацея"
+      },
+      "$en_ff7.kernel_attack.name.52": {
+        "Target": "Ультима"
+      },
+      "$en_ff7.kernel_attack.name.53": {
+        "Target": "Щит"
+      },
+      "$en_ff7.kernel_attack.name.56": {
+        "Target": "Чоко/Мог"
+      },
+      "$en_ff7.kernel_attack.name.57": {
+        "Target": "Шива"
+      },
+      "$en_ff7.kernel_attack.name.58": {
+        "Target": "Ифрит"
+      },
+      "$en_ff7.kernel_attack.name.59": {
+        "Target": "Рамух"
+      },
+      "$en_ff7.kernel_attack.name.6": {
+        "Target": "Резист"
+      },
+      "$en_ff7.kernel_attack.name.60": {
+        "Target": "Титан"
+      },
+      "$en_ff7.kernel_attack.name.61": {
+        "Target": "Один"
+      },
+      "$en_ff7.kernel_attack.name.62": {
+        "Target": "Левиафан"
+      },
+      "$en_ff7.kernel_attack.name.63": {
+        "Target": "Бахамут"
+      },
+      "$en_ff7.kernel_attack.name.64": {
+        "Target": "Кьята"
+      },
+      "$en_ff7.kernel_attack.name.65": {
+        "Target": "Александр"
+      },
+      "$en_ff7.kernel_attack.name.66": {
+        "Target": "Феникс"
+      },
+      "$en_ff7.kernel_attack.name.67": {
+        "Target": "Нео-Бахамут"
+      },
+      "$en_ff7.kernel_attack.name.68": {
+        "Target": "Гадес"
+      },
+      "$en_ff7.kernel_attack.name.69": {
+        "Target": "Тифон"
+      },
+      "$en_ff7.kernel_attack.name.7": {
+        "Target": "Жизнь"
+      },
+      "$en_ff7.kernel_attack.name.70": {
+        "Target": "Бахамут НОЛЬ"
+      },
+      "$en_ff7.kernel_attack.name.71": {
+        "Target": "Рыцари Круга"
+      },
+      "$en_ff7.kernel_attack.name.72": {
+        "Target": "Песнь лягушки"
+      },
+      "$en_ff7.kernel_attack.name.73": {
+        "Target": "Ур4 Суицид"
+      },
+      "$en_ff7.kernel_attack.name.74": {
+        "Target": "Молот Магии"
+      },
+      "$en_ff7.kernel_attack.name.75": {
+        "Target": "Белый ветер"
+      },
+      "$en_ff7.kernel_attack.name.76": {
+        "Target": "Большая защита"
+      },
+      "$en_ff7.kernel_attack.name.77": {
+        "Target": "Шепот Ангела"
+      },
+      "$en_ff7.kernel_attack.name.78": {
+        "Target": "Сила Дракона"
+      },
+      "$en_ff7.kernel_attack.name.79": {
+        "Target": "Сила Смерти"
+      },
+      "$en_ff7.kernel_attack.name.8": {
+        "Target": "Жизнь2"
+      },
+      "$en_ff7.kernel_attack.name.80": {
+        "Target": "Струя пламени"
+      },
+      "$en_ff7.kernel_attack.name.81": {
+        "Target": "Лазер"
+      },
+      "$en_ff7.kernel_attack.name.82": {
+        "Target": "Матра Магия"
+      },
+      "$en_ff7.kernel_attack.name.83": {
+        "Target": "Смрад"
+      },
+      "$en_ff7.kernel_attack.name.84": {
+        "Target": "Бета"
+      },
+      "$en_ff7.kernel_attack.name.85": {
+        "Target": "Акваланг"
+      },
+      "$en_ff7.kernel_attack.name.86": {
+        "Target": "Триада"
+      },
+      "$en_ff7.kernel_attack.name.87": {
+        "Target": "Ветер магии"
+      },
+      "$en_ff7.kernel_attack.name.89": {
+        "Target": "Удар Гоблина"
+      },
+      "$en_ff7.kernel_attack.name.9": {
+        "Target": "Мини"
+      },
+      "$en_ff7.kernel_attack.name.90": {
+        "Target": "Чокобокл"
+      },
+      "$en_ff7.kernel_attack.name.91": {
+        "Target": "Ур5 Смерть"
+      },
+      "$en_ff7.kernel_attack.name.92": {
+        "Target": "Приговор"
+      },
+      "$en_ff7.kernel_attack.name.93": {
+        "Target": "Рулетка"
+      },
+      "$en_ff7.kernel_attack.name.94": {
+        "Target": "Вспышка Тени"
+      },
+      "$en_ff7.kernel_attack.name.95": {
+        "Target": "Ящик Пандоры"
+      },
+      "$en_ff7.kernel_attack.name.96": {
+        "Target": "Толстый Чокобо"
+      },
+      "$en_ff7.kernel_attack.name.97": {
+        "Target": "Темное Копьё"
+      },
+      "$en_ff7.kernel_attack.name.98": {
+        "Target": "{color:02}Прорыв"
+      },
+      "$en_ff7.kernel_attack.name.99": {
+        "Target": "{color:02}Кульбит"
+      },
+      "$en_ff7.kernel_battle.0": {
+        "Target": "ОПТ"
+      },
+      "$en_ff7.kernel_battle.1": {
+        "Target": "Выход"
+      },
+      "$en_ff7.kernel_battle.10": {
+        "Target": "Пожалуйста введите имя."
+      },
+      "$en_ff7.kernel_battle.100": {
+        "Target": "Ветру"
+      },
+      "$en_ff7.kernel_battle.101": {
+        "Target": "Святой силе"
+      },
+      "$en_ff7.kernel_battle.102": {
+        "Target": "Магии восстановления"
+      },
+      "$en_ff7.kernel_battle.103": {
+        "Target": "Порезам"
+      },
+      "$en_ff7.kernel_battle.104": {
+        "Target": "Ударам"
+      },
+      "$en_ff7.kernel_battle.105": {
+        "Target": "Ударам кулаком"
+      },
+      "$en_ff7.kernel_battle.106": {
+        "Target": "Выстрелам"
+      },
+      "$en_ff7.kernel_battle.107": {
+        "Target": "Крикам"
+      },
+      "$en_ff7.kernel_battle.109": {
+        "Target": "Слабость к {element}."
+      },
+      "$en_ff7.kernel_battle.110": {
+        "Target": "Ошибка данных"
+      },
+      "$en_ff7.kernel_battle.111": {
+        "Target": "Сцена:{number} /Код:{number}"
+      },
+      "$en_ff7.kernel_battle.112": {
+        "Target": "Нажмите Ctrl+Q для сброса."
+      },
+      "$en_ff7.kernel_battle.113": {
+        "Target": "(Задний ряд)"
+      },
+      "$en_ff7.kernel_battle.114": {
+        "Target": "ХП:{number}/{number} "
+      },
+      "$en_ff7.kernel_battle.115": {
+        "Target": "Изучен Навык Врага“{target}”."
+      },
+      "$en_ff7.kernel_battle.116": {
+        "Target": "{actor}{occurrence}  Уровень:{number} "
+      },
+      "$en_ff7.kernel_battle.117": {
+        "Target": "ХП:{number}/{number}  МП:{number}/{number} "
+      },
+      "$en_ff7.kernel_battle.118": {
+        "Target": "Не могу сканировать."
+      },
+      "$en_ff7.kernel_battle.119": {
+        "Target": "Не достать!!"
+      },
+      "$en_ff7.kernel_battle.121": {
+        "Target": "Энергия Призыва израсходована."
+      },
+      "$en_ff7.kernel_battle.122": {
+        "Target": "{actor} пойман(а) врасплох."
+      },
+      "$en_ff7.kernel_battle.16": {
+        "Target": "Получены ОПТ и ОС."
+      },
+      "$en_ff7.kernel_battle.17": {
+        "Target": "Получен ОПТ."
+      },
+      "$en_ff7.kernel_battle.18": {
+        "Target": "Получены ОС."
+      },
+      "$en_ff7.kernel_battle.19": {
+        "Target": "ОПТ"
+      },
+      "$en_ff7.kernel_battle.2": {
+        "Target": "Взять всё"
+      },
+      "$en_ff7.kernel_battle.20": {
+        "Target": "ОС"
+      },
+      "$en_ff7.kernel_battle.21": {
+        "Target": "Получены гилы и предмет(ы)."
+      },
+      "$en_ff7.kernel_battle.22": {
+        "Target": "Получены гилы."
+      },
+      "$en_ff7.kernel_battle.23": {
+        "Target": "Получен(ы) предмет(ы)."
+      },
+      "$en_ff7.kernel_battle.24": {
+        "Target": "Получены гилы"
+      },
+      "$en_ff7.kernel_battle.25": {
+        "Target": "Гил"
+      },
+      "$en_ff7.kernel_battle.26": {
+        "Target": "Взять все."
+      },
+      "$en_ff7.kernel_battle.27": {
+        "Target": "Выход"
+      },
+      "$en_ff7.kernel_battle.28": {
+        "Target": "Вещи"
+      },
+      "$en_ff7.kernel_battle.29": {
+        "Target": "Нет вещей"
+      },
+      "$en_ff7.kernel_battle.3": {
+        "Target": "Получено"
+      },
+      "$en_ff7.kernel_battle.36": {
+        "Target": " Получено."
+      },
+      "$en_ff7.kernel_battle.37": {
+        "Target": " рождена."
+      },
+      "$en_ff7.kernel_battle.38": {
+        "Target": "{color:02}{character} ПРОРЫВ ЛИМИТА"
+      },
+      "$en_ff7.kernel_battle.39": {
+        "Target": "Зона:"
+      },
+      "$en_ff7.kernel_battle.4": {
+        "Target": "Нет вещей"
+      },
+      "$en_ff7.kernel_battle.40": {
+        "Target": "Слот"
+      },
+      "$en_ff7.kernel_battle.41": {
+        "Target": "Рост"
+      },
+      "$en_ff7.kernel_battle.42": {
+        "Target": " парализован(а)."
+      },
+      "$en_ff7.kernel_battle.43": {
+        "Target": "Уров.:"
+      },
+      "$en_ff7.kernel_battle.44": {
+        "Target": "след.уровень:"
+      },
+      "$en_ff7.kernel_battle.46": {
+        "Target": "MP нужно"
+      },
+      "$en_ff7.kernel_battle.47": {
+        "Target": "Украдено {item}!"
+      },
+      "$en_ff7.kernel_battle.48": {
+        "Target": "Не могу украсть…"
+      },
+      "$en_ff7.kernel_battle.49": {
+        "Target": "Нечего красть."
+      },
+      "$en_ff7.kernel_battle.5": {
+        "Target": "Все союзники"
+      },
+      "$en_ff7.kernel_battle.50": {
+        "Target": "Преимущественная атака!"
+      },
+      "$en_ff7.kernel_battle.51": {
+        "Target": "Атака сзади"
+      },
+      "$en_ff7.kernel_battle.52": {
+        "Target": "Атака на два фронта!"
+      },
+      "$en_ff7.kernel_battle.53": {
+        "Target": "Атака с обеих сторон!"
+      },
+      "$en_ff7.kernel_battle.54": {
+        "Target": "Нельзя сбежать!"
+      },
+      "$en_ff7.kernel_battle.55": {
+        "Target": "Выберите цвет для каждого угла окна"
+      },
+      "$en_ff7.kernel_battle.56": {
+        "Target": "Изменить Режим Звука"
+      },
+      "$en_ff7.kernel_battle.57": {
+        "Target": "Установить кнопки самостоятельно"
+      },
+      "$en_ff7.kernel_battle.58": {
+        "Target": "Сохранять курсор когда окно закрывается?"
+      },
+      "$en_ff7.kernel_battle.59": {
+        "Target": "Изменить течение времени в битве"
+      },
+      "$en_ff7.kernel_battle.6": {
+        "Target": "Все противники"
+      },
+      "$en_ff7.kernel_battle.60": {
+        "Target": "Изменить скорость битвы"
+      },
+      "$en_ff7.kernel_battle.61": {
+        "Target": "Изменить скорость сообщений в бою"
+      },
+      "$en_ff7.kernel_battle.62": {
+        "Target": "Изменить скорость сообщений на поле"
+      },
+      "$en_ff7.kernel_battle.63": {
+        "Target": "Выбрать тип движения экрана в битве"
+      },
+      "$en_ff7.kernel_battle.64": {
+        "Target": "Выбрать расположение магии"
+      },
+      "$en_ff7.kernel_battle.7": {
+        "Target": "Все"
+      },
+      "$en_ff7.kernel_battle.8": {
+        "Target": "Игра окончена……"
+      },
+      "$en_ff7.kernel_battle.80": {
+        "Target": "{color:02}Провал Объединения. "
+      },
+      "$en_ff7.kernel_battle.81": {
+        "Target": "{color:02}Счастливые семерки!"
+      },
+      "$en_ff7.kernel_battle.82": {
+        "Target": "Получено {item}."
+      },
+      "$en_ff7.kernel_battle.83": {
+        "Target": "{item} украдено."
+      },
+      "$en_ff7.kernel_battle.84": {
+        "Target": "Получено {number} гил."
+      },
+      "$en_ff7.kernel_battle.85": {
+        "Target": "{number} гил украдено."
+      },
+      "$en_ff7.kernel_battle.86": {
+        "Target": "Изменено в {item}."
+      },
+      "$en_ff7.kernel_battle.87": {
+        "Target": "{actor} не может повторить {target}."
+      },
+      "$en_ff7.kernel_battle.88": {
+        "Target": "{actor} сделал(а) бесполезную имитацию."
+      },
+      "$en_ff7.kernel_battle.89": {
+        "Target": "Нельзя манипулировать."
+      },
+      "$en_ff7.kernel_battle.9": {
+        "Target": "ОПТ:"
+      },
+      "$en_ff7.kernel_battle.90": {
+        "Target": "Манипулирован(а) {actor}{occurrence}."
+      },
+      "$en_ff7.kernel_battle.91": {
+        "Target": "Не хватает МП!!"
+      },
+      "$en_ff7.kernel_battle.92": {
+        "Target": "{actor}{occurrence} израсходовала всю энергию."
+      },
+      "$en_ff7.kernel_battle.93": {
+        "Target": "Огню"
+      },
+      "$en_ff7.kernel_battle.94": {
+        "Target": "Холоду"
+      },
+      "$en_ff7.kernel_battle.95": {
+        "Target": "Молнии"
+      },
+      "$en_ff7.kernel_battle.96": {
+        "Target": "Земле"
+      },
+      "$en_ff7.kernel_battle.97": {
+        "Target": "Яду"
+      },
+      "$en_ff7.kernel_battle.98": {
+        "Target": "Тяжести"
+      },
+      "$en_ff7.kernel_battle.99": {
+        "Target": "Воде"
+      },
+      "$en_ff7.kernel_character.0": {
+        "Target": "Бывший СОЛДАТ"
+      },
+      "$en_ff7.kernel_character.1": {
+        "Target": "Баррет"
+      },
+      "$en_ff7.kernel_character.2": {
+        "Target": "Тифа"
+      },
+      "$en_ff7.kernel_character.3": {
+        "Target": "Айрис"
+      },
+      "$en_ff7.kernel_character.4": {
+        "Target": "Ред"
+      },
+      "$en_ff7.kernel_character.5": {
+        "Target": "Юффи"
+      },
+      "$en_ff7.kernel_character.7": {
+        "Target": "Сефирос"
+      },
+      "$en_ff7.kernel_character.8": {
+        "Target": "Сид"
+      },
+      "$en_ff7.kernel_command.description.0": {
+        "Target": "Атака экипированным оружием"
+      },
+      "$en_ff7.kernel_command.description.1": {
+        "Target": "Атака экипированным оружием"
+      },
+      "$en_ff7.kernel_command.description.10": {
+        "Target": "Критическая атака или промах."
+      },
+      "$en_ff7.kernel_command.description.11": {
+        "Target": "Подчинение противника"
+      },
+      "$en_ff7.kernel_command.description.12": {
+        "Target": "Повторяет действие предыдущего члена команды"
+      },
+      "$en_ff7.kernel_command.description.13": {
+        "Target": "Использовать навык врага, использованный на вас"
+      },
+      "$en_ff7.kernel_command.description.17": {
+        "Target": "Ограбить противника с вероятностью нанести урон"
+      },
+      "$en_ff7.kernel_command.description.18": {
+        "Target": "Изменить положение персонажа в строю"
+      },
+      "$en_ff7.kernel_command.description.19": {
+        "Target": "Защищаться не нападая"
+      },
+      "$en_ff7.kernel_command.description.2": {
+        "Target": "Кастовать заклинание"
+      },
+      "$en_ff7.kernel_command.description.20": {
+        "Target": "Использовать умение лимита"
+      },
+      "$en_ff7.kernel_command.description.21": {
+        "Target": "Прочитать два заклинания за раз"
+      },
+      "$en_ff7.kernel_command.description.22": {
+        "Target": "Призвать два монстра за раз"
+      },
+      "$en_ff7.kernel_command.description.23": {
+        "Target": "Использовать два предмета за раз"
+      },
+      "$en_ff7.kernel_command.description.24": {
+        "Target": "Атаковать всех противников"
+      },
+      "$en_ff7.kernel_command.description.25": {
+        "Target": "Атаковать дважды"
+      },
+      "$en_ff7.kernel_command.description.26": {
+        "Target": "Мгновенно убивает противника"
+      },
+      "$en_ff7.kernel_command.description.27": {
+        "Target": "Четыре последовательных удара"
+      },
+      "$en_ff7.kernel_command.description.3": {
+        "Target": "Призвать монстра"
+      },
+      "$en_ff7.kernel_command.description.4": {
+        "Target": "Использовать имеющийся предмет"
+      },
+      "$en_ff7.kernel_command.description.5": {
+        "Target": "Украсть предмет"
+      },
+      "$en_ff7.kernel_command.description.6": {
+        "Target": "Узнать ХП/МП/и т.п. противника"
+      },
+      "$en_ff7.kernel_command.description.7": {
+        "Target": "Что я могу сказать? Это все деньги"
+      },
+      "$en_ff7.kernel_command.description.8": {
+        "Target": "Кинуть предмет, нанеся повреждение противнику"
+      },
+      "$en_ff7.kernel_command.description.9": {
+        "Target": "Превратить противника в предмет"
+      },
+      "$en_ff7.kernel_command.name.1": {
+        "Target": "Атака"
+      },
+      "$en_ff7.kernel_command.name.10": {
+        "Target": "К.удар"
+      },
+      "$en_ff7.kernel_command.name.11": {
+        "Target": "Кукла"
+      },
+      "$en_ff7.kernel_command.name.12": {
+        "Target": "Мим"
+      },
+      "$en_ff7.kernel_command.name.13": {
+        "Target": "Н.враг."
+      },
+      "$en_ff7.kernel_command.name.14": {
+        "Target": "Всё:"
+      },
+      "$en_ff7.kernel_command.name.17": {
+        "Target": "Грабеж"
+      },
+      "$en_ff7.kernel_command.name.18": {
+        "Target": "Смена"
+      },
+      "$en_ff7.kernel_command.name.19": {
+        "Target": "Защита"
+      },
+      "$en_ff7.kernel_command.name.2": {
+        "Target": "Магия"
+      },
+      "$en_ff7.kernel_command.name.20": {
+        "Target": "Лимит"
+      },
+      "$en_ff7.kernel_command.name.21": {
+        "Target": "2x магия"
+      },
+      "$en_ff7.kernel_command.name.22": {
+        "Target": "2x вызов"
+      },
+      "$en_ff7.kernel_command.name.23": {
+        "Target": "2x вещь"
+      },
+      "$en_ff7.kernel_command.name.24": {
+        "Target": "Б. всех"
+      },
+      "$en_ff7.kernel_command.name.25": {
+        "Target": "2x удар"
+      },
+      "$en_ff7.kernel_command.name.26": {
+        "Target": "Искра"
+      },
+      "$en_ff7.kernel_command.name.27": {
+        "Target": "Чх удар"
+      },
+      "$en_ff7.kernel_command.name.3": {
+        "Target": "Призыв"
+      },
+      "$en_ff7.kernel_command.name.4": {
+        "Target": "Вещь"
+      },
+      "$en_ff7.kernel_command.name.5": {
+        "Target": "Кража"
+      },
+      "$en_ff7.kernel_command.name.6": {
+        "Target": "Скан"
+      },
+      "$en_ff7.kernel_command.name.7": {
+        "Target": "Монета"
+      },
+      "$en_ff7.kernel_command.name.8": {
+        "Target": "Кинуть"
+      },
+      "$en_ff7.kernel_command.name.9": {
+        "Target": "Морф"
+      },
+      "$en_ff7.kernel_item.description.0": {
+        "Target": "Восстанавливает 100 ХП"
+      },
+      "$en_ff7.kernel_item.description.1": {
+        "Target": "Восстанавливает 500 ХП"
+      },
+      "$en_ff7.kernel_item.description.10": {
+        "Target": "Лечит [Жаба]"
+      },
+      "$en_ff7.kernel_item.description.100": {
+        "Target": "Афтограф Дио"
+      },
+      "$en_ff7.kernel_item.description.101": {
+        "Target": "2 часть дневника Дио: годы Золотого Блюдца"
+      },
+      "$en_ff7.kernel_item.description.102": {
+        "Target": "Цветет раз в 1000 лет"
+      },
+      "$en_ff7.kernel_item.description.103": {
+        "Target": "Успокаивает сердца всех, кто слушает ее"
+      },
+      "$en_ff7.kernel_item.description.104": {
+        "Target": "Карта иного мира. Погребена под водой."
+      },
+      "$en_ff7.kernel_item.description.11": {
+        "Target": "Лечит [Мини]"
+      },
+      "$en_ff7.kernel_item.description.12": {
+        "Target": "Лечит [Тишина]"
+      },
+      "$en_ff7.kernel_item.description.13": {
+        "Target": "Лечит [Уныние]"
+      },
+      "$en_ff7.kernel_item.description.14": {
+        "Target": "Лечит [Ярость]"
+      },
+      "$en_ff7.kernel_item.description.15": {
+        "Target": "Лечит ненормальные статусы"
+      },
+      "$en_ff7.kernel_item.description.16": {
+        "Target": "Позволяет убежать с поля боя"
+      },
+      "$en_ff7.kernel_item.description.17": {
+        "Target": "Наводит [Спешка] на одного союзника"
+      },
+      "$en_ff7.kernel_item.description.18": {
+        "Target": "Повышает способности на один бой"
+      },
+      "$en_ff7.kernel_item.description.19": {
+        "Target": "Защищает от изменений"
+      },
+      "$en_ff7.kernel_item.description.2": {
+        "Target": "Полностью  восстанавливает ХП"
+      },
+      "$en_ff7.kernel_item.description.20": {
+        "Target": "Урон взрывом одному противнику"
+      },
+      "$en_ff7.kernel_item.description.21": {
+        "Target": "Урон взрывом всем противникам"
+      },
+      "$en_ff7.kernel_item.description.22": {
+        "Target": "Урон взрывом всем противникам"
+      },
+      "$en_ff7.kernel_item.description.23": {
+        "Target": "Останавливает всех противников"
+      },
+      "$en_ff7.kernel_item.description.24": {
+        "Target": "“Смерть” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.25": {
+        "Target": "Замедляет всех противников"
+      },
+      "$en_ff7.kernel_item.description.26": {
+        "Target": "“Сон” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.27": {
+        "Target": "“Тишина” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.28": {
+        "Target": "“Берсерк” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.29": {
+        "Target": "“Конфуз” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.3": {
+        "Target": "Восстанавливает 100 МП"
+      },
+      "$en_ff7.kernel_item.description.30": {
+        "Target": "“Огонь2” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.31": {
+        "Target": "“Огонь3” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.32": {
+        "Target": "“Лед2” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.33": {
+        "Target": "“Лед3” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.34": {
+        "Target": "“Молния2” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.35": {
+        "Target": "“Молния3” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.36": {
+        "Target": "“Земля2” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.37": {
+        "Target": "“Земля3” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.38": {
+        "Target": "“Био2” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.39": {
+        "Target": "“Био3” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.4": {
+        "Target": "Полностью  восстанавливает МП"
+      },
+      "$en_ff7.kernel_item.description.40": {
+        "Target": "“Комета2” на всех противников"
+      },
+      "$en_ff7.kernel_item.description.41": {
+        "Target": "Выкачивает ХП из одного противника"
+      },
+      "$en_ff7.kernel_item.description.42": {
+        "Target": "Выкачивает МП из одного противника"
+      },
+      "$en_ff7.kernel_item.description.43": {
+        "Target": "Превращает в камень одного противника"
+      },
+      "$en_ff7.kernel_item.description.44": {
+        "Target": "[Барьер] вокруг всех союзников"
+      },
+      "$en_ff7.kernel_item.description.45": {
+        "Target": "[МБарьер] вокруг всех союзников"
+      },
+      "$en_ff7.kernel_item.description.46": {
+        "Target": "“Зеркало” на всех союзников"
+      },
+      "$en_ff7.kernel_item.description.47": {
+        "Target": "“ДеЧары” на всех врагов"
+      },
+      "$en_ff7.kernel_item.description.48": {
+        "Target": "Вихрь на всех противников"
+      },
+      "$en_ff7.kernel_item.description.49": {
+        "Target": "Урон водой всем противникам"
+      },
+      "$en_ff7.kernel_item.description.5": {
+        "Target": "Полностью  восстанавливает ХП/МП"
+      },
+      "$en_ff7.kernel_item.description.50": {
+        "Target": "Превращает противника в жабу"
+      },
+      "$en_ff7.kernel_item.description.51": {
+        "Target": "“Мини” на одного противника"
+      },
+      "$en_ff7.kernel_item.description.52": {
+        "Target": "Лечит [Тьма]"
+      },
+      "$en_ff7.kernel_item.description.53": {
+        "Target": "Огненный урон одному противнику"
+      },
+      "$en_ff7.kernel_item.description.54": {
+        "Target": "Урон взрывом одному противнику"
+      },
+      "$en_ff7.kernel_item.description.55": {
+        "Target": "Урон взрывом одному противнику"
+      },
+      "$en_ff7.kernel_item.description.56": {
+        "Target": "“Деми” на одного противника"
+      },
+      "$en_ff7.kernel_item.description.57": {
+        "Target": "“Деми2” на одного противника"
+      },
+      "$en_ff7.kernel_item.description.58": {
+        "Target": "[Тьма] на одного противника"
+      },
+      "$en_ff7.kernel_item.description.59": {
+        "Target": "Парализует одного противника"
+      },
+      "$en_ff7.kernel_item.description.6": {
+        "Target": "Полностью  восстанавливает ХП/МП всех друзей"
+      },
+      "$en_ff7.kernel_item.description.60": {
+        "Target": "Урон молнией всем противникам"
+      },
+      "$en_ff7.kernel_item.description.61": {
+        "Target": "[Отрава/Конфуз/Сон/Тишина/Мини/Жаба]"
+      },
+      "$en_ff7.kernel_item.description.62": {
+        "Target": "Если вы хотите Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.63": {
+        "Target": "Если вы хотите Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.64": {
+        "Target": "Если вы хотите Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.65": {
+        "Target": "Если вы хотите Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.66": {
+        "Target": "Если вы хотите Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.67": {
+        "Target": "Если вы хотите Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.68": {
+        "Target": "Если вы хотите Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.69": {
+        "Target": "Если вы хотите Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.7": {
+        "Target": "Возвращает к жизни"
+      },
+      "$en_ff7.kernel_item.description.70": {
+        "Target": "Восстанавливает ХП/МП на Точке Сохранения"
+      },
+      "$en_ff7.kernel_item.description.71": {
+        "Target": "Повышает [Сила]"
+      },
+      "$en_ff7.kernel_item.description.72": {
+        "Target": "Повышает [Живучесть]"
+      },
+      "$en_ff7.kernel_item.description.73": {
+        "Target": "Повышает [Сила Магии]"
+      },
+      "$en_ff7.kernel_item.description.74": {
+        "Target": "Повышает [Дух]"
+      },
+      "$en_ff7.kernel_item.description.75": {
+        "Target": "Повышает [Ловкость]"
+      },
+      "$en_ff7.kernel_item.description.76": {
+        "Target": "Повышает [Удача]"
+      },
+      "$en_ff7.kernel_item.description.77": {
+        "Target": "Если вы хотите выращивать Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.78": {
+        "Target": "Если вы хотите выращивать Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.79": {
+        "Target": "Если вы хотите выращивать Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.8": {
+        "Target": "Лечит [Отравление]"
+      },
+      "$en_ff7.kernel_item.description.80": {
+        "Target": "Если вы хотите выращивать Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.81": {
+        "Target": "Если вы хотите выращивать Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.82": {
+        "Target": "Если вы хотите выращивать Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.83": {
+        "Target": "Если вы хотите выращивать Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.84": {
+        "Target": "Если вы хотите выращивать Чокобо…"
+      },
+      "$en_ff7.kernel_item.description.85": {
+        "Target": "Похоже это подходит к какой-то машине"
+      },
+      "$en_ff7.kernel_item.description.86": {
+        "Target": "Эта немного жестковата…"
+      },
+      "$en_ff7.kernel_item.description.87": {
+        "Target": "Выучить Лимит “Всесокрушение”"
+      },
+      "$en_ff7.kernel_item.description.88": {
+        "Target": "Выучить Лимит “Катастрофа”"
+      },
+      "$en_ff7.kernel_item.description.89": {
+        "Target": "Выучить Лимит “Последние небеса”"
+      },
+      "$en_ff7.kernel_item.description.9": {
+        "Target": "Лечит [Окаменение]"
+      },
+      "$en_ff7.kernel_item.description.90": {
+        "Target": "Выучить Лимит “Молитва”"
+      },
+      "$en_ff7.kernel_item.description.91": {
+        "Target": "Выучить Лимит “Космо Память”"
+      },
+      "$en_ff7.kernel_item.description.92": {
+        "Target": "Выучить Лимит “Всё сущее”"
+      },
+      "$en_ff7.kernel_item.description.93": {
+        "Target": "Выучить Лимит “Хаос”"
+      },
+      "$en_ff7.kernel_item.description.94": {
+        "Target": "Выучить Лимит “Ураган”"
+      },
+      "$en_ff7.kernel_item.description.95": {
+        "Target": "Бронированные солдаты Шин-Ра: 12 в наборе!"
+      },
+      "$en_ff7.kernel_item.description.96": {
+        "Target": "Новая машина для защиты реактора!"
+      },
+      "$en_ff7.kernel_item.description.97": {
+        "Target": "Отличная копия меча Сефироса!"
+      },
+      "$en_ff7.kernel_item.description.98": {
+        "Target": "Создать Точку Сохранения в ‘Северной пещере’"
+      },
+      "$en_ff7.kernel_item.description.99": {
+        "Target": "Записи жесточайших битв Мастера Дио"
+      },
+      "$en_ff7.kernel_item.name.0": {
+        "Target": "Зелье"
+      },
+      "$en_ff7.kernel_item.name.1": {
+        "Target": "Среднее зелье"
+      },
+      "$en_ff7.kernel_item.name.10": {
+        "Target": "Поцелуй девы"
+      },
+      "$en_ff7.kernel_item.name.100": {
+        "Target": "Автограф"
+      },
+      "$en_ff7.kernel_item.name.101": {
+        "Target": "Гэмблер"
+      },
+      "$en_ff7.kernel_item.name.102": {
+        "Target": "Роза пустыни"
+      },
+      "$en_ff7.kernel_item.name.103": {
+        "Target": "Арфа земли"
+      },
+      "$en_ff7.kernel_item.name.104": {
+        "Target": "Путеводитель"
+      },
+      "$en_ff7.kernel_item.name.11": {
+        "Target": "Рог изобилия"
+      },
+      "$en_ff7.kernel_item.name.12": {
+        "Target": "Эхо экран"
+      },
+      "$en_ff7.kernel_item.name.13": {
+        "Target": "Стимулятор"
+      },
+      "$en_ff7.kernel_item.name.14": {
+        "Target": "Транквилизатор"
+      },
+      "$en_ff7.kernel_item.name.15": {
+        "Target": "Лекарство"
+      },
+      "$en_ff7.kernel_item.name.16": {
+        "Target": "Дымовая шашка"
+      },
+      "$en_ff7.kernel_item.name.17": {
+        "Target": "Ускоритель"
+      },
+      "$en_ff7.kernel_item.name.18": {
+        "Target": "Напиток героя"
+      },
+      "$en_ff7.kernel_item.name.19": {
+        "Target": "Вакцина"
+      },
+      "$en_ff7.kernel_item.name.2": {
+        "Target": "Х-Зелье"
+      },
+      "$en_ff7.kernel_item.name.20": {
+        "Target": "Граната"
+      },
+      "$en_ff7.kernel_item.name.21": {
+        "Target": "Шрапнель"
+      },
+      "$en_ff7.kernel_item.name.22": {
+        "Target": "Правая рука"
+      },
+      "$en_ff7.kernel_item.name.23": {
+        "Target": "Песочные часы"
+      },
+      "$en_ff7.kernel_item.name.24": {
+        "Target": "Поцелуй смерти"
+      },
+      "$en_ff7.kernel_item.name.25": {
+        "Target": "Паутина"
+      },
+      "$en_ff7.kernel_item.name.26": {
+        "Target": "Пыль сна"
+      },
+      "$en_ff7.kernel_item.name.27": {
+        "Target": "Маска тишины"
+      },
+      "$en_ff7.kernel_item.name.28": {
+        "Target": "Гонг войны"
+      },
+      "$en_ff7.kernel_item.name.29": {
+        "Target": "Астрагал"
+      },
+      "$en_ff7.kernel_item.name.3": {
+        "Target": "Эфир"
+      },
+      "$en_ff7.kernel_item.name.30": {
+        "Target": "Клык огня"
+      },
+      "$en_ff7.kernel_item.name.31": {
+        "Target": "Вуаль огня"
+      },
+      "$en_ff7.kernel_item.name.32": {
+        "Target": "Ледяной ветер"
+      },
+      "$en_ff7.kernel_item.name.33": {
+        "Target": "Кристалл льда"
+      },
+      "$en_ff7.kernel_item.name.34": {
+        "Target": "Перо молнии"
+      },
+      "$en_ff7.kernel_item.name.35": {
+        "Target": "Шаровая Молния"
+      },
+      "$en_ff7.kernel_item.name.36": {
+        "Target": "Барабан земли"
+      },
+      "$en_ff7.kernel_item.name.37": {
+        "Target": "Молот земли"
+      },
+      "$en_ff7.kernel_item.name.38": {
+        "Target": "Ядовитые отходы"
+      },
+      "$en_ff7.kernel_item.name.39": {
+        "Target": "М-щупальца"
+      },
+      "$en_ff7.kernel_item.name.4": {
+        "Target": "Турбо эфир"
+      },
+      "$en_ff7.kernel_item.name.40": {
+        "Target": "Звёздная пыль"
+      },
+      "$en_ff7.kernel_item.name.41": {
+        "Target": "Клык вампира"
+      },
+      "$en_ff7.kernel_item.name.42": {
+        "Target": "Рука призрака"
+      },
+      "$en_ff7.kernel_item.name.43": {
+        "Target": "Коготь Василиска"
+      },
+      "$en_ff7.kernel_item.name.44": {
+        "Target": "Занавесь Света"
+      },
+      "$en_ff7.kernel_item.name.45": {
+        "Target": "Занавесь Луны"
+      },
+      "$en_ff7.kernel_item.name.46": {
+        "Target": "Зеркало"
+      },
+      "$en_ff7.kernel_item.name.47": {
+        "Target": "Святой Факел"
+      },
+      "$en_ff7.kernel_item.name.48": {
+        "Target": "Крыло птицы"
+      },
+      "$en_ff7.kernel_item.name.49": {
+        "Target": "Чешуя дракона"
+      },
+      "$en_ff7.kernel_item.name.5": {
+        "Target": "Эликсир"
+      },
+      "$en_ff7.kernel_item.name.50": {
+        "Target": "Пронзатель"
+      },
+      "$en_ff7.kernel_item.name.51": {
+        "Target": "Истощение"
+      },
+      "$en_ff7.kernel_item.name.52": {
+        "Target": "Глазные капли"
+      },
+      "$en_ff7.kernel_item.name.53": {
+        "Target": "Молотов"
+      },
+      "$en_ff7.kernel_item.name.54": {
+        "Target": "С-мина"
+      },
+      "$en_ff7.kernel_item.name.55": {
+        "Target": "8-дюймовая пушка"
+      },
+      "$en_ff7.kernel_item.name.56": {
+        "Target": "Гравишар"
+      },
+      "$en_ff7.kernel_item.name.57": {
+        "Target": "Грави-бомба"
+      },
+      "$en_ff7.kernel_item.name.58": {
+        "Target": "Чернила"
+      },
+      "$en_ff7.kernel_item.name.59": {
+        "Target": "Шокер"
+      },
+      "$en_ff7.kernel_item.name.6": {
+        "Target": "Мегаэликсир"
+      },
+      "$en_ff7.kernel_item.name.60": {
+        "Target": "Клык дракона"
+      },
+      "$en_ff7.kernel_item.name.61": {
+        "Target": "Котелок"
+      },
+      "$en_ff7.kernel_item.name.62": {
+        "Target": "Трава Силкис"
+      },
+      "$en_ff7.kernel_item.name.63": {
+        "Target": "Трава Риган"
+      },
+      "$en_ff7.kernel_item.name.64": {
+        "Target": "Трава Миметт"
+      },
+      "$en_ff7.kernel_item.name.65": {
+        "Target": "Трава Кюриэл"
+      },
+      "$en_ff7.kernel_item.name.66": {
+        "Target": "Трава Пасана"
+      },
+      "$en_ff7.kernel_item.name.67": {
+        "Target": "Трава Тантал"
+      },
+      "$en_ff7.kernel_item.name.68": {
+        "Target": "Трава Кракка"
+      },
+      "$en_ff7.kernel_item.name.69": {
+        "Target": "Трава Гисал"
+      },
+      "$en_ff7.kernel_item.name.7": {
+        "Target": "Перо Феникса"
+      },
+      "$en_ff7.kernel_item.name.70": {
+        "Target": "Палатка"
+      },
+      "$en_ff7.kernel_item.name.71": {
+        "Target": "Исток силы"
+      },
+      "$en_ff7.kernel_item.name.72": {
+        "Target": "Исток защиты"
+      },
+      "$en_ff7.kernel_item.name.73": {
+        "Target": "Исток магии"
+      },
+      "$en_ff7.kernel_item.name.74": {
+        "Target": "Исток разума"
+      },
+      "$en_ff7.kernel_item.name.75": {
+        "Target": "Исток скорости"
+      },
+      "$en_ff7.kernel_item.name.76": {
+        "Target": "Исток удачи"
+      },
+      "$en_ff7.kernel_item.name.77": {
+        "Target": "Орех Зейо"
+      },
+      "$en_ff7.kernel_item.name.78": {
+        "Target": "Орех Кароб"
+      },
+      "$en_ff7.kernel_item.name.79": {
+        "Target": "Орех Поров"
+      },
+      "$en_ff7.kernel_item.name.8": {
+        "Target": "Противоядие"
+      },
+      "$en_ff7.kernel_item.name.80": {
+        "Target": "Орех Прам"
+      },
+      "$en_ff7.kernel_item.name.81": {
+        "Target": "Орех Лазан"
+      },
+      "$en_ff7.kernel_item.name.82": {
+        "Target": "Орех Сараха"
+      },
+      "$en_ff7.kernel_item.name.83": {
+        "Target": "Орех Лючиль"
+      },
+      "$en_ff7.kernel_item.name.84": {
+        "Target": "Орех Пепио"
+      },
+      "$en_ff7.kernel_item.name.85": {
+        "Target": "Батарея"
+      },
+      "$en_ff7.kernel_item.name.86": {
+        "Target": "Ткань"
+      },
+      "$en_ff7.kernel_item.name.87": {
+        "Target": "Всесокрушение"
+      },
+      "$en_ff7.kernel_item.name.88": {
+        "Target": "Катастрофа"
+      },
+      "$en_ff7.kernel_item.name.89": {
+        "Target": "Последние небеса"
+      },
+      "$en_ff7.kernel_item.name.9": {
+        "Target": "Смягчитель"
+      },
+      "$en_ff7.kernel_item.name.90": {
+        "Target": "Молитва"
+      },
+      "$en_ff7.kernel_item.name.91": {
+        "Target": "Космо Память"
+      },
+      "$en_ff7.kernel_item.name.92": {
+        "Target": "Всё сущее"
+      },
+      "$en_ff7.kernel_item.name.93": {
+        "Target": "Хаос"
+      },
+      "$en_ff7.kernel_item.name.94": {
+        "Target": "Ураган"
+      },
+      "$en_ff7.kernel_item.name.95": {
+        "Target": "Солдат 1/35"
+      },
+      "$en_ff7.kernel_item.name.96": {
+        "Target": "Чистильщик"
+      },
+      "$en_ff7.kernel_item.name.97": {
+        "Target": "Лезвие Масамунэ"
+      },
+      "$en_ff7.kernel_item.name.98": {
+        "Target": "Сохранение"
+      },
+      "$en_ff7.kernel_item.name.99": {
+        "Target": "Дневник бойца"
+      },
+      "$en_ff7.kernel_keyItem.description.0": {
+        "Target": "Платье из хлопка"
+      },
+      "$en_ff7.kernel_keyItem.description.1": {
+        "Target": "Платье из атласа"
+      },
+      "$en_ff7.kernel_keyItem.description.10": {
+        "Target": "Духи с цветочным ароматом"
+      },
+      "$en_ff7.kernel_keyItem.description.11": {
+        "Target": "Духи, разжигающие страсть"
+      },
+      "$en_ff7.kernel_keyItem.description.12": {
+        "Target": "Членская карточка в “Медовой Фантазии”"
+      },
+      "$en_ff7.kernel_keyItem.description.13": {
+        "Target": "Надушенное нижнее белье"
+      },
+      "$en_ff7.kernel_keyItem.description.14": {
+        "Target": "Трусики с детскими рисунками"
+      },
+      "$en_ff7.kernel_keyItem.description.15": {
+        "Target": "Обтягивающие трусы"
+      },
+      "$en_ff7.kernel_keyItem.description.16": {
+        "Target": "Можно обменять на товар в аптеке"
+      },
+      "$en_ff7.kernel_keyItem.description.17": {
+        "Target": "Дезинфицирующее средство"
+      },
+      "$en_ff7.kernel_keyItem.description.18": {
+        "Target": "Дезодорант"
+      },
+      "$en_ff7.kernel_keyItem.description.2": {
+        "Target": "Платье из шёлка"
+      },
+      "$en_ff7.kernel_keyItem.description.20": {
+        "Target": "Материя из реактора Форт Кондора"
+      },
+      "$en_ff7.kernel_keyItem.description.21": {
+        "Target": "Материя из реактора Корела"
+      },
+      "$en_ff7.kernel_keyItem.description.22": {
+        "Target": "Материя из подводного реактора"
+      },
+      "$en_ff7.kernel_keyItem.description.23": {
+        "Target": "Материя из ракеты"
+      },
+      "$en_ff7.kernel_keyItem.description.24": {
+        "Target": "Старый ключ, найденный в океане"
+      },
+      "$en_ff7.kernel_keyItem.description.25": {
+        "Target": "Письмо для девушки, живущей в Кальме"
+      },
+      "$en_ff7.kernel_keyItem.description.26": {
+        "Target": "Письмо для жены, живущей в Кальме"
+      },
+      "$en_ff7.kernel_keyItem.description.27": {
+        "Target": "Инструмент для пробуждения Спящего Леса"
+      },
+      "$en_ff7.kernel_keyItem.description.28": {
+        "Target": "Ключ от подвальной комнаты в Особняке Шин-Ра"
+      },
+      "$en_ff7.kernel_keyItem.description.29": {
+        "Target": "Ключ от ворот 5 Сектора в Мидгаре"
+      },
+      "$en_ff7.kernel_keyItem.description.3": {
+        "Target": "Парик из спутанных волос"
+      },
+      "$en_ff7.kernel_keyItem.description.30": {
+        "Target": "Позволяет пройти на 60 этаж Здания Шин-Ра"
+      },
+      "$en_ff7.kernel_keyItem.description.31": {
+        "Target": "Позволяет пройти на 62 этаж Здания Шин-Ра"
+      },
+      "$en_ff7.kernel_keyItem.description.32": {
+        "Target": "Позволяет пройти на 65 этаж Здания Шин-Ра"
+      },
+      "$en_ff7.kernel_keyItem.description.33": {
+        "Target": "Позволяет пройти на 66 этаж Здания Шин-Ра"
+      },
+      "$en_ff7.kernel_keyItem.description.34": {
+        "Target": "Позволяет пройти на 68 этаж Здания Шин-Ра"
+      },
+      "$en_ff7.kernel_keyItem.description.35": {
+        "Target": "Часть модели Мидгара"
+      },
+      "$en_ff7.kernel_keyItem.description.36": {
+        "Target": "Часть модели Мидгара"
+      },
+      "$en_ff7.kernel_keyItem.description.37": {
+        "Target": "Часть модели Мидгара"
+      },
+      "$en_ff7.kernel_keyItem.description.38": {
+        "Target": "Часть модели Мидгара"
+      },
+      "$en_ff7.kernel_keyItem.description.39": {
+        "Target": "Часть модели Мидгара"
+      },
+      "$en_ff7.kernel_keyItem.description.4": {
+        "Target": "Парик из окрашенных в светло-коричневый цвет волос"
+      },
+      "$en_ff7.kernel_keyItem.description.40": {
+        "Target": "Вызов команды на расстоянии"
+      },
+      "$en_ff7.kernel_keyItem.description.41": {
+        "Target": "Неограниченный проход в Золотое Блюдце"
+      },
+      "$en_ff7.kernel_keyItem.description.42": {
+        "Target": "Ключ от Храма Древних"
+      },
+      "$en_ff7.kernel_keyItem.description.43": {
+        "Target": "Чешуя с силой воды"
+      },
+      "$en_ff7.kernel_keyItem.description.44": {
+        "Target": "Карта Великого Ледника"
+      },
+      "$en_ff7.kernel_keyItem.description.45": {
+        "Target": "Может быть обменян на предметы"
+      },
+      "$en_ff7.kernel_keyItem.description.46": {
+        "Target": "Может быть обменян на предметы"
+      },
+      "$en_ff7.kernel_keyItem.description.47": {
+        "Target": "Может быть обменян на предметы"
+      },
+      "$en_ff7.kernel_keyItem.description.48": {
+        "Target": "Чёрная Материя"
+      },
+      "$en_ff7.kernel_keyItem.description.49": {
+        "Target": "Может чем-нибудь помочь… "
+      },
+      "$en_ff7.kernel_keyItem.description.5": {
+        "Target": "Парик из светлых волос"
+      },
+      "$en_ff7.kernel_keyItem.description.50": {
+        "Target": "Позволяет скользить по снегу"
+      },
+      "$en_ff7.kernel_keyItem.description.6": {
+        "Target": "Стеклянная диадема "
+      },
+      "$en_ff7.kernel_keyItem.description.7": {
+        "Target": "Рубиновая диадема"
+      },
+      "$en_ff7.kernel_keyItem.description.8": {
+        "Target": "Алмазная диадема"
+      },
+      "$en_ff7.kernel_keyItem.description.9": {
+        "Target": "Дешевые духи"
+      },
+      "$en_ff7.kernel_keyItem.name.0": {
+        "Target": "Хлопковое платье"
+      },
+      "$en_ff7.kernel_keyItem.name.1": {
+        "Target": "Атласное платье"
+      },
+      "$en_ff7.kernel_keyItem.name.10": {
+        "Target": "Цветочный одеколон"
+      },
+      "$en_ff7.kernel_keyItem.name.11": {
+        "Target": "Сексуальные духи"
+      },
+      "$en_ff7.kernel_keyItem.name.12": {
+        "Target": "Членская карточка"
+      },
+      "$en_ff7.kernel_keyItem.name.13": {
+        "Target": "Неглиже"
+      },
+      "$en_ff7.kernel_keyItem.name.14": {
+        "Target": "Загадочные трусики"
+      },
+      "$en_ff7.kernel_keyItem.name.15": {
+        "Target": "Бикини"
+      },
+      "$en_ff7.kernel_keyItem.name.16": {
+        "Target": "Аптечный купон"
+      },
+      "$en_ff7.kernel_keyItem.name.17": {
+        "Target": "Антисептик"
+      },
+      "$en_ff7.kernel_keyItem.name.18": {
+        "Target": "Дезодорант"
+      },
+      "$en_ff7.kernel_keyItem.name.2": {
+        "Target": "Шёлковое платье"
+      },
+      "$en_ff7.kernel_keyItem.name.20": {
+        "Target": "Огромная Материя"
+      },
+      "$en_ff7.kernel_keyItem.name.21": {
+        "Target": "Огромная Материя"
+      },
+      "$en_ff7.kernel_keyItem.name.22": {
+        "Target": "Огромная Материя"
+      },
+      "$en_ff7.kernel_keyItem.name.23": {
+        "Target": "Огромная Материя"
+      },
+      "$en_ff7.kernel_keyItem.name.24": {
+        "Target": "Ключ Древних"
+      },
+      "$en_ff7.kernel_keyItem.name.25": {
+        "Target": "Письмо дочери"
+      },
+      "$en_ff7.kernel_keyItem.name.26": {
+        "Target": "Письмо жене"
+      },
+      "$en_ff7.kernel_keyItem.name.27": {
+        "Target": "Лунная арфа"
+      },
+      "$en_ff7.kernel_keyItem.name.28": {
+        "Target": "Ключ от подвала"
+      },
+      "$en_ff7.kernel_keyItem.name.29": {
+        "Target": "Ключ от Сектора 5"
+      },
+      "$en_ff7.kernel_keyItem.name.3": {
+        "Target": "Парик"
+      },
+      "$en_ff7.kernel_keyItem.name.30": {
+        "Target": "Ключ-карта 60"
+      },
+      "$en_ff7.kernel_keyItem.name.31": {
+        "Target": "Ключ-карта 62"
+      },
+      "$en_ff7.kernel_keyItem.name.32": {
+        "Target": "Ключ-карта 65"
+      },
+      "$en_ff7.kernel_keyItem.name.33": {
+        "Target": "Ключ-карта 66"
+      },
+      "$en_ff7.kernel_keyItem.name.34": {
+        "Target": "Ключ-карта 68"
+      },
+      "$en_ff7.kernel_keyItem.name.35": {
+        "Target": "Части Мидгара"
+      },
+      "$en_ff7.kernel_keyItem.name.36": {
+        "Target": "Части Мидгара"
+      },
+      "$en_ff7.kernel_keyItem.name.37": {
+        "Target": "Части Мидгара"
+      },
+      "$en_ff7.kernel_keyItem.name.38": {
+        "Target": "Части Мидгара"
+      },
+      "$en_ff7.kernel_keyItem.name.39": {
+        "Target": "Части Мидгара"
+      },
+      "$en_ff7.kernel_keyItem.name.4": {
+        "Target": "Крашеный парик"
+      },
+      "$en_ff7.kernel_keyItem.name.40": {
+        "Target": "Телефон"
+      },
+      "$en_ff7.kernel_keyItem.name.41": {
+        "Target": "Золотой билет"
+      },
+      "$en_ff7.kernel_keyItem.name.42": {
+        "Target": "Каменный ключ"
+      },
+      "$en_ff7.kernel_keyItem.name.43": {
+        "Target": "Чешуя Левиафана"
+      },
+      "$en_ff7.kernel_keyItem.name.44": {
+        "Target": "Карта Ледника"
+      },
+      "$en_ff7.kernel_keyItem.name.45": {
+        "Target": "Купон A"
+      },
+      "$en_ff7.kernel_keyItem.name.46": {
+        "Target": "Купон B"
+      },
+      "$en_ff7.kernel_keyItem.name.47": {
+        "Target": "Купон C"
+      },
+      "$en_ff7.kernel_keyItem.name.48": {
+        "Target": "Чёрная Материя"
+      },
+      "$en_ff7.kernel_keyItem.name.49": {
+        "Target": "Мифрил"
+      },
+      "$en_ff7.kernel_keyItem.name.5": {
+        "Target": "Парик блондинки"
+      },
+      "$en_ff7.kernel_keyItem.name.50": {
+        "Target": "Сноуборд"
+      },
+      "$en_ff7.kernel_keyItem.name.6": {
+        "Target": "Стеклянная диадема"
+      },
+      "$en_ff7.kernel_keyItem.name.7": {
+        "Target": "Рубиновая диадема"
+      },
+      "$en_ff7.kernel_keyItem.name.8": {
+        "Target": "Алмазная диадема"
+      },
+      "$en_ff7.kernel_keyItem.name.9": {
+        "Target": "Одеколон"
+      },
+      "$en_ff7.kernel_materia.description.0": {
+        "Target": "Увеличивает запас МП"
+      },
+      "$en_ff7.kernel_materia.description.1": {
+        "Target": "Увеличивает запас ХП"
+      },
+      "$en_ff7.kernel_materia.description.10": {
+        "Target": "Повышает шансы преимущественной атаки"
+      },
+      "$en_ff7.kernel_materia.description.11": {
+        "Target": "Нет штрафа при атаке из заднего ряда"
+      },
+      "$en_ff7.kernel_materia.description.12": {
+        "Target": "Эффект ‘Все’ на каждое действие"
+      },
+      "$en_ff7.kernel_materia.description.13": {
+        "Target": "Контратака при получении урона"
+      },
+      "$en_ff7.kernel_materia.description.14": {
+        "Target": "Атаковать всех противников"
+      },
+      "$en_ff7.kernel_materia.description.15": {
+        "Target": "Атаковать дважды"
+      },
+      "$en_ff7.kernel_materia.description.16": {
+        "Target": "Защищать союзников, когда их атакуют"
+      },
+      "$en_ff7.kernel_materia.description.17": {
+        "Target": "Позволяет дышать под водой"
+      },
+      "$en_ff7.kernel_materia.description.18": {
+        "Target": "Меняет местами ХП и МП"
+      },
+      "$en_ff7.kernel_materia.description.19": {
+        "Target": "Прочитать два заклинания за раз"
+      },
+      "$en_ff7.kernel_materia.description.2": {
+        "Target": "Повышает параметр “Ловкость”"
+      },
+      "$en_ff7.kernel_materia.description.20": {
+        "Target": "Призвать два монстра за раз"
+      },
+      "$en_ff7.kernel_materia.description.21": {
+        "Target": "Использовать два предмета за раз"
+      },
+      "$en_ff7.kernel_materia.description.23": {
+        "Target": "Добавляет эффект ‘Все’ на спаренную Магию"
+      },
+      "$en_ff7.kernel_materia.description.24": {
+        "Target": "Контратака спаренной Командой при получении урона"
+      },
+      "$en_ff7.kernel_materia.description.25": {
+        "Target": "Контратака спаренной Магией/Призывом при получении урона"
+      },
+      "$en_ff7.kernel_materia.description.26": {
+        "Target": "Используя дополнительные МП, усилить спаренную Материю"
+      },
+      "$en_ff7.kernel_materia.description.27": {
+        "Target": "Атакуя спаренной Материей, поглощать МП"
+      },
+      "$en_ff7.kernel_materia.description.28": {
+        "Target": "Атакуя спаренной Материей, поглощать ХП"
+      },
+      "$en_ff7.kernel_materia.description.29": {
+        "Target": "Добавляет стихию Материи оружию или броне"
+      },
+      "$en_ff7.kernel_materia.description.3": {
+        "Target": "Повышает параметр “Магия”"
+      },
+      "$en_ff7.kernel_materia.description.30": {
+        "Target": "Добавляет статус Материи оружию или броне"
+      },
+      "$en_ff7.kernel_materia.description.31": {
+        "Target": "Преимущественная атака спаренной материей"
+      },
+      "$en_ff7.kernel_materia.description.32": {
+        "Target": "Автоматически использовать спаренную Магию в случае смерти"
+      },
+      "$en_ff7.kernel_materia.description.33": {
+        "Target": "Атаковать при использовании спаренной Материи"
+      },
+      "$en_ff7.kernel_materia.description.34": {
+        "Target": "Украсть при использовании спаренной Материи"
+      },
+      "$en_ff7.kernel_materia.description.35": {
+        "Target": "Спаренная магия используется 4 раза"
+      },
+      "$en_ff7.kernel_materia.description.36": {
+        "Target": "Даёт команду “Кража”"
+      },
+      "$en_ff7.kernel_materia.description.37": {
+        "Target": "Даёт команду “Скан”"
+      },
+      "$en_ff7.kernel_materia.description.39": {
+        "Target": "Даёт команду “Кинуть”"
+      },
+      "$en_ff7.kernel_materia.description.4": {
+        "Target": "Повышает параметр “Удача”"
+      },
+      "$en_ff7.kernel_materia.description.40": {
+        "Target": "Даёт команду “Морф”"
+      },
+      "$en_ff7.kernel_materia.description.41": {
+        "Target": "Даёт команду “Критический удар”"
+      },
+      "$en_ff7.kernel_materia.description.42": {
+        "Target": "Даёт команду “Кукла”"
+      },
+      "$en_ff7.kernel_materia.description.43": {
+        "Target": "Даёт команду “Мим”"
+      },
+      "$en_ff7.kernel_materia.description.44": {
+        "Target": "Даёт команду “Навык врага”"
+      },
+      "$en_ff7.kernel_materia.description.48": {
+        "Target": "Дает все команды"
+      },
+      "$en_ff7.kernel_materia.description.49": {
+        "Target": "Даёт магию “Огонь”"
+      },
+      "$en_ff7.kernel_materia.description.5": {
+        "Target": "Получать больше очков ОПТ"
+      },
+      "$en_ff7.kernel_materia.description.50": {
+        "Target": "Даёт магию “Лёд”"
+      },
+      "$en_ff7.kernel_materia.description.51": {
+        "Target": "Даёт магию “Земля”"
+      },
+      "$en_ff7.kernel_materia.description.52": {
+        "Target": "Даёт магию “Молния”"
+      },
+      "$en_ff7.kernel_materia.description.53": {
+        "Target": "Даёт магию “Лечение”"
+      },
+      "$en_ff7.kernel_materia.description.54": {
+        "Target": "Даёт магию “Исцеление”"
+      },
+      "$en_ff7.kernel_materia.description.55": {
+        "Target": "Даёт магию “Оживление”"
+      },
+      "$en_ff7.kernel_materia.description.56": {
+        "Target": "Даёт магию “Печать”"
+      },
+      "$en_ff7.kernel_materia.description.57": {
+        "Target": "Даёт магию “Мистика”"
+      },
+      "$en_ff7.kernel_materia.description.58": {
+        "Target": "Даёт магию “Изменение”"
+      },
+      "$en_ff7.kernel_materia.description.59": {
+        "Target": "Даёт магию “Выход”"
+      },
+      "$en_ff7.kernel_materia.description.6": {
+        "Target": "Зарабатывать больше гил после битв"
+      },
+      "$en_ff7.kernel_materia.description.60": {
+        "Target": "Даёт магию “Отрава”"
+      },
+      "$en_ff7.kernel_materia.description.61": {
+        "Target": "Даёт магию “Гравитация”"
+      },
+      "$en_ff7.kernel_materia.description.62": {
+        "Target": "Даёт магию “Барьер”"
+      },
+      "$en_ff7.kernel_materia.description.64": {
+        "Target": "Даёт магию “Комета”"
+      },
+      "$en_ff7.kernel_materia.description.65": {
+        "Target": "Даёт магию “Время”"
+      },
+      "$en_ff7.kernel_materia.description.68": {
+        "Target": "Даёт магию “Разрушение”"
+      },
+      "$en_ff7.kernel_materia.description.69": {
+        "Target": "Даёт магию “Сосуд”"
+      },
+      "$en_ff7.kernel_materia.description.7": {
+        "Target": "Уменьшает количество случайных схваток"
+      },
+      "$en_ff7.kernel_materia.description.70": {
+        "Target": "Даёт магию “Полное лечение”"
+      },
+      "$en_ff7.kernel_materia.description.71": {
+        "Target": "Даёт магию “Щит”"
+      },
+      "$en_ff7.kernel_materia.description.72": {
+        "Target": "Даёт магию “Ультима”"
+      },
+      "$en_ff7.kernel_materia.description.73": {
+        "Target": "Дает всю магию"
+      },
+      "$en_ff7.kernel_materia.description.74": {
+        "Target": "Призывает Чоко/Мога"
+      },
+      "$en_ff7.kernel_materia.description.75": {
+        "Target": "Призывает Шиву"
+      },
+      "$en_ff7.kernel_materia.description.76": {
+        "Target": "Призывает Ифрита"
+      },
+      "$en_ff7.kernel_materia.description.77": {
+        "Target": "Призывает Рамуха"
+      },
+      "$en_ff7.kernel_materia.description.78": {
+        "Target": "Призывает Титана"
+      },
+      "$en_ff7.kernel_materia.description.79": {
+        "Target": "Призывает Одина"
+      },
+      "$en_ff7.kernel_materia.description.8": {
+        "Target": "Увеличивает количество случайных схваток"
+      },
+      "$en_ff7.kernel_materia.description.80": {
+        "Target": "Призывает Левиафана"
+      },
+      "$en_ff7.kernel_materia.description.81": {
+        "Target": "Призывает Бахамута"
+      },
+      "$en_ff7.kernel_materia.description.82": {
+        "Target": "Призывает Кьяту"
+      },
+      "$en_ff7.kernel_materia.description.83": {
+        "Target": "Призывает Александра"
+      },
+      "$en_ff7.kernel_materia.description.84": {
+        "Target": "Призывает Феникса"
+      },
+      "$en_ff7.kernel_materia.description.85": {
+        "Target": "Призывает Нео-Бахамута"
+      },
+      "$en_ff7.kernel_materia.description.86": {
+        "Target": "Призывает Гадеса"
+      },
+      "$en_ff7.kernel_materia.description.87": {
+        "Target": "Призывает Тифона"
+      },
+      "$en_ff7.kernel_materia.description.88": {
+        "Target": "Призывает Бахамута НОЛЬ"
+      },
+      "$en_ff7.kernel_materia.description.89": {
+        "Target": "Призывает Рыцарей Круга"
+      },
+      "$en_ff7.kernel_materia.description.9": {
+        "Target": "Привлекает Чокобо"
+      },
+      "$en_ff7.kernel_materia.description.90": {
+        "Target": "Позволяет призвать всех призываемых монстров"
+      },
+      "$en_ff7.kernel_materia.name.0": {
+        "Target": "Мана плюс"
+      },
+      "$en_ff7.kernel_materia.name.1": {
+        "Target": "Здоровье плюс "
+      },
+      "$en_ff7.kernel_materia.name.10": {
+        "Target": "Инициатива"
+      },
+      "$en_ff7.kernel_materia.name.11": {
+        "Target": "Дистанция "
+      },
+      "$en_ff7.kernel_materia.name.12": {
+        "Target": "Мега все"
+      },
+      "$en_ff7.kernel_materia.name.13": {
+        "Target": "Контратака"
+      },
+      "$en_ff7.kernel_materia.name.14": {
+        "Target": "Урон всем"
+      },
+      "$en_ff7.kernel_materia.name.15": {
+        "Target": "Двойной удар"
+      },
+      "$en_ff7.kernel_materia.name.16": {
+        "Target": "Прикрытие"
+      },
+      "$en_ff7.kernel_materia.name.17": {
+        "Target": "Под водой"
+      },
+      "$en_ff7.kernel_materia.name.18": {
+        "Target": "ХП - МП"
+      },
+      "$en_ff7.kernel_materia.name.19": {
+        "Target": "Двойная магия"
+      },
+      "$en_ff7.kernel_materia.name.2": {
+        "Target": "Скорость плюс"
+      },
+      "$en_ff7.kernel_materia.name.20": {
+        "Target": "Двойной вызов"
+      },
+      "$en_ff7.kernel_materia.name.21": {
+        "Target": "Двойной предмет"
+      },
+      "$en_ff7.kernel_materia.name.23": {
+        "Target": "Все"
+      },
+      "$en_ff7.kernel_materia.name.24": {
+        "Target": "Контр"
+      },
+      "$en_ff7.kernel_materia.name.25": {
+        "Target": "Контр Магия"
+      },
+      "$en_ff7.kernel_materia.name.26": {
+        "Target": "МП Турбо"
+      },
+      "$en_ff7.kernel_materia.name.27": {
+        "Target": "Поглотить МП"
+      },
+      "$en_ff7.kernel_materia.name.28": {
+        "Target": "Поглотить ХП"
+      },
+      "$en_ff7.kernel_materia.name.29": {
+        "Target": "Стихийный"
+      },
+      "$en_ff7.kernel_materia.name.3": {
+        "Target": "Магия плюс"
+      },
+      "$en_ff7.kernel_materia.name.30": {
+        "Target": "Плюс Эффект"
+      },
+      "$en_ff7.kernel_materia.name.31": {
+        "Target": "Скрытая атака"
+      },
+      "$en_ff7.kernel_materia.name.32": {
+        "Target": "Последняя атака"
+      },
+      "$en_ff7.kernel_materia.name.33": {
+        "Target": "Плюс Удар"
+      },
+      "$en_ff7.kernel_materia.name.34": {
+        "Target": "Удачно украсть"
+      },
+      "$en_ff7.kernel_materia.name.35": {
+        "Target": "Квадра Магия"
+      },
+      "$en_ff7.kernel_materia.name.36": {
+        "Target": "Кража"
+      },
+      "$en_ff7.kernel_materia.name.37": {
+        "Target": "Измерение"
+      },
+      "$en_ff7.kernel_materia.name.39": {
+        "Target": "Бросок"
+      },
+      "$en_ff7.kernel_materia.name.4": {
+        "Target": "Удача плюс"
+      },
+      "$en_ff7.kernel_materia.name.40": {
+        "Target": "Морф"
+      },
+      "$en_ff7.kernel_materia.name.41": {
+        "Target": "Критич. удар"
+      },
+      "$en_ff7.kernel_materia.name.42": {
+        "Target": "Манипуляция"
+      },
+      "$en_ff7.kernel_materia.name.43": {
+        "Target": "Мимика"
+      },
+      "$en_ff7.kernel_materia.name.44": {
+        "Target": "Навык врага"
+      },
+      "$en_ff7.kernel_materia.name.48": {
+        "Target": "Мастер Команда"
+      },
+      "$en_ff7.kernel_materia.name.49": {
+        "Target": "Огонь"
+      },
+      "$en_ff7.kernel_materia.name.5": {
+        "Target": "Опыт плюс"
+      },
+      "$en_ff7.kernel_materia.name.50": {
+        "Target": "Лёд"
+      },
+      "$en_ff7.kernel_materia.name.51": {
+        "Target": "Земля"
+      },
+      "$en_ff7.kernel_materia.name.52": {
+        "Target": "Молния"
+      },
+      "$en_ff7.kernel_materia.name.53": {
+        "Target": "Лечение"
+      },
+      "$en_ff7.kernel_materia.name.54": {
+        "Target": "Исцеление"
+      },
+      "$en_ff7.kernel_materia.name.55": {
+        "Target": "Оживление"
+      },
+      "$en_ff7.kernel_materia.name.56": {
+        "Target": "Печать"
+      },
+      "$en_ff7.kernel_materia.name.57": {
+        "Target": "Мистика"
+      },
+      "$en_ff7.kernel_materia.name.58": {
+        "Target": "Изменение"
+      },
+      "$en_ff7.kernel_materia.name.59": {
+        "Target": "Выход"
+      },
+      "$en_ff7.kernel_materia.name.6": {
+        "Target": "Гилы плюс "
+      },
+      "$en_ff7.kernel_materia.name.60": {
+        "Target": "Отрава"
+      },
+      "$en_ff7.kernel_materia.name.61": {
+        "Target": "Гравитация"
+      },
+      "$en_ff7.kernel_materia.name.62": {
+        "Target": "Барьер"
+      },
+      "$en_ff7.kernel_materia.name.64": {
+        "Target": "Комета"
+      },
+      "$en_ff7.kernel_materia.name.65": {
+        "Target": "Время"
+      },
+      "$en_ff7.kernel_materia.name.68": {
+        "Target": "Разрушение"
+      },
+      "$en_ff7.kernel_materia.name.69": {
+        "Target": "Сосуд"
+      },
+      "$en_ff7.kernel_materia.name.7": {
+        "Target": "Врагов меньше "
+      },
+      "$en_ff7.kernel_materia.name.70": {
+        "Target": "Полное лечение"
+      },
+      "$en_ff7.kernel_materia.name.71": {
+        "Target": "Щит"
+      },
+      "$en_ff7.kernel_materia.name.72": {
+        "Target": "Ультима"
+      },
+      "$en_ff7.kernel_materia.name.73": {
+        "Target": "Мастер Магия"
+      },
+      "$en_ff7.kernel_materia.name.74": {
+        "Target": "Чоко/Мог"
+      },
+      "$en_ff7.kernel_materia.name.75": {
+        "Target": "Шива"
+      },
+      "$en_ff7.kernel_materia.name.76": {
+        "Target": "Ифрит"
+      },
+      "$en_ff7.kernel_materia.name.77": {
+        "Target": "Рамух"
+      },
+      "$en_ff7.kernel_materia.name.78": {
+        "Target": "Титан"
+      },
+      "$en_ff7.kernel_materia.name.79": {
+        "Target": "Один"
+      },
+      "$en_ff7.kernel_materia.name.8": {
+        "Target": "Врагов больше"
+      },
+      "$en_ff7.kernel_materia.name.80": {
+        "Target": "Левиафан"
+      },
+      "$en_ff7.kernel_materia.name.81": {
+        "Target": "Бахамут"
+      },
+      "$en_ff7.kernel_materia.name.82": {
+        "Target": "Кьята"
+      },
+      "$en_ff7.kernel_materia.name.83": {
+        "Target": "Александр"
+      },
+      "$en_ff7.kernel_materia.name.84": {
+        "Target": "Феникс"
+      },
+      "$en_ff7.kernel_materia.name.85": {
+        "Target": "Нео-Бахамут"
+      },
+      "$en_ff7.kernel_materia.name.86": {
+        "Target": "Гадес"
+      },
+      "$en_ff7.kernel_materia.name.87": {
+        "Target": "Тифон"
+      },
+      "$en_ff7.kernel_materia.name.88": {
+        "Target": "Бахамут НОЛЬ"
+      },
+      "$en_ff7.kernel_materia.name.89": {
+        "Target": "Рыцари Круга"
+      },
+      "$en_ff7.kernel_materia.name.9": {
+        "Target": "Приманка Чокобо"
+      },
+      "$en_ff7.kernel_materia.name.90": {
+        "Target": "Мастер Призыв"
+      },
+      "$en_ff7.kernel_summon.0": {
+        "Target": "Смертельный удар!!"
+      },
+      "$en_ff7.kernel_summon.1": {
+        "Target": "Алмазная пыль"
+      },
+      "$en_ff7.kernel_summon.10": {
+        "Target": "Пламя Феникса"
+      },
+      "$en_ff7.kernel_summon.11": {
+        "Target": "Гига вспышка"
+      },
+      "$en_ff7.kernel_summon.12": {
+        "Target": "Зловещий котёл"
+      },
+      "$en_ff7.kernel_summon.13": {
+        "Target": "Расщепление"
+      },
+      "$en_ff7.kernel_summon.14": {
+        "Target": "Тера вспышка"
+      },
+      "$en_ff7.kernel_summon.15": {
+        "Target": "Конечная цель"
+      },
+      "$en_ff7.kernel_summon.2": {
+        "Target": "Адский огонь"
+      },
+      "$en_ff7.kernel_summon.3": {
+        "Target": "Карающий гром"
+      },
+      "$en_ff7.kernel_summon.4": {
+        "Target": "Гнев земли"
+      },
+      "$en_ff7.kernel_summon.5": {
+        "Target": "Стальной Меч"
+      },
+      "$en_ff7.kernel_summon.6": {
+        "Target": "Цунами"
+      },
+      "$en_ff7.kernel_summon.7": {
+        "Target": "Мега вспышка"
+      },
+      "$en_ff7.kernel_summon.8": {
+        "Target": "Четыре стихии"
+      },
+      "$en_ff7.kernel_summon.9": {
+        "Target": "Суд"
+      },
+      "$en_ff7.kernel_weapon.description.0": {
+        "Target": "Начальная экипировка"
+      },
+      "$en_ff7.kernel_weapon.description.100": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.11": {
+        "Target": "Меч используется, когда союзник пал"
+      },
+      "$en_ff7.kernel_weapon.description.114": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.115": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.116": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.117": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.118": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.119": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.120": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.121": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.122": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.123": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.124": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.125": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.126": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.28": {
+        "Target": "Становится мощнее при статусе [При смерти]"
+      },
+      "$en_ff7.kernel_weapon.description.29": {
+        "Target": "Становится мощнее при изменении состояния"
+      },
+      "$en_ff7.kernel_weapon.description.32": {
+        "Target": "Начальная экипировка. Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.33": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.36": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.38": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.39": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.40": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.42": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.44": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.46": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.47": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.57": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.58": {
+        "Target": "Память об отце"
+      },
+      "$en_ff7.kernel_weapon.description.72": {
+        "Target": "Повышает Силу, когда нужно защитить ближних"
+      },
+      "$en_ff7.kernel_weapon.description.87": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.88": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.89": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.90": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.91": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.92": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.93": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.94": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.95": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.96": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.97": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.98": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.description.99": {
+        "Target": "Дальнобойное"
+      },
+      "$en_ff7.kernel_weapon.name.0": {
+        "Target": "Огромный меч "
+      },
+      "$en_ff7.kernel_weapon.name.1": {
+        "Target": "Мифрил. сабля"
+      },
+      "$en_ff7.kernel_weapon.name.10": {
+        "Target": "Бита с гвоздями"
+      },
+      "$en_ff7.kernel_weapon.name.100": {
+        "Target": "Покоритель"
+      },
+      "$en_ff7.kernel_weapon.name.101": {
+        "Target": "Желт. Мегафон"
+      },
+      "$en_ff7.kernel_weapon.name.102": {
+        "Target": "Зелен. Мегафон"
+      },
+      "$en_ff7.kernel_weapon.name.103": {
+        "Target": "Голуб. Мегафон"
+      },
+      "$en_ff7.kernel_weapon.name.104": {
+        "Target": "Красн. Мегафон"
+      },
+      "$en_ff7.kernel_weapon.name.105": {
+        "Target": "Крист.Мегафон"
+      },
+      "$en_ff7.kernel_weapon.name.106": {
+        "Target": "Белый Мегафон"
+      },
+      "$en_ff7.kernel_weapon.name.107": {
+        "Target": "Чёрный Мегафон"
+      },
+      "$en_ff7.kernel_weapon.name.108": {
+        "Target": "Серый Мегафон"
+      },
+      "$en_ff7.kernel_weapon.name.109": {
+        "Target": "Раковина"
+      },
+      "$en_ff7.kernel_weapon.name.11": {
+        "Target": "Ешиюки"
+      },
+      "$en_ff7.kernel_weapon.name.110": {
+        "Target": "Золот. Мегафон"
+      },
+      "$en_ff7.kernel_weapon.name.111": {
+        "Target": "Боевая труба"
+      },
+      "$en_ff7.kernel_weapon.name.112": {
+        "Target": "Мегафон звёзд"
+      },
+      "$en_ff7.kernel_weapon.name.113": {
+        "Target": "Крик жизни"
+      },
+      "$en_ff7.kernel_weapon.name.114": {
+        "Target": "Скорострел"
+      },
+      "$en_ff7.kernel_weapon.name.115": {
+        "Target": "Дробовик"
+      },
+      "$en_ff7.kernel_weapon.name.116": {
+        "Target": "Обрез"
+      },
+      "$en_ff7.kernel_weapon.name.117": {
+        "Target": "Аркан"
+      },
+      "$en_ff7.kernel_weapon.name.118": {
+        "Target": "Винчестер"
+      },
+      "$en_ff7.kernel_weapon.name.119": {
+        "Target": "Миротворец"
+      },
+      "$en_ff7.kernel_weapon.name.12": {
+        "Target": "Апокалипсис"
+      },
+      "$en_ff7.kernel_weapon.name.120": {
+        "Target": "Бантлайн"
+      },
+      "$en_ff7.kernel_weapon.name.121": {
+        "Target": "Карабин Р"
+      },
+      "$en_ff7.kernel_weapon.name.122": {
+        "Target": "Серебрострел"
+      },
+      "$en_ff7.kernel_weapon.name.123": {
+        "Target": "Снайпер CP"
+      },
+      "$en_ff7.kernel_weapon.name.124": {
+        "Target": "Супер выстрел"
+      },
+      "$en_ff7.kernel_weapon.name.125": {
+        "Target": "Чужак"
+      },
+      "$en_ff7.kernel_weapon.name.126": {
+        "Target": "Смертная казнь"
+      },
+      "$en_ff7.kernel_weapon.name.127": {
+        "Target": "МасамунМасамунМасамунМасамунэ"
+      },
+      "$en_ff7.kernel_weapon.name.13": {
+        "Target": "Небесное облако"
+      },
+      "$en_ff7.kernel_weapon.name.14": {
+        "Target": "Рагнарок"
+      },
+      "$en_ff7.kernel_weapon.name.15": {
+        "Target": "Высшее Оружие"
+      },
+      "$en_ff7.kernel_weapon.name.16": {
+        "Target": "Кожан.перчатки"
+      },
+      "$en_ff7.kernel_weapon.name.17": {
+        "Target": "Стальной кулак"
+      },
+      "$en_ff7.kernel_weapon.name.18": {
+        "Target": "Мифрил. коготь"
+      },
+      "$en_ff7.kernel_weapon.name.19": {
+        "Target": "Великий кулак"
+      },
+      "$en_ff7.kernel_weapon.name.2": {
+        "Target": "Прочное остриё"
+      },
+      "$en_ff7.kernel_weapon.name.20": {
+        "Target": "Тигровый коготь"
+      },
+      "$en_ff7.kernel_weapon.name.21": {
+        "Target": "Алмазный кулак"
+      },
+      "$en_ff7.kernel_weapon.name.22": {
+        "Target": "Коготь дракона"
+      },
+      "$en_ff7.kernel_weapon.name.23": {
+        "Target": "Крист.перчатки"
+      },
+      "$en_ff7.kernel_weapon.name.24": {
+        "Target": "Электропривод"
+      },
+      "$en_ff7.kernel_weapon.name.25": {
+        "Target": "Платин. кулак"
+      },
+      "$en_ff7.kernel_weapon.name.26": {
+        "Target": "Кулак Цезаря"
+      },
+      "$en_ff7.kernel_weapon.name.27": {
+        "Target": "Рабоч.перчатки"
+      },
+      "$en_ff7.kernel_weapon.name.28": {
+        "Target": "Сила души"
+      },
+      "$en_ff7.kernel_weapon.name.29": {
+        "Target": "Лучший кулак"
+      },
+      "$en_ff7.kernel_weapon.name.3": {
+        "Target": "Остриё бабочки"
+      },
+      "$en_ff7.kernel_weapon.name.30": {
+        "Target": "Рука Бога"
+      },
+      "$en_ff7.kernel_weapon.name.31": {
+        "Target": "Награда сердца"
+      },
+      "$en_ff7.kernel_weapon.name.32": {
+        "Target": "Гатлинг"
+      },
+      "$en_ff7.kernel_weapon.name.33": {
+        "Target": "Штурмовик"
+      },
+      "$en_ff7.kernel_weapon.name.34": {
+        "Target": "Пушечное ядро"
+      },
+      "$en_ff7.kernel_weapon.name.35": {
+        "Target": "Цепкая клешня"
+      },
+      "$en_ff7.kernel_weapon.name.36": {
+        "Target": "Вулкан"
+      },
+      "$en_ff7.kernel_weapon.name.37": {
+        "Target": "Бензопила"
+      },
+      "$en_ff7.kernel_weapon.name.38": {
+        "Target": "Микро Лазер"
+      },
+      "$en_ff7.kernel_weapon.name.39": {
+        "Target": "А-М пушка"
+      },
+      "$en_ff7.kernel_weapon.name.4": {
+        "Target": "Улучшенный меч"
+      },
+      "$en_ff7.kernel_weapon.name.40": {
+        "Target": "Двустволка"
+      },
+      "$en_ff7.kernel_weapon.name.41": {
+        "Target": "Рука-бур"
+      },
+      "$en_ff7.kernel_weapon.name.42": {
+        "Target": "Гранатомёт"
+      },
+      "$en_ff7.kernel_weapon.name.43": {
+        "Target": "Ракетный удар"
+      },
+      "$en_ff7.kernel_weapon.name.44": {
+        "Target": "Ракетница"
+      },
+      "$en_ff7.kernel_weapon.name.45": {
+        "Target": "Гарпун"
+      },
+      "$en_ff7.kernel_weapon.name.46": {
+        "Target": "Мега Луч"
+      },
+      "$en_ff7.kernel_weapon.name.47": {
+        "Target": "Луч расплаты"
+      },
+      "$en_ff7.kernel_weapon.name.48": {
+        "Target": "Мифрил.заколка"
+      },
+      "$en_ff7.kernel_weapon.name.49": {
+        "Target": "Алмазн.шпилька"
+      },
+      "$en_ff7.kernel_weapon.name.5": {
+        "Target": "Органикс"
+      },
+      "$en_ff7.kernel_weapon.name.50": {
+        "Target": "Серебр.заколка"
+      },
+      "$en_ff7.kernel_weapon.name.51": {
+        "Target": "Золотая заколка"
+      },
+      "$en_ff7.kernel_weapon.name.52": {
+        "Target": "Прочн.заколка"
+      },
+      "$en_ff7.kernel_weapon.name.53": {
+        "Target": "Крист.гребень"
+      },
+      "$en_ff7.kernel_weapon.name.54": {
+        "Target": "Гребень магии"
+      },
+      "$en_ff7.kernel_weapon.name.55": {
+        "Target": "Заколка плюс"
+      },
+      "$en_ff7.kernel_weapon.name.56": {
+        "Target": "Сотая скоба"
+      },
+      "$en_ff7.kernel_weapon.name.57": {
+        "Target": "Шпилька"
+      },
+      "$en_ff7.kernel_weapon.name.58": {
+        "Target": "Гребень ангела"
+      },
+      "$en_ff7.kernel_weapon.name.59": {
+        "Target": "Рог чудища"
+      },
+      "$en_ff7.kernel_weapon.name.6": {
+        "Target": "Кристал.меч"
+      },
+      "$en_ff7.kernel_weapon.name.60": {
+        "Target": "Боевая заколка"
+      },
+      "$en_ff7.kernel_weapon.name.61": {
+        "Target": "Предел луны"
+      },
+      "$en_ff7.kernel_weapon.name.62": {
+        "Target": "Трость охраны"
+      },
+      "$en_ff7.kernel_weapon.name.63": {
+        "Target": "Мифрил. жезл"
+      },
+      "$en_ff7.kernel_weapon.name.64": {
+        "Target": "Стальной посох"
+      },
+      "$en_ff7.kernel_weapon.name.65": {
+        "Target": "Посох шока"
+      },
+      "$en_ff7.kernel_weapon.name.66": {
+        "Target": "Посох призмы"
+      },
+      "$en_ff7.kernel_weapon.name.67": {
+        "Target": "Посох Авроры"
+      },
+      "$en_ff7.kernel_weapon.name.68": {
+        "Target": "Посох мага"
+      },
+      "$en_ff7.kernel_weapon.name.69": {
+        "Target": "Посох мудрости"
+      },
+      "$en_ff7.kernel_weapon.name.7": {
+        "Target": "Вор силы"
+      },
+      "$en_ff7.kernel_weapon.name.70": {
+        "Target": "Сказка"
+      },
+      "$en_ff7.kernel_weapon.name.71": {
+        "Target": "Зонт"
+      },
+      "$en_ff7.kernel_weapon.name.72": {
+        "Target": "Хранитель"
+      },
+      "$en_ff7.kernel_weapon.name.73": {
+        "Target": "Копьё"
+      },
+      "$en_ff7.kernel_weapon.name.74": {
+        "Target": "Ударное копьё"
+      },
+      "$en_ff7.kernel_weapon.name.75": {
+        "Target": "Трезубец"
+      },
+      "$en_ff7.kernel_weapon.name.76": {
+        "Target": "Лесоруб"
+      },
+      "$en_ff7.kernel_weapon.name.77": {
+        "Target": "Протазан"
+      },
+      "$en_ff7.kernel_weapon.name.78": {
+        "Target": "Алебарда змеи"
+      },
+      "$en_ff7.kernel_weapon.name.79": {
+        "Target": "Дротик"
+      },
+      "$en_ff7.kernel_weapon.name.8": {
+        "Target": "Рунный клинок"
+      },
+      "$en_ff7.kernel_weapon.name.80": {
+        "Target": "Копьё роста"
+      },
+      "$en_ff7.kernel_weapon.name.81": {
+        "Target": "Швабра"
+      },
+      "$en_ff7.kernel_weapon.name.82": {
+        "Target": "Копьё Драгуна"
+      },
+      "$en_ff7.kernel_weapon.name.83": {
+        "Target": "Ятаган"
+      },
+      "$en_ff7.kernel_weapon.name.84": {
+        "Target": "Живодёр"
+      },
+      "$en_ff7.kernel_weapon.name.85": {
+        "Target": "Копьё духа"
+      },
+      "$en_ff7.kernel_weapon.name.86": {
+        "Target": "Весть Венеры"
+      },
+      "$en_ff7.kernel_weapon.name.87": {
+        "Target": "Сюрикен"
+      },
+      "$en_ff7.kernel_weapon.name.88": {
+        "Target": "Бумеранг"
+      },
+      "$en_ff7.kernel_weapon.name.89": {
+        "Target": "Вертушка"
+      },
+      "$en_ff7.kernel_weapon.name.9": {
+        "Target": "Мурасаме"
+      },
+      "$en_ff7.kernel_weapon.name.90": {
+        "Target": "Острое крыло"
+      },
+      "$en_ff7.kernel_weapon.name.91": {
+        "Target": "Соколиный глаз"
+      },
+      "$en_ff7.kernel_weapon.name.92": {
+        "Target": "Кристал. крест"
+      },
+      "$en_ff7.kernel_weapon.name.93": {
+        "Target": "Удар ветра"
+      },
+      "$en_ff7.kernel_weapon.name.94": {
+        "Target": "Двойная гадюка"
+      },
+      "$en_ff7.kernel_weapon.name.95": {
+        "Target": "Витой сюрикен"
+      },
+      "$en_ff7.kernel_weapon.name.96": {
+        "Target": "Супер мяч"
+      },
+      "$en_ff7.kernel_weapon.name.97": {
+        "Target": "Сюрикен магии"
+      },
+      "$en_ff7.kernel_weapon.name.98": {
+        "Target": "Восход солнца"
+      },
+      "$en_ff7.kernel_weapon.name.99": {
+        "Target": "Оригами"
+      }
+    }
+  }
+}

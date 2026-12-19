@@ -10,6 +10,8 @@ Meltdown uses the same two-file status definition as the bundled mod and require
 
 [FFRTT Russian 3.20.7](mods/russian-ffrtt) is available through Language with English game resources on Classic and Remastered. It requires Memoria FFVIII 0.9.34 or later. Its adapted opening video and camera install as a required companion package.
 
+[FINAL FANTASY VII · FFRTT 1.3.6](mods/ff7-russian-ffrtt/NOTICE.md) adds Russian text to the English FFVII PC resources. Install it from the ordinary Mod Catalog, then select **Language → FINAL FANTASY VII**. The FFVIII language and font settings remain independent. The translation is for noncommercial use.
+
 ## Modding reference
 
 - [Package setup and testing](docs/modding.md)

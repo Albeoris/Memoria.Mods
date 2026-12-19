@@ -1,0 +1,1680 @@
+{
+  "FF7": {
+    "ff7.exe": {
+      "$en_ff7.exe_alphabet.0": {
+        "Target": "АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯабвгдежзийклмнопрстуфхцчшщыьэюя0123456789"
+      },
+      "$en_ff7.exe_arena.choice.0": {
+        "Target": "Конечно!       Нет!!!"
+      },
+      "$en_ff7.exe_arena.handicap.0": {
+        "Target": "Ну, поехали!"
+      },
+      "$en_ff7.exe_arena.handicap.1": {
+        "Target": "Магическая материя сломана."
+      },
+      "$en_ff7.exe_arena.handicap.10": {
+        "Target": "Оружие сломано."
+      },
+      "$en_ff7.exe_arena.handicap.11": {
+        "Target": "1/2 скорости."
+      },
+      "$en_ff7.exe_arena.handicap.12": {
+        "Target": "1/2 точности."
+      },
+      "$en_ff7.exe_arena.handicap.13": {
+        "Target": "Минимум"
+      },
+      "$en_ff7.exe_arena.handicap.14": {
+        "Target": "Яд"
+      },
+      "$en_ff7.exe_arena.handicap.15": {
+        "Target": "Жаба"
+      },
+      "$en_ff7.exe_arena.handicap.16": {
+        "Target": "30x урон."
+      },
+      "$en_ff7.exe_arena.handicap.17": {
+        "Target": "Минус 5 уровней."
+      },
+      "$en_ff7.exe_arena.handicap.18": {
+        "Target": "Минус 10 уровней."
+      },
+      "$en_ff7.exe_arena.handicap.19": {
+        "Target": "1/2 ХП."
+      },
+      "$en_ff7.exe_arena.handicap.2": {
+        "Target": "Материя призыва сломана."
+      },
+      "$en_ff7.exe_arena.handicap.20": {
+        "Target": "1/2 МП."
+      },
+      "$en_ff7.exe_arena.handicap.21": {
+        "Target": "1/2 ХПмМП."
+      },
+      "$en_ff7.exe_arena.handicap.22": {
+        "Target": "Ноль МП."
+      },
+      "$en_ff7.exe_arena.handicap.23": {
+        "Target": "Дааа! Никаких преград!"
+      },
+      "$en_ff7.exe_arena.handicap.24": {
+        "Target": "ХП восстановлены."
+      },
+      "$en_ff7.exe_arena.handicap.3": {
+        "Target": "Материя поддержки сломана."
+      },
+      "$en_ff7.exe_arena.handicap.4": {
+        "Target": "Независимая Материя сломана."
+      },
+      "$en_ff7.exe_arena.handicap.5": {
+        "Target": "Командная Материя сломана"
+      },
+      "$en_ff7.exe_arena.handicap.6": {
+        "Target": "Вся Материя сломана."
+      },
+      "$en_ff7.exe_arena.handicap.7": {
+        "Target": "Аксессуар сломан."
+      },
+      "$en_ff7.exe_arena.handicap.8": {
+        "Target": "Команда “Вещи” запечатана"
+      },
+      "$en_ff7.exe_arena.handicap.9": {
+        "Target": "Броня сломана."
+      },
+      "$en_ff7.exe_arena.next.0": {
+        "Target": "Продолжим?"
+      },
+      "$en_ff7.exe_arena.party.0": {
+        "Target": "Волнуешься за друзей?"
+      },
+      "$en_ff7.exe_arena.party.1": {
+        "Target": "Да, немного"
+      },
+      "$en_ff7.exe_arena.party.2": {
+        "Target": "Неа"
+      },
+      "$en_ff7.exe_arena.points.0": {
+        "Target": "Текущие Очки Арены"
+      },
+      "$en_ff7.exe_arena.points.1": {
+        "Target": "Рулетка!"
+      },
+      "$en_ff7.exe_arena.points.2": {
+        "Target": "СУПЕР!!"
+      },
+      "$en_ff7.exe_battleStatus.10": {
+        "Target": "Стоп"
+      },
+      "$en_ff7.exe_battleStatus.14": {
+        "Target": "Камень"
+      },
+      "$en_ff7.exe_battleStatus.15": {
+        "Target": "Реген"
+      },
+      "$en_ff7.exe_battleStatus.18": {
+        "Target": "Зеркало"
+      },
+      "$en_ff7.exe_battleStatus.2": {
+        "Target": "Сон"
+      },
+      "$en_ff7.exe_battleStatus.20": {
+        "Target": "Щит"
+      },
+      "$en_ff7.exe_battleStatus.23": {
+        "Target": "Берсерк"
+      },
+      "$en_ff7.exe_battleStatus.24": {
+        "Target": "Бесподобн"
+      },
+      "$en_ff7.exe_battleStatus.25": {
+        "Target": "Паралич"
+      },
+      "$en_ff7.exe_battleStatus.26": {
+        "Target": "Тьма"
+      },
+      "$en_ff7.exe_battleStatus.3": {
+        "Target": "Яд"
+      },
+      "$en_ff7.exe_battleStatus.4": {
+        "Target": "Уныние"
+      },
+      "$en_ff7.exe_battleStatus.5": {
+        "Target": "Ярость"
+      },
+      "$en_ff7.exe_battleStatus.6": {
+        "Target": "Конфуз"
+      },
+      "$en_ff7.exe_battleStatus.7": {
+        "Target": "Тишина"
+      },
+      "$en_ff7.exe_battleStatus.8": {
+        "Target": "Спешка"
+      },
+      "$en_ff7.exe_battleStatus.9": {
+        "Target": "Вялость"
+      },
+      "$en_ff7.exe_chocobo.prize.0": {
+        "Target": "Туфли рывка"
+      },
+      "$en_ff7.exe_chocobo.prize.1": {
+        "Target": "Контратака"
+      },
+      "$en_ff7.exe_chocobo.prize.10": {
+        "Target": "Зелье"
+      },
+      "$en_ff7.exe_chocobo.prize.11": {
+        "Target": "Перо Феникса"
+      },
+      "$en_ff7.exe_chocobo.prize.12": {
+        "Target": "Стимулятор"
+      },
+      "$en_ff7.exe_chocobo.prize.13": {
+        "Target": "Транквилизатор"
+      },
+      "$en_ff7.exe_chocobo.prize.14": {
+        "Target": "Кошачий звонок"
+      },
+      "$en_ff7.exe_chocobo.prize.15": {
+        "Target": "Меньше врагов"
+      },
+      "$en_ff7.exe_chocobo.prize.16": {
+        "Target": "Скрытая атака"
+      },
+      "$en_ff7.exe_chocobo.prize.17": {
+        "Target": "Браслет Чокобо"
+      },
+      "$en_ff7.exe_chocobo.prize.18": {
+        "Target": "Шаровая Молния"
+      },
+      "$en_ff7.exe_chocobo.prize.19": {
+        "Target": "Вуаль огня"
+      },
+      "$en_ff7.exe_chocobo.prize.2": {
+        "Target": "Контр Магия"
+      },
+      "$en_ff7.exe_chocobo.prize.20": {
+        "Target": "Мегаэликсир"
+      },
+      "$en_ff7.exe_chocobo.prize.21": {
+        "Target": "Турбо эфир"
+      },
+      "$en_ff7.exe_chocobo.prize.22": {
+        "Target": "Среднее зелье"
+      },
+      "$en_ff7.exe_chocobo.prize.23": {
+        "Target": "Кристалл льда"
+      },
+      "$en_ff7.exe_chocobo.prize.3": {
+        "Target": "Драгоценные часы"
+      },
+      "$en_ff7.exe_chocobo.prize.4": {
+        "Target": "Эфир"
+      },
+      "$en_ff7.exe_chocobo.prize.5": {
+        "Target": "Напиток героя"
+      },
+      "$en_ff7.exe_chocobo.prize.6": {
+        "Target": "Перо молнии"
+      },
+      "$en_ff7.exe_chocobo.prize.7": {
+        "Target": "Эликсир"
+      },
+      "$en_ff7.exe_chocobo.prize.8": {
+        "Target": "Клык огня"
+      },
+      "$en_ff7.exe_chocobo.prize.9": {
+        "Target": "Ледяной ветер"
+      },
+      "$en_ff7.exe_chocobo.racer.0": {
+        "Target": "СЭМ"
+      },
+      "$en_ff7.exe_chocobo.racer.1": {
+        "Target": "ЭЛЕН"
+      },
+      "$en_ff7.exe_chocobo.racer.10": {
+        "Target": "ДЖОЭЛЬ"
+      },
+      "$en_ff7.exe_chocobo.racer.11": {
+        "Target": "ГРЕЙ"
+      },
+      "$en_ff7.exe_chocobo.racer.12": {
+        "Target": "ЭДВАРД"
+      },
+      "$en_ff7.exe_chocobo.racer.13": {
+        "Target": "ДЖЕЙМС"
+      },
+      "$en_ff7.exe_chocobo.racer.14": {
+        "Target": "ХАРВИ"
+      },
+      "$en_ff7.exe_chocobo.racer.15": {
+        "Target": "ДЭН"
+      },
+      "$en_ff7.exe_chocobo.racer.16": {
+        "Target": "РУДИ"
+      },
+      "$en_ff7.exe_chocobo.racer.17": {
+        "Target": "ГРЭХЕМ"
+      },
+      "$en_ff7.exe_chocobo.racer.18": {
+        "Target": "ФОКС"
+      },
+      "$en_ff7.exe_chocobo.racer.19": {
+        "Target": "КЛАЙВ"
+      },
+      "$en_ff7.exe_chocobo.racer.2": {
+        "Target": "БРЮС"
+      },
+      "$en_ff7.exe_chocobo.racer.20": {
+        "Target": "ШОН"
+      },
+      "$en_ff7.exe_chocobo.racer.21": {
+        "Target": "ЯНГ"
+      },
+      "$en_ff7.exe_chocobo.racer.22": {
+        "Target": "РОБИН"
+      },
+      "$en_ff7.exe_chocobo.racer.23": {
+        "Target": "ДАРИО"
+      },
+      "$en_ff7.exe_chocobo.racer.24": {
+        "Target": "КАРЛ"
+      },
+      "$en_ff7.exe_chocobo.racer.25": {
+        "Target": "КЕЛЛИ"
+      },
+      "$en_ff7.exe_chocobo.racer.26": {
+        "Target": "САРА"
+      },
+      "$en_ff7.exe_chocobo.racer.27": {
+        "Target": "МАРИЯ"
+      },
+      "$en_ff7.exe_chocobo.racer.28": {
+        "Target": "СЭММИ"
+      },
+      "$en_ff7.exe_chocobo.racer.29": {
+        "Target": "ЛИА"
+      },
+      "$en_ff7.exe_chocobo.racer.3": {
+        "Target": "ТОМ"
+      },
+      "$en_ff7.exe_chocobo.racer.30": {
+        "Target": "НАЙТ"
+      },
+      "$en_ff7.exe_chocobo.racer.31": {
+        "Target": "ПАУЛА"
+      },
+      "$en_ff7.exe_chocobo.racer.32": {
+        "Target": "ПАУ"
+      },
+      "$en_ff7.exe_chocobo.racer.33": {
+        "Target": "ЛЕ"
+      },
+      "$en_ff7.exe_chocobo.racer.34": {
+        "Target": "ПИТЕР"
+      },
+      "$en_ff7.exe_chocobo.racer.35": {
+        "Target": "ЭЙМИ"
+      },
+      "$en_ff7.exe_chocobo.racer.36": {
+        "Target": "ТЕРРИ"
+      },
+      "$en_ff7.exe_chocobo.racer.37": {
+        "Target": "ЭНДИ"
+      },
+      "$en_ff7.exe_chocobo.racer.38": {
+        "Target": "НЭНСИ"
+      },
+      "$en_ff7.exe_chocobo.racer.39": {
+        "Target": "ТИМ"
+      },
+      "$en_ff7.exe_chocobo.racer.4": {
+        "Target": "ДЖОН"
+      },
+      "$en_ff7.exe_chocobo.racer.40": {
+        "Target": "РОБЕРТ"
+      },
+      "$en_ff7.exe_chocobo.racer.41": {
+        "Target": "ТОМСОН"
+      },
+      "$en_ff7.exe_chocobo.racer.42": {
+        "Target": "ДЖОРДЖ"
+      },
+      "$en_ff7.exe_chocobo.racer.43": {
+        "Target": "ДЖЕННИ"
+      },
+      "$en_ff7.exe_chocobo.racer.44": {
+        "Target": "РИКА"
+      },
+      "$en_ff7.exe_chocobo.racer.45": {
+        "Target": "ДЖУЛИЯ"
+      },
+      "$en_ff7.exe_chocobo.racer.5": {
+        "Target": "ГЭРИ"
+      },
+      "$en_ff7.exe_chocobo.racer.6": {
+        "Target": "МАЙК"
+      },
+      "$en_ff7.exe_chocobo.racer.7": {
+        "Target": "СЭНДИ"
+      },
+      "$en_ff7.exe_chocobo.racer.8": {
+        "Target": "ДЖУД"
+      },
+      "$en_ff7.exe_chocobo.racer.9": {
+        "Target": "ЛИ"
+      },
+      "$en_ff7.exe_coin.after.0": {
+        "Target": "После"
+      },
+      "$en_ff7.exe_coin.balance.0": {
+        "Target": "Гил в руках"
+      },
+      "$en_ff7.exe_coin.gil.0": {
+        "Target": "Гил"
+      },
+      "$en_ff7.exe_coin.prompt.0": {
+        "Target": "Ваша ставка?"
+      },
+      "$en_ff7.exe_config.0": {
+        "Target": "Цвет окна"
+      },
+      "$en_ff7.exe_config.1": {
+        "Target": "Звук"
+      },
+      "$en_ff7.exe_config.10": {
+        "Target": "Отмена"
+      },
+      "$en_ff7.exe_config.11": {
+        "Target": "Меню"
+      },
+      "$en_ff7.exe_config.13": {
+        "Target": "Пауза"
+      },
+      "$en_ff7.exe_config.18": {
+        "Target": "Стандарт"
+      },
+      "$en_ff7.exe_config.19": {
+        "Target": "Настроить"
+      },
+      "$en_ff7.exe_config.2": {
+        "Target": "Контроллер"
+      },
+      "$en_ff7.exe_config.20": {
+        "Target": "Стандарт"
+      },
+      "$en_ff7.exe_config.21": {
+        "Target": "Помнить"
+      },
+      "$en_ff7.exe_config.22": {
+        "Target": "Актив"
+      },
+      "$en_ff7.exe_config.23": {
+        "Target": "Рекомендован."
+      },
+      "$en_ff7.exe_config.24": {
+        "Target": "Ожид."
+      },
+      "$en_ff7.exe_config.25": {
+        "Target": "Авто"
+      },
+      "$en_ff7.exe_config.26": {
+        "Target": "Фиксированный"
+      },
+      "$en_ff7.exe_config.28": {
+        "Target": "Медл"
+      },
+      "$en_ff7.exe_config.29": {
+        "Target": "Быст"
+      },
+      "$en_ff7.exe_config.3": {
+        "Target": "Курсор"
+      },
+      "$en_ff7.exe_config.33": {
+        "Target": "Порядок магии"
+      },
+      "$en_ff7.exe_config.34": {
+        "Target": "восстан."
+      },
+      "$en_ff7.exe_config.35": {
+        "Target": "атака"
+      },
+      "$en_ff7.exe_config.36": {
+        "Target": "непрям."
+      },
+      "$en_ff7.exe_config.43": {
+        "Target": "Меню"
+      },
+      "$en_ff7.exe_config.44": {
+        "Target": "Выбор"
+      },
+      "$en_ff7.exe_config.45": {
+        "Target": "Отмена"
+      },
+      "$en_ff7.exe_config.5": {
+        "Target": "Скорость боя"
+      },
+      "$en_ff7.exe_config.50": {
+        "Target": "Пауза"
+      },
+      "$en_ff7.exe_config.6": {
+        "Target": "Сообщения в бою"
+      },
+      "$en_ff7.exe_config.7": {
+        "Target": "Сообщения вне боя"
+      },
+      "$en_ff7.exe_config.8": {
+        "Target": "Угол камеры"
+      },
+      "$en_ff7.exe_config.9": {
+        "Target": "Выбор"
+      },
+      "$en_ff7.exe_confirm.0": {
+        "Target": "Да"
+      },
+      "$en_ff7.exe_confirm.1": {
+        "Target": "Нет"
+      },
+      "$en_ff7.exe_control.0": {
+        "Target": "Нажмите [ОТМЕНА] для окончания"
+      },
+      "$en_ff7.exe_control.1": {
+        "Target": "Нажмите [OK] чтобы настроить клавишу"
+      },
+      "$en_ff7.exe_control.10": {
+        "Target": "[ЦЕЛЬ]"
+      },
+      "$en_ff7.exe_control.11": {
+        "Target": "[ПОМОЩЬ]"
+      },
+      "$en_ff7.exe_control.12": {
+        "Target": "[СТАРТ]"
+      },
+      "$en_ff7.exe_control.13": {
+        "Target": "[ВВЕРХ]"
+      },
+      "$en_ff7.exe_control.14": {
+        "Target": "[ВНИЗ]"
+      },
+      "$en_ff7.exe_control.15": {
+        "Target": "[ВЛЕВО]"
+      },
+      "$en_ff7.exe_control.16": {
+        "Target": "[ВПРАВО]"
+      },
+      "$en_ff7.exe_control.17": {
+        "Target": "КЛАВИАТУРА"
+      },
+      "$en_ff7.exe_control.18": {
+        "Target": "ДЖОЙСТИК"
+      },
+      "$en_ff7.exe_control.2": {
+        "Target": "Теперь нажмите новую клавишу"
+      },
+      "$en_ff7.exe_control.4": {
+        "Target": "[ОТМЕНА]"
+      },
+      "$en_ff7.exe_control.5": {
+        "Target": "[МЕНЮ]"
+      },
+      "$en_ff7.exe_control.6": {
+        "Target": "[ПЕРЕКЛЮЧИТЬ]"
+      },
+      "$en_ff7.exe_control.7": {
+        "Target": "[СТРВВЕРХ]"
+      },
+      "$en_ff7.exe_control.8": {
+        "Target": "[СТРВНИЗ]"
+      },
+      "$en_ff7.exe_control.9": {
+        "Target": "[КАМЕРА]"
+      },
+      "$en_ff7.exe_element.0": {
+        "Target": "Огонь"
+      },
+      "$en_ff7.exe_element.1": {
+        "Target": "Лёд"
+      },
+      "$en_ff7.exe_element.2": {
+        "Target": "Молния"
+      },
+      "$en_ff7.exe_element.3": {
+        "Target": "Земля"
+      },
+      "$en_ff7.exe_element.4": {
+        "Target": "Яд"
+      },
+      "$en_ff7.exe_element.5": {
+        "Target": "Тяжесть"
+      },
+      "$en_ff7.exe_element.6": {
+        "Target": "Вода"
+      },
+      "$en_ff7.exe_element.7": {
+        "Target": "Ветер"
+      },
+      "$en_ff7.exe_element.8": {
+        "Target": "Святость"
+      },
+      "$en_ff7.exe_equip.0": {
+        "Target": "Орж."
+      },
+      "$en_ff7.exe_equip.1": {
+        "Target": "Брн."
+      },
+      "$en_ff7.exe_equip.10": {
+        "Target": "Атака"
+      },
+      "$en_ff7.exe_equip.11": {
+        "Target": "Атака %"
+      },
+      "$en_ff7.exe_equip.12": {
+        "Target": "Защита"
+      },
+      "$en_ff7.exe_equip.13": {
+        "Target": "Защита %"
+      },
+      "$en_ff7.exe_equip.14": {
+        "Target": "Магич. атк"
+      },
+      "$en_ff7.exe_equip.15": {
+        "Target": "Магич. защ"
+      },
+      "$en_ff7.exe_equip.16": {
+        "Target": "Магич. защ%"
+      },
+      "$en_ff7.exe_equip.17": {
+        "Target": "Слоты"
+      },
+      "$en_ff7.exe_equip.18": {
+        "Target": "Рост"
+      },
+      "$en_ff7.exe_equip.19": {
+        "Target": "Нет"
+      },
+      "$en_ff7.exe_equip.2": {
+        "Target": "Акс."
+      },
+      "$en_ff7.exe_equip.20": {
+        "Target": "Нормальный"
+      },
+      "$en_ff7.exe_equip.21": {
+        "Target": "Двойной"
+      },
+      "$en_ff7.exe_equip.22": {
+        "Target": "Тройной"
+      },
+      "$en_ff7.exe_equip.3": {
+        "Target": "Акс."
+      },
+      "$en_ff7.exe_equip.4": {
+        "Target": "Сила"
+      },
+      "$en_ff7.exe_equip.5": {
+        "Target": "Ловкость"
+      },
+      "$en_ff7.exe_equip.7": {
+        "Target": "Дух"
+      },
+      "$en_ff7.exe_equip.8": {
+        "Target": "Магия"
+      },
+      "$en_ff7.exe_equip.9": {
+        "Target": "Удача"
+      },
+      "$en_ff7.exe_input.20": {
+        "Target": "ТОМСОН"
+      },
+      "$en_ff7.exe_input.32": {
+        "Target": "3"
+      },
+      "$en_ff7.exe_input.37": {
+        "Target": "КАРЛ"
+      },
+      "$en_ff7.exe_item.0": {
+        "Target": "Использ."
+      },
+      "$en_ff7.exe_item.1": {
+        "Target": "Порядок"
+      },
+      "$en_ff7.exe_item.10": {
+        "Target": "Меньший"
+      },
+      "$en_ff7.exe_item.2": {
+        "Target": "Ключевые"
+      },
+      "$en_ff7.exe_item.3": {
+        "Target": "Свой"
+      },
+      "$en_ff7.exe_item.4": {
+        "Target": "Поле"
+      },
+      "$en_ff7.exe_item.5": {
+        "Target": "Битва"
+      },
+      "$en_ff7.exe_item.6": {
+        "Target": "Кинуть"
+      },
+      "$en_ff7.exe_item.7": {
+        "Target": "Тип"
+      },
+      "$en_ff7.exe_item.8": {
+        "Target": "Название"
+      },
+      "$en_ff7.exe_item.9": {
+        "Target": "Больший"
+      },
+      "$en_ff7.exe_limit.0": {
+        "Target": "УРОВЕНЬ 1"
+      },
+      "$en_ff7.exe_limit.1": {
+        "Target": "УРОВЕНЬ 2"
+      },
+      "$en_ff7.exe_limit.10": {
+        "Target": "Да"
+      },
+      "$en_ff7.exe_limit.11": {
+        "Target": "Нет"
+      },
+      "$en_ff7.exe_limit.12": {
+        "Target": "Лимит выбран!!"
+      },
+      "$en_ff7.exe_limit.13": {
+        "Target": "Выберите УРОВЕНЬ."
+      },
+      "$en_ff7.exe_limit.2": {
+        "Target": "УРОВЕНЬ 3"
+      },
+      "$en_ff7.exe_limit.3": {
+        "Target": "УРОВЕНЬ 4"
+      },
+      "$en_ff7.exe_limit.4": {
+        "Target": "Выбрать ПРОРЫВ."
+      },
+      "$en_ff7.exe_limit.5": {
+        "Target": "Выбрать"
+      },
+      "$en_ff7.exe_limit.6": {
+        "Target": "Проверить"
+      },
+      "$en_ff7.exe_limit.7": {
+        "Target": "Изменение УРОВНЯ ПРОРЫВА"
+      },
+      "$en_ff7.exe_limit.8": {
+        "Target": "обнулит полоску лимита."
+      },
+      "$en_ff7.exe_limit.9": {
+        "Target": "Сменить УРОВЕНЬ ПРОРЫВА?"
+      },
+      "$en_ff7.exe_magic.0": {
+        "Target": "Магия"
+      },
+      "$en_ff7.exe_magic.1": {
+        "Target": "Призыв"
+      },
+      "$en_ff7.exe_magic.10": {
+        "Target": "Добавочный удар"
+      },
+      "$en_ff7.exe_magic.11": {
+        "Target": "Турбо МП"
+      },
+      "$en_ff7.exe_magic.12": {
+        "Target": "Нет."
+      },
+      "$en_ff7.exe_magic.13": {
+        "Target": "Недостаточно МП."
+      },
+      "$en_ff7.exe_magic.2": {
+        "Target": "Навык врага"
+      },
+      "$en_ff7.exe_magic.3": {
+        "Target": "Добавлен. умение"
+      },
+      "$en_ff7.exe_magic.4": {
+        "Target": "Все"
+      },
+      "$en_ff7.exe_magic.5": {
+        "Target": "Чх-М"
+      },
+      "$en_ff7.exe_magic.6": {
+        "Target": "Поглощать МП"
+      },
+      "$en_ff7.exe_magic.7": {
+        "Target": "Поглощать ХП"
+      },
+      "$en_ff7.exe_magic.9": {
+        "Target": "Удачно украсть"
+      },
+      "$en_ff7.exe_manual.0": {
+        "Target": "Ага! Понял!"
+      },
+      "$en_ff7.exe_manual.1": {
+        "Target": "Я не уверен, но…"
+      },
+      "$en_ff7.exe_manual.10": {
+        "Target": "Я ещё не готова."
+      },
+      "$en_ff7.exe_manual.11": {
+        "Target": "Это не мне."
+      },
+      "$en_ff7.exe_manual.12": {
+        "Target": "Точно, я понял!"
+      },
+      "$en_ff7.exe_manual.13": {
+        "Target": "Не понимаю."
+      },
+      "$en_ff7.exe_manual.14": {
+        "Target": "Это мне ничем не поможет."
+      },
+      "$en_ff7.exe_manual.15": {
+        "Target": "Круто! Надо попробовать!"
+      },
+      "$en_ff7.exe_manual.16": {
+        "Target": "Не! Не понимаю!"
+      },
+      "$en_ff7.exe_manual.17": {
+        "Target": "О, я такая невежа!"
+      },
+      "$en_ff7.exe_manual.18": {
+        "Target": "Я всё менее человек…"
+      },
+      "$en_ff7.exe_manual.19": {
+        "Target": "Я ещё не готов."
+      },
+      "$en_ff7.exe_manual.2": {
+        "Target": "Не интересует."
+      },
+      "$en_ff7.exe_manual.20": {
+        "Target": "Это мне ничем не поможет."
+      },
+      "$en_ff7.exe_manual.21": {
+        "Target": "Эй, супер! Дай попробовать!"
+      },
+      "$en_ff7.exe_manual.22": {
+        "Target": "Хм. Не слишком понимаю, но…"
+      },
+      "$en_ff7.exe_manual.23": {
+        "Target": "Не мне! Дай это кому-нибудь еще!"
+      },
+      "$en_ff7.exe_manual.24": {
+        "Target": "Это меня не касается."
+      },
+      "$en_ff7.exe_manual.3": {
+        "Target": "Хех, легко!"
+      },
+      "$en_ff7.exe_manual.4": {
+        "Target": "+-ч-чёрт! Голова раскалывается!"
+      },
+      "$en_ff7.exe_manual.5": {
+        "Target": "Эт мя не касается!"
+      },
+      "$en_ff7.exe_manual.6": {
+        "Target": "Хм, так вот как."
+      },
+      "$en_ff7.exe_manual.7": {
+        "Target": "Я не очень уверена, но…"
+      },
+      "$en_ff7.exe_manual.8": {
+        "Target": "Я думаю это не мне."
+      },
+      "$en_ff7.exe_manual.9": {
+        "Target": "Это должно быть неплохо."
+      },
+      "$en_ff7.exe_materia.0": {
+        "Target": "Орж."
+      },
+      "$en_ff7.exe_materia.1": {
+        "Target": "Брн."
+      },
+      "$en_ff7.exe_materia.10": {
+        "Target": "Порядок"
+      },
+      "$en_ff7.exe_materia.11": {
+        "Target": "Обмен"
+      },
+      "$en_ff7.exe_materia.12": {
+        "Target": "Снять всё"
+      },
+      "$en_ff7.exe_materia.13": {
+        "Target": "Мусор"
+      },
+      "$en_ff7.exe_materia.15": {
+        "Target": "Ловкость"
+      },
+      "$en_ff7.exe_materia.16": {
+        "Target": "Заслон"
+      },
+      "$en_ff7.exe_materia.17": {
+        "Target": "Магия"
+      },
+      "$en_ff7.exe_materia.18": {
+        "Target": "Удача"
+      },
+      "$en_ff7.exe_materia.19": {
+        "Target": "МАСТЕР"
+      },
+      "$en_ff7.exe_materia.2": {
+        "Target": "Список умений"
+      },
+      "$en_ff7.exe_materia.20": {
+        "Target": "Сила"
+      },
+      "$en_ff7.exe_materia.21": {
+        "Target": "Живуч."
+      },
+      "$en_ff7.exe_materia.22": {
+        "Target": "Магия"
+      },
+      "$en_ff7.exe_materia.23": {
+        "Target": "Маг. защ"
+      },
+      "$en_ff7.exe_materia.24": {
+        "Target": "Ловкость"
+      },
+      "$en_ff7.exe_materia.25": {
+        "Target": "Удача"
+      },
+      "$en_ff7.exe_materia.26": {
+        "Target": "МаксХП"
+      },
+      "$en_ff7.exe_materia.27": {
+        "Target": "МаксМП"
+      },
+      "$en_ff7.exe_materia.28": {
+        "Target": "МаксХП+"
+      },
+      "$en_ff7.exe_materia.29": {
+        "Target": "МаксМП+"
+      },
+      "$en_ff7.exe_materia.3": {
+        "Target": "Эффект экипировки"
+      },
+      "$en_ff7.exe_materia.30": {
+        "Target": "ОПТ больше"
+      },
+      "$en_ff7.exe_materia.31": {
+        "Target": "Гил больше"
+      },
+      "$en_ff7.exe_materia.32": {
+        "Target": "Схваток меньше"
+      },
+      "$en_ff7.exe_materia.33": {
+        "Target": "Схваток больше"
+      },
+      "$en_ff7.exe_materia.34": {
+        "Target": "Встречи Чокобо"
+      },
+      "$en_ff7.exe_materia.35": {
+        "Target": "Преимущество"
+      },
+      "$en_ff7.exe_materia.36": {
+        "Target": "Дистанционная атака"
+      },
+      "$en_ff7.exe_materia.37": {
+        "Target": "Атаковать всех"
+      },
+      "$en_ff7.exe_materia.38": {
+        "Target": "Контратака"
+      },
+      "$en_ff7.exe_materia.4": {
+        "Target": "Пров."
+      },
+      "$en_ff7.exe_materia.5": {
+        "Target": "Порядок"
+      },
+      "$en_ff7.exe_materia.7": {
+        "Target": "ОС"
+      },
+      "$en_ff7.exe_materia.8": {
+        "Target": "До след. уровня"
+      },
+      "$en_ff7.exe_materia.9": {
+        "Target": "МАСТЕР"
+      },
+      "$en_ff7.exe_menu.0": {
+        "Target": "Вещи"
+      },
+      "$en_ff7.exe_menu.1": {
+        "Target": "Магия"
+      },
+      "$en_ff7.exe_menu.10": {
+        "Target": "Выход"
+      },
+      "$en_ff7.exe_menu.14": {
+        "Target": "Время"
+      },
+      "$en_ff7.exe_menu.15": {
+        "Target": "Гил"
+      },
+      "$en_ff7.exe_menu.16": {
+        "Target": "След. ур."
+      },
+      "$en_ff7.exe_menu.17": {
+        "Target": "Лимит"
+      },
+      "$en_ff7.exe_menu.18": {
+        "Target": "Обучение"
+      },
+      "$en_ff7.exe_menu.2": {
+        "Target": "Материя"
+      },
+      "$en_ff7.exe_menu.20": {
+        "Target": "УРОВЕНЬ +"
+      },
+      "$en_ff7.exe_menu.21": {
+        "Target": "Ярость"
+      },
+      "$en_ff7.exe_menu.22": {
+        "Target": "Уныние"
+      },
+      "$en_ff7.exe_menu.3": {
+        "Target": "Экипировка"
+      },
+      "$en_ff7.exe_menu.4": {
+        "Target": "Статус"
+      },
+      "$en_ff7.exe_menu.5": {
+        "Target": "Порядок"
+      },
+      "$en_ff7.exe_menu.6": {
+        "Target": "Лимит"
+      },
+      "$en_ff7.exe_menu.7": {
+        "Target": "Настройки"
+      },
+      "$en_ff7.exe_menu.8": {
+        "Target": "Телефон"
+      },
+      "$en_ff7.exe_menu.9": {
+        "Target": "Сохранить"
+      },
+      "$en_ff7.exe_naming.0": {
+        "Target": "Пробел"
+      },
+      "$en_ff7.exe_naming.1": {
+        "Target": "Удалить"
+      },
+      "$en_ff7.exe_naming.2": {
+        "Target": "Выбор"
+      },
+      "$en_ff7.exe_naming.3": {
+        "Target": "Вернуть"
+      },
+      "$en_ff7.exe_naming.4": {
+        "Target": "Отмена"
+      },
+      "$en_ff7.exe_party.0": {
+        "Target": "Сменить"
+      },
+      "$en_ff7.exe_party.1": {
+        "Target": "Разделите союзников на 2 группы."
+      },
+      "$en_ff7.exe_party.2": {
+        "Target": "Разделите союзников на 3 группы.   ."
+      },
+      "$en_ff7.exe_party.3": {
+        "Target": "Создайте группу из 2-х человек."
+      },
+      "$en_ff7.exe_party.4": {
+        "Target": "Создайте группу из 3-х человек."
+      },
+      "$en_ff7.exe_party.5": {
+        "Target": "Выберите кнопкой СТАРТ."
+      },
+      "$en_ff7.exe_party.save.0": {
+        "Target": "Сохран."
+      },
+      "$en_ff7.exe_party.stat.0": {
+        "Target": "Стихия"
+      },
+      "$en_ff7.exe_party.stat.1": {
+        "Target": "Эффект"
+      },
+      "$en_ff7.exe_party.stat.14": {
+        "Target": "Дух"
+      },
+      "$en_ff7.exe_party.stat.15": {
+        "Target": "Удача"
+      },
+      "$en_ff7.exe_party.stat.2": {
+        "Target": "Атака"
+      },
+      "$en_ff7.exe_party.stat.23": {
+        "Target": "Орж."
+      },
+      "$en_ff7.exe_party.stat.24": {
+        "Target": "Брн."
+      },
+      "$en_ff7.exe_party.stat.25": {
+        "Target": "Акс."
+      },
+      "$en_ff7.exe_party.stat.26": {
+        "Target": "Лимит:"
+      },
+      "$en_ff7.exe_party.stat.3": {
+        "Target": "Защита"
+      },
+      "$en_ff7.exe_party.stat.4": {
+        "Target": "1/2"
+      },
+      "$en_ff7.exe_party.stat.5": {
+        "Target": "Ноль"
+      },
+      "$en_ff7.exe_party.stat.6": {
+        "Target": "Впитать"
+      },
+      "$en_ff7.exe_pause.0": {
+        "Target": "Пауза"
+      },
+      "$en_ff7.exe_quit.0": {
+        "Target": "Вы хотите закончить"
+      },
+      "$en_ff7.exe_quit.1": {
+        "Target": "играть в Final Fantasy VII"
+      },
+      "$en_ff7.exe_quit.2": {
+        "Target": "и выйти в Windows?"
+      },
+      "$en_ff7.exe_remove.0": {
+        "Target": "Ты действительно хочешь снять это"
+      },
+      "$en_ff7.exe_remove.1": {
+        "Target": "Конечно!"
+      },
+      "$en_ff7.exe_remove.2": {
+        "Target": "Секундочку…"
+      },
+      "$en_ff7.exe_remove.3": {
+        "Target": "Сефирос“……”"
+      },
+      "$en_ff7.exe_save.0": {
+        "Target": "Загрузка"
+      },
+      "$en_ff7.exe_save.1": {
+        "Target": "Выберите файл сохранения"
+      },
+      "$en_ff7.exe_save.10": {
+        "Target": "Продолжить?"
+      },
+      "$en_ff7.exe_save.12": {
+        "Target": "Проверка файла сохранения"
+      },
+      "$en_ff7.exe_save.2": {
+        "Target": "Выберите сохранённую игру"
+      },
+      "$en_ff7.exe_save.28": {
+        "Target": "Сохранено"
+      },
+      "$en_ff7.exe_save.29": {
+        "Target": "Не могу сохранить"
+      },
+      "$en_ff7.exe_save.30": {
+        "Target": "Не могу загрузить"
+      },
+      "$en_ff7.exe_save.32": {
+        "Target": "НОВАЯ ИГРА"
+      },
+      "$en_ff7.exe_save.33": {
+        "Target": "Вы уверены?"
+      },
+      "$en_ff7.exe_save.34": {
+        "Target": "Да"
+      },
+      "$en_ff7.exe_save.35": {
+        "Target": "Нет"
+      },
+      "$en_ff7.exe_save.6": {
+        "Target": "Загрузка, подождите…"
+      },
+      "$en_ff7.exe_save.7": {
+        "Target": "Сохранение. Подождите…"
+      },
+      "$en_ff7.exe_save.8": {
+        "Target": "ПУСТО"
+      },
+      "$en_ff7.exe_save.9": {
+        "Target": "ИГРА"
+      },
+      "$en_ff7.exe_save.error.0": {
+        "Target": "Готово."
+      },
+      "$en_ff7.exe_save.error.10": {
+        "Target": "льзовано."
+      },
+      "$en_ff7.exe_save.error.11": {
+        "Target": "Не хватает места для сохранения данных."
+      },
+      "$en_ff7.exe_save.error.12": {
+        "Target": "Используйте другой файл сохранения данных,"
+      },
+      "$en_ff7.exe_save.error.13": {
+        "Target": "или перезапишите имеющийся."
+      },
+      "$en_ff7.exe_save.error.16": {
+        "Target": "Не удалось прочитать файл."
+      },
+      "$en_ff7.exe_save.error.17": {
+        "Target": "Всё ещё хотите, начать игру?"
+      },
+      "$en_ff7.exe_save.error.22": {
+        "Target": "Невозможно сохранить файл в буфер памяти!"
+      },
+      "$en_ff7.exe_save.error.23": {
+        "Target": "Неверный файл сохранения!"
+      },
+      "$en_ff7.exe_save.error.3": {
+        "Target": "Отформатирован."
+      },
+      "$en_ff7.exe_save.error.5": {
+        "Target": "Не удалось отформатировать."
+      },
+      "$en_ff7.exe_save.error.6": {
+        "Target": "Хотите отформатировать сейчас?"
+      },
+      "$en_ff7.exe_save.error.7": {
+        "Target": "Нет файла сохранений."
+      },
+      "$en_ff7.exe_save.error.8": {
+        "Target": "Нет файла данных сохраний."
+      },
+      "$en_ff7.exe_save.error.9": {
+        "Target": "Повреждено и не может быть испо"
+      },
+      "$en_ff7.exe_save.level.0": {
+        "Target": "Уровень"
+      },
+      "$en_ff7.exe_save.slot.0": {
+        "Target": "Слот 1"
+      },
+      "$en_ff7.exe_save.slot.1": {
+        "Target": "Слот 2"
+      },
+      "$en_ff7.exe_save.slot.2": {
+        "Target": "Слот 3"
+      },
+      "$en_ff7.exe_save.slot.3": {
+        "Target": "Слот 4"
+      },
+      "$en_ff7.exe_save.slot.4": {
+        "Target": "Слот 5"
+      },
+      "$en_ff7.exe_save.slot.5": {
+        "Target": "Слот 6"
+      },
+      "$en_ff7.exe_save.slot.6": {
+        "Target": "Слот 7"
+      },
+      "$en_ff7.exe_save.slot.7": {
+        "Target": "Слот 8"
+      },
+      "$en_ff7.exe_save.slot.8": {
+        "Target": "Слот 9"
+      },
+      "$en_ff7.exe_save.slot.9": {
+        "Target": "Слот10"
+      },
+      "$en_ff7.exe_shop.0": {
+        "Target": "Куп   Прд   Вых"
+      },
+      "$en_ff7.exe_shop.1": {
+        "Target": "Гил"
+      },
+      "$en_ff7.exe_shop.2": {
+        "Target": "Имеется"
+      },
+      "$en_ff7.exe_shop.3": {
+        "Target": "Экипировано"
+      },
+      "$en_ff7.exe_shop.4": {
+        "Target": "Итого"
+      },
+      "$en_ff7.exe_shop.5": {
+        "Target": "Сколько"
+      },
+      "$en_ff7.exe_shop.6": {
+        "Target": "Вещи      Материя"
+      },
+      "$en_ff7.exe_shop.7": {
+        "Target": "Гил останется"
+      },
+      "$en_ff7.exe_shop.8": {
+        "Target": "Цена за МАСТЕР"
+      },
+      "$en_ff7.exe_shop.9": {
+        "Target": "Цена за текущ.  ОС"
+      },
+      "$en_ff7.exe_shop.comparison.1": {
+        "Target": "3"
+      },
+      "$en_ff7.exe_shop.materia.0": {
+        "Target": "Список умений"
+      },
+      "$en_ff7.exe_shop.materia.1": {
+        "Target": "Эффект экипировки"
+      },
+      "$en_ff7.exe_shop.materia.10": {
+        "Target": "Снять всё"
+      },
+      "$en_ff7.exe_shop.materia.11": {
+        "Target": "Мусор"
+      },
+      "$en_ff7.exe_shop.materia.13": {
+        "Target": "Ловкость"
+      },
+      "$en_ff7.exe_shop.materia.14": {
+        "Target": "Прикрыть"
+      },
+      "$en_ff7.exe_shop.materia.15": {
+        "Target": "Магия"
+      },
+      "$en_ff7.exe_shop.materia.16": {
+        "Target": "Удача"
+      },
+      "$en_ff7.exe_shop.materia.17": {
+        "Target": "МАСТЕР"
+      },
+      "$en_ff7.exe_shop.materia.18": {
+        "Target": "Сила"
+      },
+      "$en_ff7.exe_shop.materia.19": {
+        "Target": "Живуч."
+      },
+      "$en_ff7.exe_shop.materia.20": {
+        "Target": "Магия"
+      },
+      "$en_ff7.exe_shop.materia.21": {
+        "Target": "Маг. защ"
+      },
+      "$en_ff7.exe_shop.materia.22": {
+        "Target": "Ловкость"
+      },
+      "$en_ff7.exe_shop.materia.23": {
+        "Target": "Удача"
+      },
+      "$en_ff7.exe_shop.materia.24": {
+        "Target": "МаксХП"
+      },
+      "$en_ff7.exe_shop.materia.25": {
+        "Target": "МаксМП"
+      },
+      "$en_ff7.exe_shop.materia.26": {
+        "Target": "МаксХП+"
+      },
+      "$en_ff7.exe_shop.materia.27": {
+        "Target": "МаксМП+"
+      },
+      "$en_ff7.exe_shop.materia.28": {
+        "Target": "ОПТ больше"
+      },
+      "$en_ff7.exe_shop.materia.29": {
+        "Target": "Гил больше"
+      },
+      "$en_ff7.exe_shop.materia.3": {
+        "Target": "Порядок"
+      },
+      "$en_ff7.exe_shop.materia.30": {
+        "Target": "Схваток меньше"
+      },
+      "$en_ff7.exe_shop.materia.31": {
+        "Target": "Схваток больше"
+      },
+      "$en_ff7.exe_shop.materia.32": {
+        "Target": "Встречи Чокобо"
+      },
+      "$en_ff7.exe_shop.materia.33": {
+        "Target": "Преимущество"
+      },
+      "$en_ff7.exe_shop.materia.34": {
+        "Target": "Дистанционная атака"
+      },
+      "$en_ff7.exe_shop.materia.35": {
+        "Target": "Атаковать всех"
+      },
+      "$en_ff7.exe_shop.materia.36": {
+        "Target": "Контратака"
+      },
+      "$en_ff7.exe_shop.materia.5": {
+        "Target": "ОС"
+      },
+      "$en_ff7.exe_shop.materia.6": {
+        "Target": "До след. уровня"
+      },
+      "$en_ff7.exe_shop.materia.7": {
+        "Target": "МАСТЕР"
+      },
+      "$en_ff7.exe_shop.materia.8": {
+        "Target": "Порядок"
+      },
+      "$en_ff7.exe_shop.materia.9": {
+        "Target": "Обмен"
+      },
+      "$en_ff7.exe_shop.message.0": {
+        "Target": "Добро пожаловать!"
+      },
+      "$en_ff7.exe_shop.message.1": {
+        "Target": "Что бы вы хотели купить?"
+      },
+      "$en_ff7.exe_shop.message.2": {
+        "Target": "Сколько вы хотите купить?"
+      },
+      "$en_ff7.exe_shop.message.3": {
+        "Target": "Что бы вы хотели продать?"
+      },
+      "$en_ff7.exe_shop.message.4": {
+        "Target": "Сколько вы хотите продать?"
+      },
+      "$en_ff7.exe_shop.stat.0": {
+        "Target": "Орж."
+      },
+      "$en_ff7.exe_shop.stat.1": {
+        "Target": "Брн."
+      },
+      "$en_ff7.exe_shop.stat.10": {
+        "Target": "атака"
+      },
+      "$en_ff7.exe_shop.stat.17": {
+        "Target": "Слоты"
+      },
+      "$en_ff7.exe_shop.stat.18": {
+        "Target": "Рост"
+      },
+      "$en_ff7.exe_shop.stat.19": {
+        "Target": "Нет"
+      },
+      "$en_ff7.exe_shop.stat.2": {
+        "Target": "Акс."
+      },
+      "$en_ff7.exe_shop.stat.20": {
+        "Target": "Нормальный"
+      },
+      "$en_ff7.exe_shop.stat.21": {
+        "Target": "Двойной"
+      },
+      "$en_ff7.exe_shop.stat.22": {
+        "Target": "Тройной"
+      },
+      "$en_ff7.exe_shop.stat.4": {
+        "Target": "Сила"
+      },
+      "$en_ff7.exe_shop.stat.7": {
+        "Target": "Дух"
+      },
+      "$en_ff7.exe_shop.stat.9": {
+        "Target": "Удача"
+      },
+      "$en_ff7.exe_shop.title.0": {
+        "Target": "Магазин вещей"
+      },
+      "$en_ff7.exe_shop.title.1": {
+        "Target": "Оружейный магазин"
+      },
+      "$en_ff7.exe_shop.title.2": {
+        "Target": "Магазин вещей"
+      },
+      "$en_ff7.exe_shop.title.3": {
+        "Target": "Магазин Материи"
+      },
+      "$en_ff7.exe_shop.title.4": {
+        "Target": "Универсам"
+      },
+      "$en_ff7.exe_shop.title.5": {
+        "Target": "Овощной магазин"
+      },
+      "$en_ff7.exe_shop.title.6": {
+        "Target": "Магазин аксессуаров"
+      },
+      "$en_ff7.exe_shop.title.7": {
+        "Target": "Инструменты"
+      },
+      "$en_ff7.exe_shop.title.8": {
+        "Target": "Магазин отеля"
+      },
+      "$en_ff7.exe_snowboard.best.0": {
+        "Target": "ЛУЧШ."
+      },
+      "$en_ff7.exe_snowboard.continue.0": {
+        "Target": "ПРОДОЛЖИТЬ"
+      },
+      "$en_ff7.exe_snowboard.exit.0": {
+        "Target": "ВЫХОД"
+      },
+      "$en_ff7.exe_snowboard.menu.0": {
+        "Target": "ПОВТОР"
+      },
+      "$en_ff7.exe_snowboard.menu.1": {
+        "Target": "ВЫХОД"
+      },
+      "$en_ff7.exe_snowboard.menu.2": {
+        "Target": "ОПЦИИ"
+      },
+      "$en_ff7.exe_snowboard.option.0": {
+        "Target": "ПОВТОР"
+      },
+      "$en_ff7.exe_snowboard.option.1": {
+        "Target": "ВЫХОД"
+      },
+      "$en_ff7.exe_snowboard.points.0": {
+        "Target": "/30 ОЧК."
+      },
+      "$en_ff7.exe_snowboard.points.1": {
+        "Target": "/30 ОЧК."
+      },
+      "$en_ff7.exe_snowboard.points.2": {
+        "Target": "/40 ОЧК."
+      },
+      "$en_ff7.exe_snowboard.resume.0": {
+        "Target": "ПРОДОЛЖИТЬ"
+      },
+      "$en_ff7.exe_snowboard.retry.0": {
+        "Target": "ПОВТОРИТЬ"
+      },
+      "$en_ff7.exe_snowboard.score.0": {
+        "Target": "ВРЕМЯ"
+      },
+      "$en_ff7.exe_snowboard.score.1": {
+        "Target": "ШАРИКИ"
+      },
+      "$en_ff7.exe_snowboard.score.2": {
+        "Target": "ОБЩЕЕ"
+      },
+      "$en_ff7.exe_snowboard.score.3": {
+        "Target": "ЛУЧШЕЕ"
+      },
+      "$en_ff7.exe_snowboard.technique.0": {
+        "Target": "ТЕХНИКА"
+      },
+      "$en_ff7.exe_snowboard.total.0": {
+        "Target": "/# ОЧК."
+      },
+      "$en_ff7.exe_snowboard.total.1": {
+        "Target": "/# ОЧК."
+      },
+      "$en_ff7.exe_stat.0": {
+        "Target": "Стихия"
+      },
+      "$en_ff7.exe_stat.1": {
+        "Target": "Эффект"
+      },
+      "$en_ff7.exe_stat.10": {
+        "Target": "Сила"
+      },
+      "$en_ff7.exe_stat.11": {
+        "Target": "Ловкость"
+      },
+      "$en_ff7.exe_stat.12": {
+        "Target": "Живучесть"
+      },
+      "$en_ff7.exe_stat.13": {
+        "Target": "Магия"
+      },
+      "$en_ff7.exe_stat.14": {
+        "Target": "Дух"
+      },
+      "$en_ff7.exe_stat.15": {
+        "Target": "Удача"
+      },
+      "$en_ff7.exe_stat.16": {
+        "Target": "Атака"
+      },
+      "$en_ff7.exe_stat.17": {
+        "Target": "Атака%"
+      },
+      "$en_ff7.exe_stat.18": {
+        "Target": "Защита"
+      },
+      "$en_ff7.exe_stat.19": {
+        "Target": "Защита%"
+      },
+      "$en_ff7.exe_stat.2": {
+        "Target": "Атака"
+      },
+      "$en_ff7.exe_stat.20": {
+        "Target": "Магич. атк"
+      },
+      "$en_ff7.exe_stat.21": {
+        "Target": "Магич. защ"
+      },
+      "$en_ff7.exe_stat.22": {
+        "Target": "Магич. защ%"
+      },
+      "$en_ff7.exe_stat.23": {
+        "Target": "Орж:"
+      },
+      "$en_ff7.exe_stat.24": {
+        "Target": "Брн:"
+      },
+      "$en_ff7.exe_stat.25": {
+        "Target": "Акс:"
+      },
+      "$en_ff7.exe_stat.26": {
+        "Target": "Лимит:"
+      },
+      "$en_ff7.exe_stat.3": {
+        "Target": "Защита"
+      },
+      "$en_ff7.exe_stat.4": {
+        "Target": "1/2"
+      },
+      "$en_ff7.exe_stat.5": {
+        "Target": "Ноль"
+      },
+      "$en_ff7.exe_stat.6": {
+        "Target": "Впитать"
+      },
+      "$en_ff7.exe_status.0": {
+        "Target": "Смерть"
+      },
+      "$en_ff7.exe_status.1": {
+        "Target": "При смерти"
+      },
+      "$en_ff7.exe_status.10": {
+        "Target": "Стоп"
+      },
+      "$en_ff7.exe_status.11": {
+        "Target": "Жаба"
+      },
+      "$en_ff7.exe_status.12": {
+        "Target": "Мини"
+      },
+      "$en_ff7.exe_status.13": {
+        "Target": "Окоченение"
+      },
+      "$en_ff7.exe_status.14": {
+        "Target": "Окаменение"
+      },
+      "$en_ff7.exe_status.15": {
+        "Target": "Реген"
+      },
+      "$en_ff7.exe_status.16": {
+        "Target": "Барьер"
+      },
+      "$en_ff7.exe_status.17": {
+        "Target": "МБарьер"
+      },
+      "$en_ff7.exe_status.18": {
+        "Target": "Зеркало"
+      },
+      "$en_ff7.exe_status.2": {
+        "Target": "Сон"
+      },
+      "$en_ff7.exe_status.20": {
+        "Target": "Щит"
+      },
+      "$en_ff7.exe_status.21": {
+        "Target": "Приговор"
+      },
+      "$en_ff7.exe_status.22": {
+        "Target": "Кукла"
+      },
+      "$en_ff7.exe_status.23": {
+        "Target": "Берсерк"
+      },
+      "$en_ff7.exe_status.24": {
+        "Target": "Бесподобный"
+      },
+      "$en_ff7.exe_status.25": {
+        "Target": "Паралич"
+      },
+      "$en_ff7.exe_status.26": {
+        "Target": "Тьма"
+      },
+      "$en_ff7.exe_status.3": {
+        "Target": "Отравление"
+      },
+      "$en_ff7.exe_status.4": {
+        "Target": "Уныние"
+      },
+      "$en_ff7.exe_status.5": {
+        "Target": "Ярость"
+      },
+      "$en_ff7.exe_status.6": {
+        "Target": "Конфуз"
+      },
+      "$en_ff7.exe_status.7": {
+        "Target": "Тишина"
+      },
+      "$en_ff7.exe_status.8": {
+        "Target": "Спешка"
+      },
+      "$en_ff7.exe_status.9": {
+        "Target": "Вялость"
+      },
+      "$en_ff7.exe_template.0": {
+        "Target": "Бывший СОЛДАТ"
+      },
+      "$en_ff7.exe_template.1": {
+        "Target": "Баррет"
+      },
+      "$en_ff7.exe_template.10": {
+        "Target": "Сефирос"
+      },
+      "$en_ff7.exe_template.2": {
+        "Target": "Тифа"
+      },
+      "$en_ff7.exe_template.3": {
+        "Target": "Айрис"
+      },
+      "$en_ff7.exe_template.4": {
+        "Target": "Ред"
+      },
+      "$en_ff7.exe_template.5": {
+        "Target": "Юффи"
+      },
+      "$en_ff7.exe_template.6": {
+        "Target": "Кайт Сит"
+      },
+      "$en_ff7.exe_template.7": {
+        "Target": "Винсент"
+      },
+      "$en_ff7.exe_template.8": {
+        "Target": "Сид"
+      },
+      "$en_ff7.exe_volume.0": {
+        "Target": "Громкость музыки и звука"
+      },
+      "$en_ff7.exe_volume.1": {
+        "Target": "Не поддерживается"
+      }
+    }
+  }
+}

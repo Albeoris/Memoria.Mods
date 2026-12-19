@@ -162,6 +162,16 @@ class PublicationTests(unittest.TestCase):
     def run_publication(self):
         publish(self.repository, self.host, self.resolve_minimum)
 
+    def test_ff7_translation_keeps_its_host_target_and_uses_the_ff7_catalog(self):
+        folder = self.create_mod("translation")
+        manifest = folder / "ff7" / "Localization" / "localization.manifest.json"
+        manifest.parent.mkdir(parents=True)
+        manifest.write_text("{}", encoding="utf-8")
+        _, component = build(folder, self.root / "output", read_descriptor(folder), "1.0.0", "[0.9.40,)", editions=["Classic", "Remastered"])
+        self.assertEqual("FFVII", component["category"])
+        self.assertEqual("Memoria", component["groupId"])
+        self.assertEqual("FFVIII", component["target"]["game"])
+
     def test_package_reproducibility_and_inventory(self):
         folder = self.create_mod("artwork", folder_name="Package Folder")
         descriptor = read_descriptor(folder)
