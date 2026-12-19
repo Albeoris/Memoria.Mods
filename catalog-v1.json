@@ -1,9 +1,44 @@
 {
   "schemaVersion": 1,
   "sourceId": "memoria-official",
-  "revision": 10,
-  "publishedAt": "2026-12-16T16:38:50Z",
+  "revision": 11,
+  "publishedAt": "2026-12-19T17:34:05Z",
   "components": [
+    {
+      "id": "ff7-russian-ffrtt",
+      "groupId": "Memoria",
+      "runtimePackageId": "Memoria/ff7-russian-ffrtt",
+      "settingsKey": "ff7-russian-ffrtt",
+      "name": "FINAL FANTASY VII · FFRTT",
+      "description": "Russian text by FFRTT for the English PC resources of FINAL FANTASY VII. Select it in Language → FINAL FANTASY VII. Uses your current fonts.",
+      "category": "FFVII",
+      "format": "memoria-native",
+      "delivery": "download",
+      "defaultEnabled": true,
+      "target": {
+        "game": "FFVIII",
+        "editions": [
+          "Classic",
+          "Remastered"
+        ],
+        "languages": [
+          "*"
+        ]
+      },
+      "requiresExplicitEnable": true,
+      "latest": {
+        "version": "1.3.6",
+        "engineVersionRange": "[0.9.40,)",
+        "releaseTag": "ff7-russian-ffrtt-v1.3.6",
+        "releaseNotes": "Adds the FFRTT Russian text translation for FINAL FANTASY VII with English game resources. Select it separately under Language. Existing font preferences are preserved.",
+        "artifact": {
+          "url": "https://github.com/Albeoris/Memoria.Mods/releases/download/ff7-russian-ffrtt-v1.3.6/ff7-russian-ffrtt-1.3.6.zip",
+          "size": 9992879,
+          "unpackedSize": 9991065,
+          "sha256": "6b987663eb8cf45abde9a75ca2bb564c3e676888cf26c77b195307ed77d9e68e"
+        }
+      }
+    },
     {
       "id": "memoria-angel-wing-tactics",
       "groupId": "Memoria",
