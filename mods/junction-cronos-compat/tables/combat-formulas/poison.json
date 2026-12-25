@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "rules": {
+    "enemyPoison": {
+      "chancePercent": "67",
+      "damage": "(3 + roll % 4) * target.maxHp / 100"
+    }
+  }
+}

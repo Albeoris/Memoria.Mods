@@ -6,9 +6,13 @@
     { "$ref": "#/$defs/manifest" }
   ],
   "$defs": {
-    "id": { "$ref": "official-v1.schema.json#/$defs/componentId" },
+    "id": { "$ref": "official-v1.schema.json#/$defs/componentId", "maxLength": 80 },
     "digest": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
     "path": { "type": "string", "minLength": 1, "maxLength": 240, "pattern": "^[^/]+(?:/[^/]+)*$" },
+    "libraryPath": {
+      "$ref": "#/$defs/path",
+      "pattern": "^(?!.*[. ]/)[^A-Z<>:\"\\\\|?*\\x00-\\x1f]+\\.dll$"
+    },
     "parent": {
       "type": "object",
       "required": ["format", "id", "versionRange"],
@@ -16,7 +20,7 @@
       "properties": {
         "format": { "const": "junction" },
         "id": { "type": "string", "format": "uuid" },
-        "versionRange": { "type": "string", "pattern": "^\\[[0-9]{1,19}(?:\\.[0-9]{1,9})?,[0-9]{1,19}(?:\\.[0-9]{1,9})?\\]$" }
+        "versionRange": { "type": "string", "pattern": "^\\[[0-9]{1,19}(?:\\.[0-9]{1,9})?,(?:[0-9]{1,19}(?:\\.[0-9]{1,9})?\\]|\\))$" }
       }
     },
     "protection": {
@@ -53,19 +57,47 @@
         { "required": ["directiveFingerprint"], "properties": { "directiveFingerprint": { "$ref": "#/$defs/digest" } } }
       ]
     },
-    "profileAdmission": {
+    "substitutedRequirements": {
+      "type": "array",
+      "maxItems": 64,
+      "uniqueItems": true,
+      "items": { "type": "string", "format": "uuid", "not": { "const": "00000000-0000-0000-0000-000000000000" } }
+    },
+    "sourceProfile": {
       "type": "object",
-      "required": ["parentArchiveSha256", "substitutedRequirements"],
+      "required": ["id", "hextSha256", "librarySha256", "substitutedRequirements"],
       "additionalProperties": false,
       "properties": {
-        "parentArchiveSha256": { "$ref": "#/$defs/digest" },
-        "substitutedRequirements": {
-          "type": "array",
-          "maxItems": 64,
-          "uniqueItems": true,
-          "items": { "type": "string", "format": "uuid", "not": { "const": "00000000-0000-0000-0000-000000000000" } }
-        }
+        "id": { "$ref": "#/$defs/id" },
+        "hextSha256": { "type": "array", "minItems": 1, "maxItems": 128, "uniqueItems": true, "items": { "$ref": "#/$defs/digest" } },
+        "librarySha256": {
+          "type": "object",
+          "maxProperties": 128,
+          "propertyNames": { "$ref": "#/$defs/libraryPath" },
+          "additionalProperties": { "$ref": "#/$defs/digest" }
+        },
+        "substitutedRequirements": { "$ref": "#/$defs/substitutedRequirements" }
       }
+    },
+    "profileAdmission": {
+      "type": "object",
+      "oneOf": [
+        {
+          "required": ["parentArchiveSha256", "substitutedRequirements"],
+          "additionalProperties": false,
+          "properties": {
+            "parentArchiveSha256": { "$ref": "#/$defs/digest" },
+            "substitutedRequirements": { "$ref": "#/$defs/substitutedRequirements" }
+          }
+        },
+        {
+          "required": ["sourceProfiles"],
+          "additionalProperties": false,
+          "properties": {
+            "sourceProfiles": { "type": "array", "minItems": 1, "maxItems": 16, "uniqueItems": true, "items": { "$ref": "#/$defs/sourceProfile" } }
+          }
+        }
+      ]
     },
     "metadata": {
       "type": "object",
@@ -83,7 +115,18 @@
       },
       "if": { "required": ["profileAdmission"] },
       "then": { "properties": { "requiredCapabilities": { "contains": { "const": "junction-profile-admission-v1" } } } },
-      "else": { "properties": { "requiredCapabilities": { "not": { "contains": { "const": "junction-profile-admission-v1" } } } } }
+      "else": { "properties": { "requiredCapabilities": { "not": { "contains": { "const": "junction-profile-admission-v1" } } } } },
+      "allOf": [
+        {
+          "if": { "required": ["profileAdmission"], "properties": { "profileAdmission": { "required": ["sourceProfiles"] } } },
+          "then": { "properties": { "requiredCapabilities": { "contains": { "const": "junction-source-profiles-v1" } } } },
+          "else": { "properties": { "requiredCapabilities": { "not": { "contains": { "const": "junction-source-profiles-v1" } } } } }
+        },
+        {
+          "if": { "required": ["profileAdmission"], "properties": { "profileAdmission": { "required": ["parentArchiveSha256"] } } },
+          "then": { "properties": { "parent": { "properties": { "versionRange": { "pattern": "^\\[([0-9]{1,19}(?:\\.[0-9]{1,9})?),\\1\\]$" } } } } }
+        }
+      ]
     },
     "release": {
       "$ref": "#/$defs/metadata",
@@ -152,6 +195,22 @@
       "then": { "required": ["documentSha256"] },
       "else": { "not": { "required": ["documentSha256"] } }
     },
+    "sourceAttribution": {
+      "type": "object",
+      "required": ["source", "requiresFeatures"],
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "type": "string",
+          "maxLength": 240,
+          "anyOf": [
+            { "enum": ["FFNx ff8_fps_limiter=2", "FFNx use_external_sfx=true"] },
+            { "pattern": "^LoadLibrary [^A-Z\\\\]+\\.dll$" }
+          ]
+        },
+        "requiresFeatures": { "type": "array", "minItems": 1, "maxItems": 64, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } }
+      }
+    },
     "feature": {
       "type": "object",
       "required": ["id", "name", "description", "requiresAll", "mount", "defaultEnabled"],
@@ -162,7 +221,17 @@
         "description": { "$ref": "#/$defs/translations" },
         "notice": { "$ref": "#/$defs/translations" },
         "reviewedEquivalent": { "type": "boolean" },
-        "sourceLibraries": { "type": "array", "minItems": 1, "maxItems": 64, "uniqueItems": true, "items": { "allOf": [{ "$ref": "#/$defs/path" }, { "pattern": "^[^A-Z\\\\]+\\.dll$" }] } },
+        "unusedEnemyOpcode": {
+          "type": "object",
+          "required": ["documentSha256", "opcode"],
+          "additionalProperties": false,
+          "properties": {
+            "documentSha256": { "$ref": "#/$defs/digest" },
+            "opcode": { "type": "integer", "minimum": 1, "maximum": 61 }
+          }
+        },
+        "profiles": { "type": "array", "minItems": 1, "maxItems": 16, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+        "sourceLibraries": { "type": "array", "minItems": 1, "maxItems": 64, "uniqueItems": true, "items": { "$ref": "#/$defs/libraryPath" } },
         "requiresAll": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
         "covers": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
         "requiresResources": { "type": ["array", "null"], "maxItems": 64, "items": { "$ref": "#/$defs/resource" } },
@@ -171,6 +240,17 @@
         "defaultEnabled": { "type": "boolean" }
       },
       "dependentRequired": { "reviewedEquivalent": ["notice"] },
+      "dependentSchemas": {
+        "unusedEnemyOpcode": {
+          "required": ["reviewedEquivalent"],
+          "properties": {
+            "reviewedEquivalent": { "const": true },
+            "requiresAll": { "maxItems": 0 },
+            "requiresResources": { "maxItems": 0 },
+            "sourceLibraries": false
+          }
+        }
+      },
       "if": { "required": ["notice"] },
       "then": { "properties": {
         "mount": { "maxItems": 0 }, "decode": { "maxItems": 0 }, "covers": { "maxItems": 0 }, "defaultEnabled": { "const": false }
@@ -186,14 +266,36 @@
       "properties": {
         "schemaVersion": { "const": 1 },
         "version": { "$ref": "official-v1.schema.json#/$defs/version" },
+        "sourceAttributions": { "type": "array", "minItems": 1, "maxItems": 64, "uniqueItems": true, "items": { "$ref": "#/$defs/sourceAttribution" } },
         "features": { "type": "array", "minItems": 1, "maxItems": 1024, "items": { "$ref": "#/$defs/feature" } }
       },
       "if": { "not": { "required": ["profileAdmission"] } },
       "then": { "properties": { "features": { "items": { "properties": { "requiresAll": { "minItems": 1 } } } } } },
-      "allOf": [{
-        "if": { "properties": { "features": { "contains": { "required": ["sourceLibraries"] } } } },
-        "then": { "required": ["profileAdmission"], "properties": { "requiredCapabilities": { "contains": { "const": "junction-source-libraries-v1" } } } }
-      }],
+      "allOf": [
+        {
+          "if": { "properties": { "features": { "contains": { "required": ["unusedEnemyOpcode"] } } } },
+          "then": {
+            "required": ["profileAdmission"],
+            "properties": {
+              "profileAdmission": { "required": ["sourceProfiles"] },
+              "requiredCapabilities": { "contains": { "const": "junction-unused-enemy-opcode-v1" } }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "features": { "contains": { "required": ["sourceLibraries"] } } } },
+          "then": { "required": ["profileAdmission"], "properties": { "requiredCapabilities": { "contains": { "const": "junction-source-libraries-v1" } } } }
+        },
+        {
+          "if": { "properties": { "features": { "contains": { "required": ["profiles"] } } } },
+          "then": { "required": ["profileAdmission"], "properties": { "profileAdmission": { "required": ["sourceProfiles"] } } }
+        },
+        {
+          "if": { "required": ["sourceAttributions"] },
+          "then": { "required": ["profileAdmission"], "properties": { "requiredCapabilities": { "contains": { "const": "junction-source-attribution-v1" } } } },
+          "else": { "properties": { "requiredCapabilities": { "not": { "contains": { "const": "junction-source-attribution-v1" } } } } }
+        }
+      ],
       "unevaluatedProperties": false
     }
   }

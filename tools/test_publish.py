@@ -10,7 +10,7 @@ from zipfile import ZipFile
 from zlib import compress, crc32
 
 from build import PNG_SIGNATURE, build, catalog_metadata, engine_range, file_digest, json_bytes, read_descriptor, read_release_configuration, validate_compatibility_metadata
-from publish import CATALOG_FILE, CATALOG_FILES, CATALOG_REF, COMPATIBILITY_FILE, LANGUAGE_FILE, RELEASE_MARKER, RELEASE_SUFFIX, GIT_AUTHOR, catalog_entries, git, publish
+from publish import CATALOG_FILE, CATALOG_FILES, CATALOG_REF, COMPATIBILITY_FILE, LEGACY_COMPATIBILITY_FILE, LANGUAGE_FILE, RELEASE_MARKER, RELEASE_SUFFIX, GIT_AUTHOR, catalog_entries, git, publish, read_catalogs
 
 
 def png_chunk(kind, data):
@@ -252,6 +252,7 @@ class PublicationTests(unittest.TestCase):
         ordinary = self.host.read_catalog()
         languages = self.host.read_catalog(LANGUAGE_FILE)
         first = self.host.read_catalog(COMPATIBILITY_FILE)
+        self.assertEqual(first, self.host.read_catalog(LEGACY_COMPATIBILITY_FILE))
         self.assertEqual([], ordinary["components"])
         self.assertEqual([], languages["components"])
         original = first["components"][0]
@@ -263,6 +264,7 @@ class PublicationTests(unittest.TestCase):
         self.commit()
         self.run_publication()
         second = self.host.read_catalog(COMPATIBILITY_FILE)
+        self.assertEqual(second, self.host.read_catalog(LEGACY_COMPATIBILITY_FILE))
         self.assertEqual(first["revision"] + 1, second["revision"])
         self.assertEqual(original, second["components"][0])
         self.assertEqual("1.0.1", second["components"][1]["latest"]["version"])
@@ -294,6 +296,7 @@ class PublicationTests(unittest.TestCase):
             ("profileAdmission", {**admission, "substitutedRequirements": [source["parent"]["id"]]}, "Invalid compatibility profile substitute requirements"),
             ("target", {**source["target"], "editions": ["Classic", "Remastered"]}, "exact Classic English parent version"),
             ("parent", {**source["parent"], "versionRange": "[2.13,2.130]"}, "exact Classic English parent version"),
+            ("parent", {**source["parent"], "versionRange": "[2.13,)"}, "exact Classic English parent version"),
             ("parent", {**source["parent"], "id": "bad"}, "Invalid compatibility parent ID"),
             ("executableSha256", "bad", "Invalid compatibility target or fingerprint format"),
             ("sections", [{**source["sections"][0], "writeFingerprint": "bad"}], "Invalid compatibility section fingerprint"),
@@ -317,12 +320,258 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual([], self.host.read_catalog()["components"])
         self.assertEqual([entry], self.host.read_catalog(COMPATIBILITY_FILE)["components"])
 
-    def test_junction_parent_ranges_use_bounded_exact_decimal_order(self):
+    def create_source_profiles(self):
+        folder, source = self.create_compatibility()
+        source["target"]["editions"] = ["Classic"]
+        source["parent"]["versionRange"] = "[1.1,)"
+        source["requiredCapabilities"].extend(["junction-profile-admission-v1", "junction-source-profiles-v1", "junction-source-libraries-v1"])
+        source["profileAdmission"] = {"sourceProfiles": [
+            {"id": "original", "hextSha256": ["e" * 64, "f" * 64], "librarySha256": {"content/example.dll": "a" * 64},
+             "substitutedRequirements": ["a2342001-0203-4000-8000-0123456789ab"]},
+            {"id": "revised", "hextSha256": ["a" * 64], "librarySha256": {}, "substitutedRequirements": []},
+        ]}
+        source["features"][0].update(profiles=["original"], sourceLibraries=["content/example.dll"], requiresAll=[])
+        return folder, source
+
+    def test_complete_index_seeds_from_legacy_preserving_pins_and_revision(self):
+        folder, source = self.create_compatibility()
+        self.configure_release("example-compat", engineVersionRange="[1.2.3,)")
+        self.commit()
+        self.run_publication()
+        source["parent"]["versionRange"] = "[1.1,1.1]"
+        source["target"]["editions"] = ["Classic"]
+        source["requiredCapabilities"].append("junction-profile-admission-v1")
+        source["profileAdmission"] = {"parentArchiveSha256": "f" * 64, "substitutedRequirements": []}
+        (folder / "compatibility.json").write_bytes(json_bytes(source))
+        self.commit()
+        self.run_publication()
+        legacy = self.host.read_catalog(LEGACY_COMPATIBILITY_FILE)
+        self.assertEqual(2, legacy["revision"])
+
+        old = self.root / "old-catalog"
+        git(self.root, "clone", "-b", "catalog", str(self.remote), str(old))
+        git(old, "rm", COMPATIBILITY_FILE)
+        git(old, *GIT_AUTHOR, "commit", "-m", "Represent the legacy compatibility index")
+        git(old, "push", "origin", f"HEAD:{CATALOG_REF}")
+        self.run_publication()
+        self.assertEqual(legacy, self.host.read_catalog(COMPATIBILITY_FILE))
+        self.assertEqual(legacy, self.host.read_catalog(LEGACY_COMPATIBILITY_FILE))
+        self.assertEqual(2, self.host.uploads)
+
+        del source["profileAdmission"]
+        source["requiredCapabilities"].remove("junction-profile-admission-v1")
+        source["parent"]["versionRange"] = "[1.1,)"
+        (folder / "compatibility.json").write_bytes(json_bytes(source))
+        self.commit()
+        self.run_publication()
+        complete = self.host.read_catalog(COMPATIBILITY_FILE)
+        self.assertEqual(legacy["components"], complete["components"][:-1])
+        self.assertEqual(legacy["revision"] + 1, complete["revision"])
+        self.assertEqual(legacy, self.host.read_catalog(LEGACY_COMPATIBILITY_FILE))
+        self.assertEqual("1.0.2", complete["components"][-1]["latest"]["version"])
+
+    def test_source_profiles_only_in_complete_index_and_new_legacy_releases_in_both(self):
+        folder, source = self.create_source_profiles()
+        source["parent"]["versionRange"] = "[1.1,2.13]"
+        (folder / "compatibility.json").write_bytes(json_bytes(source))
+        self.configure_release("example-compat", engineVersionRange="[1.2.3,)")
+        self.commit()
+        self.run_publication()
+        first = self.host.read_catalog(COMPATIBILITY_FILE)
+        legacy = self.host.read_catalog(LEGACY_COMPATIBILITY_FILE)
+        self.assertEqual([], legacy["components"])
+        self.assertGreater(first["revision"], legacy["revision"])
+        self.assertEqual(source["profileAdmission"], first["components"][0]["profileAdmission"])
+
+        del source["profileAdmission"]
+        source["requiredCapabilities"] = ["native-gf-rules-v1"]
+        feature = source["features"][0]
+        del feature["profiles"], feature["sourceLibraries"]
+        feature["requiresAll"] = ["example"]
+        (folder / "compatibility.json").write_bytes(json_bytes(source))
+        self.commit()
+        self.run_publication()
+        second = self.host.read_catalog(COMPATIBILITY_FILE)
+        updated_legacy = self.host.read_catalog(LEGACY_COMPATIBILITY_FILE)
+        self.assertEqual(first["components"], second["components"][:-1])
+        self.assertEqual(second["components"][1:], updated_legacy["components"])
+        self.assertEqual(first["revision"] + 1, second["revision"])
+        self.assertEqual(legacy["revision"] + 1, updated_legacy["revision"])
+        self.run_publication()
+        self.assertEqual(2, self.host.uploads)
+        self.assertEqual(second, self.host.read_catalog(COMPATIBILITY_FILE))
+        self.assertEqual(updated_legacy, self.host.read_catalog(LEGACY_COMPATIBILITY_FILE))
+
+        checkout = self.root / "catalog"
+        git(self.root, "clone", "-b", "catalog", str(self.remote), str(checkout))
+        for filename, change, reason in (
+            (LEGACY_COMPATIBILITY_FILE, {"components": []}, "disagree on legacy releases"),
+            (LEGACY_COMPATIBILITY_FILE, {"components": first["components"]}, "Unsupported release in legacy"),
+            (COMPATIBILITY_FILE, {"components": first["components"]}, "disagree on legacy releases"),
+            (COMPATIBILITY_FILE, {"revision": updated_legacy["revision"]}, "advance beyond"),
+            (COMPATIBILITY_FILE, {"revision": updated_legacy["revision"] - 1}, "advance beyond"),
+        ):
+            with self.subTest(filename=filename, reason=reason):
+                path = checkout / filename
+                original = path.read_bytes()
+                path.write_bytes(json_bytes({**json.loads(original), **change}))
+                with self.assertRaisesRegex(ValueError, reason):
+                    read_catalogs(checkout, self.host.repository)
+                path.write_bytes(original)
+        (checkout / COMPATIBILITY_FILE).unlink()
+        with self.assertRaisesRegex(ValueError, "cannot be recovered from the legacy index"):
+            read_catalogs(checkout, self.host.repository)
+
+    def test_source_profiles_preserve_each_admission_and_feature_scope(self):
+        folder, source = self.create_source_profiles()
+        source["features"].append({"id": "shared", "name": {"en": "Common"}, "description": {"en": "Common feature."},
+                                   "requiresAll": ["example"], "mount": [], "notice": {"en": "Pending."}, "defaultEnabled": False})
+        for version_range in ("[1.1,)", "[1.1,2.13]"):
+            with self.subTest(version_range=version_range):
+                source["parent"]["versionRange"] = version_range
+                (folder / "compatibility.json").write_bytes(json_bytes(source))
+                archive, entry = build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+                self.assertEqual(source["profileAdmission"], entry["profileAdmission"])
+                self.assertEqual(version_range, entry["parent"]["versionRange"])
+                validate_compatibility_metadata(entry)
+                with ZipFile(archive) as package:
+                    manifest = json.loads(package.read("payload/compatibility.json"))
+                    self.assertEqual(source["profileAdmission"], manifest["profileAdmission"])
+                    self.assertEqual(source["features"], manifest["features"])
+
+    def test_source_profiles_reject_ambiguous_or_malformed_admission(self):
+        _, source = self.create_source_profiles()
+        first, second = source["profileAdmission"]["sourceProfiles"]
+        requirement = first["substitutedRequirements"][0]
+        for name, profiles in (
+            ("empty", []), ("null", None), ("invalid profile", [None]), ("duplicate id", [first, {**second, "id": first["id"]}]),
+            ("too many profiles", [{**first, "id": f"p{i}", "hextSha256": [f"{i:064x}"]} for i in range(17)]),
+            ("bad id", [{**first, "id": "MixedCase"}]),
+            ("ambiguous digests", [first, {**second, "hextSha256": ["F" * 64, "E" * 64]}]),
+            ("duplicate digest", [{**first, "hextSha256": ["e" * 64, "E" * 64]}]),
+            ("invalid digest", [{**first, "hextSha256": ["bad"]}]),
+            ("no digest", [{**first, "hextSha256": []}]),
+            ("too many digests", [{**first, "hextSha256": [f"{i:064x}" for i in range(129)]}]),
+            ("unknown field", [{**first, "other": 1}]),
+            ("missing library map", [{k: v for k, v in first.items() if k != "librarySha256"}]),
+            ("bad library map", [{**first, "librarySha256": []}]),
+            ("too many libraries", [{**first, "librarySha256": {f"{i}.dll": "b" * 64 for i in range(129)}}]),
+            ("bad library digest", [{**first, "librarySha256": {"example.dll": "bad"}}]),
+            ("invalid path", [{**first, "librarySha256": {"../example.dll": "b" * 64}}]),
+            ("wrong suffix", [{**first, "librarySha256": {"example.exe": "b" * 64}}]),
+            ("wrong casing", [{**first, "librarySha256": {"Example.dll": "b" * 64}}]),
+            ("duplicate substitution", [{**first, "substitutedRequirements": [requirement, requirement.upper()]}]),
+            ("self substitution", [{**first, "substitutedRequirements": [source["parent"]["id"]]}]),
+        ):
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                validate_compatibility_metadata({**source, "profileAdmission": {"sourceProfiles": profiles}})
+
+    def test_source_profiles_require_matching_capabilities_and_classic_english_target(self):
+        _, source = self.create_source_profiles()
+        exact = {"parentArchiveSha256": "a" * 64, "substitutedRequirements": []}
+        source["parent"]["versionRange"] = "[1.1,1.1]"
+        for change in (
+            {"profileAdmission": {**source["profileAdmission"], **exact}},
+            {"profileAdmission": exact},
+            {"requiredCapabilities": ["junction-profile-admission-v1"]},
+            {"requiredCapabilities": ["junction-source-profiles-v1"]},
+            {"target": {**source["target"], "editions": ["Remastered"]}},
+            {"target": {**source["target"], "languages": ["fr"]}},
+        ):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                validate_compatibility_metadata({**source, **change})
+        del source["profileAdmission"]
+        with self.assertRaises(ValueError):
+            validate_compatibility_metadata({**source, "requiredCapabilities": ["junction-source-profiles-v1"]})
+
+    def test_unused_enemy_opcode_requires_an_exact_document_for_each_selected_profile(self):
+        folder, source = self.create_source_profiles()
+        source["requiredCapabilities"].append("junction-unused-enemy-opcode-v1")
+        check = {"documentSha256": "e" * 64, "opcode": 34}
+        feature = {**source["features"][0], "id": "ai-check", "defaultEnabled": False, "mount": [],
+                   "reviewedEquivalent": True, "notice": {"en": "Unused."}, "unusedEnemyOpcode": check}
+        del feature["sourceLibraries"]
+        feature.pop("requiresResources", None)
+        manifest = folder / "compatibility.json"
+        manifest.write_bytes(json_bytes({**source, "features": source["features"] + [feature]}))
+        build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+        for override in ({"profiles": ["original", "revised"]}, {"reviewedEquivalent": False},
+                         *({"unusedEnemyOpcode": {**check, "opcode": value}} for value in (0, True, 62, "34")),
+                         {"unusedEnemyOpcode": {**check, "documentSha256": "b" * 64}}):
+            manifest.write_bytes(json_bytes({**source, "features": source["features"] + [{**feature, **override}]}))
+            with self.subTest(override=override), self.assertRaises(ValueError):
+                build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+        source["requiredCapabilities"].pop()
+        manifest.write_bytes(json_bytes({**source, "features": source["features"] + [feature]}))
+        with self.assertRaises(ValueError):
+            build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+
+    def test_feature_profile_lists_are_distinct_declared_ids(self):
+        folder, source = self.create_source_profiles()
+        feature = source["features"][0]
+
+        def check_invalid(candidate, message):
+            (folder / "compatibility.json").write_bytes(json_bytes(candidate))
+            with self.assertRaisesRegex(ValueError, message):
+                build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+
+        for profiles in ([], None, "original", ["other"], ["original", "original"], [{}]):
+            with self.subTest(profiles=profiles):
+                check_invalid({**source, "features": [{**feature, "profiles": profiles}]}, "distinct declared source profiles")
+        check_invalid({**source, "features": [{**feature, "profiles": ["revised"]}]}, "pin the source library digest")
+        source["parent"]["versionRange"] = "[1.1,1.1]"
+        source["requiredCapabilities"].remove("junction-source-profiles-v1")
+        source["profileAdmission"] = {"parentArchiveSha256": "a" * 64, "substitutedRequirements": []}
+        check_invalid(source, "distinct declared source profiles")
+
+    def test_source_library_owners_may_differ_only_in_disjoint_profiles(self):
+        folder, source = self.create_source_profiles()
+        source["profileAdmission"]["sourceProfiles"][1]["librarySha256"] = {"content/example.dll": "b" * 64}
+        original = source["features"][0]
+        revised = {**original, "id": "revised-behavior", "profiles": ["revised"]}
+        shared = {key: value for key, value in revised.items() if key != "profiles"}
+
+        def build_features(*features):
+            (folder / "compatibility.json").write_bytes(json_bytes({**source, "features": features}))
+            build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+
+        build_features(original, revised)
+        build_features(original, {**revised, "id": original["id"]})
+        with self.assertRaisesRegex(ValueError, "duplicate compatibility feature"):
+            build_features(original, {**shared, "id": original["id"]})
+        for pair in ((original, shared), (shared, original), (original, {**revised, "profiles": ["original", "revised"]})):
+            with self.subTest(pair=pair), self.assertRaisesRegex(ValueError, "distinct parent DLL"):
+                build_features(*pair)
+        with self.assertRaisesRegex(ValueError, "distinct parent DLL"):
+            build_features({**original, "sourceLibraries": ["content/example.dll", "content/example.dll"]})
+        source["requiredCapabilities"].append("junction-source-attribution-v1")
+        source["sourceAttributions"] = [{"source": "LoadLibrary content/example.dll", "requiresFeatures": [original["id"]]}]
+        with self.assertRaisesRegex(ValueError, "distinct parent DLL"):
+            build_features(original, revised)
+
+    def test_adjusted_damage_and_fixed_cast_require_their_engine_capabilities(self):
+        folder, source = self.create_compatibility()
+        for contract, capability, payload in (
+            ("native-battle-damage-stages-v1", "native-battle-damage-variance-v1", {"stage": "DamageVarianceRadius", "value": 10}),
+            ("native-battle-draw-v1", "native-battle-draw-fixed-roll-v1", {"cast": {"randomMask": 0, "randomBias": 138, "divisor": 150, "consumeRandom": False}}),
+        ):
+            source["features"][0]["mount"][0]["contract"] = contract
+            (folder / "rules/example.json").write_bytes(json_bytes({"schemaVersion": 1, **payload}))
+            source["requiredCapabilities"] = [contract]
+            (folder / "compatibility.json").write_bytes(json_bytes(source))
+            with self.assertRaisesRegex(ValueError, capability):
+                build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+            source["requiredCapabilities"].append(capability)
+            (folder / "compatibility.json").write_bytes(json_bytes(source))
+            build(folder, self.root / "archive", read_descriptor(folder), "1.0.0", "[1.2.3,)")
+
+    def test_junction_parent_ranges_use_exact_decimal_order_and_an_optional_upper_bound(self):
         _, manifest = self.create_compatibility()
-        for value in ("[2.13,2.9]", "[2.10,2.1]", "[9999999999999999999.123456789,9999999999999999999.123456790]"):
+        for value in ("[2.13,2.9]", "[2.10,2.1]", "[9999999999999999999.123456789,9999999999999999999.123456790]", "[1.1,)", "[9999999999999999999.123456789,)"):
             manifest["parent"]["versionRange"] = value
             validate_compatibility_metadata(manifest)
-        for value in ("[2.9,2.13]", "[2.10,2.09]", "[2.0000000001,2.1]", "[10000000000000000000,10000000000000000000]"):
+        for value in ("[2.9,2.13]", "[2.10,2.09]", "[2.0000000001,2.1]", "[10000000000000000000,10000000000000000000]",
+                      "[2.0000000001,)", "[10000000000000000000,)", "[1.1,]", "[1.1,2.2)", "[,2.2]", "(1.1,)", "[1.1, )"):
             manifest["parent"]["versionRange"] = value
             with self.assertRaisesRegex(ValueError, "parent version range"):
                 validate_compatibility_metadata(manifest)

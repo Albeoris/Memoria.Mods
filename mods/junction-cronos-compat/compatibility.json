@@ -5,7 +5,7 @@
   "parent": {
     "format": "junction",
     "id": "260dd8f3-537a-4d34-b3d5-956cda71eac9",
-    "versionRange": "[1.1,1.1]"
+    "versionRange": "[1.1,)"
   },
   "target": {
     "game": "FFVIII",
@@ -21,8 +21,10 @@
   "fingerprintFormat": "hext-rva-write-le-v1",
   "requiredCapabilities": [
     "junction-profile-admission-v1",
+    "junction-source-profiles-v1",
     "junction-source-libraries-v1",
     "junction-source-attribution-v1",
+    "junction-unused-enemy-opcode-v1",
     "native-battle-action-formulas-v1",
     "native-target-missing-hp-power-v1",
     "native-startup-slides-v1",
@@ -37,6 +39,8 @@
     "native-enemy-status-protection-v1",
     "native-duel-sparse-links-v1",
     "native-battle-draw-v1",
+    "native-battle-draw-fixed-roll-v1",
+    "native-battle-damage-variance-v1",
     "native-battle-presentation-30hz-v1",
     "native-battle-stage-motion-v1",
     "native-battle-damage-stages-v1",
@@ -75,13 +79,144 @@
     "native-triple-triad-random-level-v1",
     "native-return-damage-routing-v1",
     "native-poison-elemental-affinity-v1",
-    "native-elemental-defense-v1"
+    "native-elemental-defense-v1",
+    "native-battle-barrier-charges-v1",
+    "native-extended-battle-item-arrangement-v1",
+    "native-duel-chords-v1",
+    "native-duel-button-bindings-v1",
+    "native-guardian-boost-warning-v1",
+    "native-combat-formulas-v1",
+    "native-gunblade-triggers-v1"
   ],
   "profileAdmission": {
-    "parentArchiveSha256": "af8aa990d507091d1a008c70e4056330007dd6208226217d4ec260557b00565c",
-    "substitutedRequirements": [
-      "260dd8f3-537a-4d34-b3d5-956cda71eaca",
-      "7800ac20-964e-4549-bc75-347a4bcb865d"
+    "sourceProfiles": [
+      {
+        "id": "original",
+        "hextSha256": [
+          "038a6014b017332a97e3e9514deafd3b6516c359a9bb4f771f5d3bb9af829ddb",
+          "146e8b1574e7a11973a63217d1044787cea8bdfe40f0bd718eade073e4d2d00b",
+          "336b4e2764b91666f22170a653265fd6d8ddc8b99cc932510615ce30b3047e05",
+          "4341c61bf7d958d13122702f576227e7441c202fbaf2b3ec1ddaf8af06103244",
+          "461982197244f2c405f29f8ded38fc03c28b6b754b4fcbf25e572ffd817dd7a6",
+          "48fa419151a5ba761f26c87daebc57d033ece6f59a0baa7fb4e1a76635dfa872",
+          "605dfbf6f8e4f2113423baf897470bd854197ff61a11cdae2e0d6f72043d81fd",
+          "65400bbe58b94136cd48404fd0918dcbee9468d6578dde51d90a36e473f757aa",
+          "8f85356e41220499c40f6d864cbdb456c23537ce45ee163df78fb81b3fd42d47",
+          "91f666b4cfeb89ffa2610775262dc0100d0550d612fbd60595ce67822fffa871",
+          "9f30ca08decff70a7c9db354dc2f623a8ae80e6c79eb18ab5dd0887b5e5179af",
+          "a31d0ff1460ff2129d2935cda6651e03411cc8f6a3084cdb300ca38ec8cdff6a",
+          "c52719b17448585d3b0176283eade62c20511e2e9d80ba65a61c2de848bbef3f",
+          "c655e19dabbc116abf5c1130018c0a1b18143b4cc8086b47d6baacfd9a204b06",
+          "d2d60fa24fcc7abec7536dc2142dd56a655dc15083ade48208d7b31485b4a446",
+          "d88379660cb963d861da25fd2d60a2561015ddd9e2bddf39eee794446d848413"
+        ],
+        "librarySha256": {
+          "battle30fps/8_battlecode/ff8battle30.dll": "e21604bc44300e21f8c02de7939a1eebdeb14e47434c1afdbcbb623e0ed06e58",
+          "cronosrework/additemcount/additemcount.dll": "62e89c59ee6d475eb58f04291440c8e7b73401d703e285e448941df07bc32007",
+          "cronosrework/doublecut/doublecut.dll": "269abf45d1b00ac442536274fb14683c66c0fc2e187a1b0d0aa00901ffb38a76",
+          "cronosrework/fujineffects/fujineffects.dll": "fdc2d991afdf7d2a9119843d371de52997504b581456e7e1d7a27aeec1d1fbaf",
+          "cronosrework/mngrprework/booklinespacing.dll": "4243721787cb9def9bdd8ba1a89b4cb8c621633a68bf4f9a1d86fc0fbf3a98f9",
+          "cronosrework/mooglecharm/mooglecharm.dll": "e53e69a902d17170b0734fbdd7bb1686dd7396b8aa2a2829714aa7a4edc7ffeb",
+          "cronosrework/shiny/shiny.dll": "4de07c85c99ba887f0a3b49112f33686d952784d3c1aa1867c42a718afae8296",
+          "cronosrework/splash/cronossplash.dll": "f30fd5b211c44ff7845110eb61a70d2be89c86a354753cd8df249e849514b221",
+          "cronosrework/steal/steal.dll": "9dffaaf74bc19437d0f1495078d8cef34abc168bc3202b320c87210223a45270",
+          "cronosrework/tripletriadclock/tripletriadclock.dll": "4980d8b151ff97015d76e52ad08ded4734ccd7c8083975bd711f66cbafbcd926",
+          "cronosrework/tripletriadprotectlevel1/tripletriadprotectlevel1.dll": "a6bf531df8ce5c21e316f377daf5caef43dc7b9a4a3973caf67f6811629c02cf",
+          "cronosrework/tripletriadrandomlevel/tripletriadrandomlevel.dll": "caae2b66c70648fd090b820cf1fb3869206065c7591959c9339533b7e1363f58",
+          "difficultybalance/darksidetuning/darksidetuning.dll": "8e77ca38ed5607e96db11fde492aae6591cc85be832f4340bdaa2fc3214f8d40",
+          "difficultybalance/deathblow/deathblow.dll": "756e6488f621b3ea5f07fe516ac3dee06e7487118bf23ea709c00137a324e53d",
+          "difficultybalance/defendtuning/defendtuning.dll": "e9a7cd1f096f32f7caf5fcd961c55c4393162deaa3a9c62ff444f8470a78ab7a",
+          "difficultybalance/distract/distract.dll": "3d42ba8710345c1d557aa4033c6e5360a28b163fba4005c0325a7aefd04858e4",
+          "difficultybalance/gfboosttuning/gfboosttuning.dll": "c313ff7ede6c81b0936596185ced1b4a9a496da14eb02344bd104163aa94c6ce",
+          "gameenhancement/doubletripleimmune/doubletripleimmune.dll": "001dd0427f901ac9216acf8c4df4486e8af062796fe7b2329c7b895eb972eca0",
+          "gameenhancement/duelemptyrow/duelemptyrow.dll": "42385b9709202db813e41ab66978621cf336b98f10f00d12c3174acfcc89884b",
+          "gameenhancement/elementalpoison/elementalpoison.dll": "a7ee7bcd0c07daf0d6f7a1e1fe8a0368b6d6eeef668fb890897ff455097679e6",
+          "gameenhancement/holywaternomiss/holywaternomiss.dll": "52043c6016ec60e082df9cd828588095fe3a0bcd8b371c8c255f8c578b9ebe0c",
+          "gameenhancement/missinghppower/missinghppower.dll": "3842d3c04ed0c836a182a81f7f94cb955158720b2aa77cbe2aa55c5828eb421d",
+          "gameenhancement/negativeelemdef/negativeelemdef.dll": "f913cc9ffce15020020f2a2dbc51a3dcf573e701ca3e4f85bacdd2d7b55c524b",
+          "gameenhancement/notargetfails/notargetfails.dll": "bf52ef3ae60cecc3b428b5387e51ddf0a98653db7f72695d912ecbc5bbe22daf",
+          "gameenhancement/oneshotreflect/oneshotreflect.dll": "8a20ffb8ee5f15a7a9d1a37341884c3650d72524e02ffbfc6cc43f63b43251e3",
+          "gameenhancement/quistisdevour/quistisdevour.dll": "fa7874334786f14ebf9752102b9cb4d8aeee19b3612c4de870915bb96f2478d2",
+          "gameenhancement/returndamageignoresdefense/returndamageignoresdefense.dll": "29760535756e792c0bc6d7f62e0c6c4fff894bf3e481c44b4748bd981004b9f3",
+          "gameenhancement/witemsplit/witemsplit.dll": "b7fefb926360ef1b4869d14b6d18e6852502d27b2c2ea39d015f3d36648f77a8",
+          "qualityoflife/battleitempack/battleitempack.dll": "8b48e059dfd8badd91481868fe1e2657665727112afa3141b69fcded5bf79baa",
+          "qualityoflife/immunemessage/immunemessagesync.dll": "98ccee48feed6635ce0c3adcfe8aeafa906ff8d6654064a931bb17347c5f66fa",
+          "qualityoflife/refineunlockmessage/refineunlockmessage.dll": "9b9f470c004b208a0fa0f5dd16a6b9f3726420e12c9ac5423c9d233dbefeb28a"
+        },
+        "substitutedRequirements": [
+          "260dd8f3-537a-4d34-b3d5-956cda71eaca",
+          "7800ac20-964e-4549-bc75-347a4bcb865d"
+        ]
+      },
+      {
+        "id": "expanded",
+        "hextSha256": [
+          "146e8b1574e7a11973a63217d1044787cea8bdfe40f0bd718eade073e4d2d00b",
+          "461982197244f2c405f29f8ded38fc03c28b6b754b4fcbf25e572ffd817dd7a6",
+          "7915124b2850ba0e2096b7d097065260b5ad27a72bc2929874ebd25fb684efce",
+          "8c097dfbe3bcb22c8254bc52dd328165b5689f35774e9f9be1711cab83121b53",
+          "8f85356e41220499c40f6d864cbdb456c23537ce45ee163df78fb81b3fd42d47",
+          "91f666b4cfeb89ffa2610775262dc0100d0550d612fbd60595ce67822fffa871",
+          "c52719b17448585d3b0176283eade62c20511e2e9d80ba65a61c2de848bbef3f",
+          "c655e19dabbc116abf5c1130018c0a1b18143b4cc8086b47d6baacfd9a204b06",
+          "d2d60fa24fcc7abec7536dc2142dd56a655dc15083ade48208d7b31485b4a446"
+        ],
+        "librarySha256": {
+          "battle30fps/8_battlecode/ff8battle30.dll": "ce0542f494e781a5838c98dec3a3cc82ea2f40d395fed174b6f2ec2ed390f0b9",
+          "cronosrework/additemcount/additemcount.dll": "68e8b23e8fa584c0c76dedbd978fabcc2be25dbc939031fbbf08c5f882d9ae05",
+          "cronosrework/doublecut/doublecut.dll": "269abf45d1b00ac442536274fb14683c66c0fc2e187a1b0d0aa00901ffb38a76",
+          "cronosrework/fujineffects/fujineffects.dll": "5a49957f70afc0d36e9c246dbfb87a35868166d3fadaf1d18fa5e6bfcb0a2775",
+          "cronosrework/mngrprework/booklinespacing.dll": "4243721787cb9def9bdd8ba1a89b4cb8c621633a68bf4f9a1d86fc0fbf3a98f9",
+          "cronosrework/mooglecharm/mooglecharm.dll": "e53e69a902d17170b0734fbdd7bb1686dd7396b8aa2a2829714aa7a4edc7ffeb",
+          "cronosrework/shiny/shiny.dll": "0454a6faab4182f3e45983cdd7b2a43ef6294ba7c42b59fece351fce570b76bc",
+          "cronosrework/shivamagic/shivamagic.dll": "fcc28372dc07cec1c5035698cca8595934c9bb2fee24542f621022d92ed1f732",
+          "cronosrework/splash/cronossplash.dll": "f30fd5b211c44ff7845110eb61a70d2be89c86a354753cd8df249e849514b221",
+          "cronosrework/steal/steal.dll": "9dffaaf74bc19437d0f1495078d8cef34abc168bc3202b320c87210223a45270",
+          "cronosrework/tripletriadclock/tripletriadclock.dll": "4980d8b151ff97015d76e52ad08ded4734ccd7c8083975bd711f66cbafbcd926",
+          "cronosrework/tripletriadprotectlevel1/tripletriadprotectlevel1.dll": "4476df6922af5cbac112ac616c81bdf22d19d2e09113f8a7850306200ca91a9c",
+          "cronosrework/tripletriadrandomlevel/tripletriadrandomlevel.dll": "a49ae04cc996ab138458a3cafd82b78e7fe00e80410155a88c8fff85933427aa",
+          "devsetup/addrandomvar/addrandomvar.dll": "74a6ec23d123730e7dd4e33eb7e37877da8c73bbfd5854add6884b85249643d3",
+          "difficultybalance/covertuning/covertuning.dll": "687d84927d56948c09468c0b5c2defa50158075080cf9411e5a4958c81a4cc24",
+          "difficultybalance/darksidetuning/darksidetuning.dll": "8e77ca38ed5607e96db11fde492aae6591cc85be832f4340bdaa2fc3214f8d40",
+          "difficultybalance/deathblow/deathblow.dll": "756e6488f621b3ea5f07fe516ac3dee06e7487118bf23ea709c00137a324e53d",
+          "difficultybalance/defendtuning/defendtuning.dll": "e9a7cd1f096f32f7caf5fcd961c55c4393162deaa3a9c62ff444f8470a78ab7a",
+          "difficultybalance/distract/distract.dll": "3d42ba8710345c1d557aa4033c6e5360a28b163fba4005c0325a7aefd04858e4",
+          "difficultybalance/evaformula/evaformula.dll": "8c2adc074f8c25c81d22925c7aa7a5401cc444b6a62d9a9cb2d91dbf53598924",
+          "difficultybalance/gfboosttuning/gfboosttuning.dll": "184bd5a5254a00e112ac5874939d09b8b4fdb40245b825dfe6af0ce992d6d480",
+          "gameenhancement/aitargetfallback/aitargetfallback.dll": "5831d18cbc4651271a421779cf8f171bfe4f029ccc97753f5ee8fb96612d2a5c",
+          "gameenhancement/attacktypes/attacktypes.dll": "c82ec46b2c9f29438cf87aa71a06563f639c650415e308d5632030be498d0d97",
+          "gameenhancement/barriercharges/barriercharges.dll": "f318ad4734098112bdffd00cf26477cedae4db005df2321c37f8b85e917b3fd9",
+          "gameenhancement/doubletripleimmune/doubletripleimmune.dll": "001dd0427f901ac9216acf8c4df4486e8af062796fe7b2329c7b895eb972eca0",
+          "gameenhancement/dueldoublebutton/dueldoublebutton.dll": "38e11a08b5edd7430534408169465dd082d61c5604d4f146434f2531c999c9c0",
+          "gameenhancement/duelemptyrow/duelemptyrow.dll": "42385b9709202db813e41ab66978621cf336b98f10f00d12c3174acfcc89884b",
+          "gameenhancement/duelfinisherflag/duelfinisherflag.dll": "2be43872db304741fb0765e76cf773008a861250d383cfce4474cb7b57470460",
+          "gameenhancement/duelpadbuttons/duelpadbuttons.dll": "74d5ab8e6bcfcba56af3c6b9fb83f5eef9beef03665211b85d182c187016f6ce",
+          "gameenhancement/elementalpoison/elementalpoison.dll": "39a0d2a58400cdc448a14c96df67ee756f4f6fd9c506f7f4c3246666f170abf1",
+          "gameenhancement/escapebyenemyhp/escapebyenemyhp.dll": "12745fc93f447e829eb666364d9d1a97fc2b65cbaa41cbd2423ff68706706a85",
+          "gameenhancement/holywaternomiss/holywaternomiss.dll": "52043c6016ec60e082df9cd828588095fe3a0bcd8b371c8c255f8c578b9ebe0c",
+          "gameenhancement/missinghppower/missinghppower.dll": "3842d3c04ed0c836a182a81f7f94cb955158720b2aa77cbe2aa55c5828eb421d",
+          "gameenhancement/multielementaverage/multielementaverage.dll": "dbc2ca956adba764b73a3b96c2d334fd8fb72f61ab778590b366923979cca05b",
+          "gameenhancement/negativeelemdef/negativeelemdef.dll": "2c5ed19e50dd0e21fad71ee2b43fd6035d44fcc0272eb333b8d38228782f1a2f",
+          "gameenhancement/notargetfails/notargetfails.dll": "bf52ef3ae60cecc3b428b5387e51ddf0a98653db7f72695d912ecbc5bbe22daf",
+          "gameenhancement/quistisdevour/quistisdevour.dll": "985cdc7daa9e892ce72ad4478450e82c3f7b8345031fbc505ed872d4f46b6af4",
+          "gameenhancement/returndamageignoresdefense/returndamageignoresdefense.dll": "29760535756e792c0bc6d7f62e0c6c4fff894bf3e481c44b4748bd981004b9f3",
+          "gameenhancement/revivepercent/revivepercent.dll": "be0414926ff77a7abbaaba4a65a2681088b5718141fcf1d3f6556e1bc1a4b479",
+          "gameenhancement/timedsilenceblind/timedsilenceblind.dll": "6ecde837103d665ebc751675e9c44e7b36d332b5cf5743b5cae2b3c553b3c9e7",
+          "gameenhancement/truewaitmode/truewaitmode.dll": "fb7e535138eb862d042a839ad1d022f9507531adac29ba0422f07b16509f56ea",
+          "gameenhancement/whitewindformula/whitewindformula.dll": "4bef0247f2a4438df8830bba5d145966d49a4897724ca089d5d0d0fa1d7502f8",
+          "gameenhancement/witemsplit/witemsplit.dll": "b7fefb926360ef1b4869d14b6d18e6852502d27b2c2ea39d015f3d36648f77a8",
+          "qualityoflife/battleitempack/battleitempack.dll": "d7c6b50b94a6b09a719ce9901ec3230d67609c0c712abad08b4b5784af66fd9c",
+          "qualityoflife/cantescapemessage/cantescapemessage.dll": "958ba1ff48372a53d282480da74df6aa94ded5c1a7f5f0eb19a9611cea312e3d",
+          "qualityoflife/cronoswarnings/cronoswarnings.dll": "7944c2db12d445fe9fce0276b9148721ac2fac41b3981fb1f65c7abc1caa9dcd",
+          "qualityoflife/immunemessage/immunemessagesync.dll": "06adef1f88ebbc9d52d7dc965f33d77f38dc41f9a75940d6349bea9aa0a8280f",
+          "qualityoflife/refineunlockmessage/refineunlockmessage.dll": "c3a88e3add344687dcccc0779a88e41c117326e53c8c40d55fb0a669518d227b",
+          "speedrunnerhell/menufadeencounters/menufadeencounters.dll": "b8013b18ee732539ec50fbac6c16e1977b868d7f739d23121a6e48f16aad1e83"
+        },
+        "substitutedRequirements": [
+          "260dd8f3-537a-4d34-b3d5-956cda71eaca",
+          "7800ac20-964e-4549-bc75-347a4bcb865d"
+        ]
+      }
     ]
   },
   "sections": [
@@ -3644,6 +3779,86 @@
         "addressOrigin": 0,
         "protectionRequests": []
       }
+    },
+    {
+      "id": "draw-cast-fixed-roll",
+      "writeFingerprint": "11fb38575878fed5afa7e3855b4d1bbbad15af3cf0f8afe11b9a627cca3c49ad",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "variance-gunblade",
+      "writeFingerprint": "f40572b99459e7b50e21162681b958c5e8c3126e1971b1ea2360f183aaa94fcd",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "variance-magic",
+      "writeFingerprint": "80dff0df922bf33adf766df3c79d18182344eef8d8f32c8a9b417feb86115864",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "variance-guardian",
+      "writeFingerprint": "b44350234cc9d08636ed83b2228058fe3f16ba6c93cb26f8851defb53c9b2f1f",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "variance-physical",
+      "writeFingerprint": "c3378f5082e32c7d902fd25a5dc4342cfe218ed5093fb2e5a2f7b12fd204c834",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "variance-critical",
+      "writeFingerprint": "e5c3287d874bc93e7750128df7d785d41193ad42e3c4f88d45c6c275ecc2a6cf",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "variance-curative",
+      "writeFingerprint": "bf05b0dc2c21a502fb4df9f110ffb97099437b4fde8aaff75571d8d66b5b4e6c",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 4194304,
+        "protectionRequests": []
+      }
+    },
+    {
+      "id": "line-trigger-height",
+      "writeFingerprint": "69f9b4e28c7f62659ab5c34c52231773f79c29fc213535c8150553bbf83134e1",
+      "directiveFingerprint": null,
+      "context": {
+        "imageBase": 4194304,
+        "addressOrigin": 0,
+        "protectionRequests": []
+      }
     }
   ],
   "sourceAttributions": [
@@ -3674,8 +3889,33 @@
   ],
   "features": [
     {
+      "id": "set-addr",
+      "name": {
+        "en": "SetAddr",
+        "ru": "SetAddr"
+      },
+      "description": {
+        "en": "Checks whether the selected enemy AI scripts can reach the instruction replaced by SetAddr.",
+        "ru": "Проверяет, могут ли выбранные скрипты ИИ противников вызвать команду, которую заменяет SetAddr."
+      },
+      "requiresAll": [],
+      "mount": [],
+      "defaultEnabled": false,
+      "notice": {
+        "en": "SetAddr is not required. No enemy AI script can reach opcode 34 (0x22).",
+        "ru": "SetAddr не требуется. В скриптах ИИ противников нет достижимых вызовов команды 34 (0x22)."
+      },
+      "reviewedEquivalent": true,
+      "unusedEnemyOpcode": {
+        "documentSha256": "461982197244f2c405f29f8ded38fc03c28b6b754b4fcbf25e572ffd817dd7a6",
+        "opcode": 34
+      }
+    },
+    {
       "id": "battle-stage-pacing",
-      "sourceLibraries": ["battle30fps/8_battlecode/ff8battle30.dll"],
+      "sourceLibraries": [
+        "battle30fps/8_battlecode/ff8battle30.dll"
+      ],
       "name": {
         "en": "Battle presentation and stage pacing",
         "ru": "Темп отображения боя и движения арен"
@@ -3736,7 +3976,10 @@
           "path": "tables/battle-stage-motion.json"
         }
       ],
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "profiles": [
+        "original"
+      ]
     },
     {
       "id": "battle-draw-quantity",
@@ -3799,6 +4042,9 @@
     },
     {
       "id": "average-element-defense",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "Mixed-element defense",
         "ru": "Защита от нескольких стихий"
@@ -3891,6 +4137,9 @@
     },
     {
       "id": "duel-finisher-flag",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "Duel finisher flags",
         "ru": "Флаги завершения Duel"
@@ -3986,6 +4235,9 @@
     },
     {
       "id": "escape-by-enemy-health",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "Escape by enemy health",
         "ru": "Побег с учётом здоровья противников"
@@ -4051,6 +4303,9 @@
     },
     {
       "id": "ai-add-random",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "Random addition in enemy AI",
         "ru": "Случайное сложение в ИИ противников"
@@ -4096,6 +4351,9 @@
     },
     {
       "id": "blind-and-silence-duration",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "Timed Blind and Silence",
         "ru": "Длительность Слепоты и Молчания"
@@ -4179,6 +4437,9 @@
     },
     {
       "id": "true-wait-battle-clocks",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "Wait during battle selection",
         "ru": "Ожидание при выборе в бою"
@@ -4236,7 +4497,9 @@
     },
     {
       "id": "enemy-double-triple-protection",
-      "sourceLibraries": ["gameenhancement/doubletripleimmune/doubletripleimmune.dll"],
+      "sourceLibraries": [
+        "gameenhancement/doubletripleimmune/doubletripleimmune.dll"
+      ],
       "name": {
         "en": "Double and Triple on enemies",
         "ru": "Double и Triple у противников"
@@ -4273,7 +4536,10 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         },
         {
           "path": "cronos/deathblow.csv",
@@ -4305,7 +4571,10 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         },
         {
           "path": "cronos/distract.csv",
@@ -4322,7 +4591,9 @@
     },
     {
       "id": "darkside-ordinary-rules",
-      "sourceLibraries": ["difficultybalance/darksidetuning/darksidetuning.dll"],
+      "sourceLibraries": [
+        "difficultybalance/darksidetuning/darksidetuning.dll"
+      ],
       "name": {
         "en": "Darkside damage and HP cost",
         "ru": "Урон и расход HP команды Darkside"
@@ -4348,7 +4619,9 @@
     },
     {
       "id": "defend-ordinary-rules",
-      "sourceLibraries": ["difficultybalance/defendtuning/defendtuning.dll"],
+      "sourceLibraries": [
+        "difficultybalance/defendtuning/defendtuning.dll"
+      ],
       "name": {
         "en": "Defend physical and magic protection",
         "ru": "Физическая и магическая защита команды Defend"
@@ -4374,7 +4647,9 @@
     },
     {
       "id": "compact-battle-item-list",
-      "sourceLibraries": ["qualityoflife/battleitempack/battleitempack.dll"],
+      "sourceLibraries": [
+        "qualityoflife/battleitempack/battleitempack.dll"
+      ],
       "name": {
         "en": "Compact battle item list",
         "ru": "Компактный список боевых предметов"
@@ -4392,11 +4667,17 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         }
       ],
       "mount": [],
-      "defaultEnabled": false
+      "defaultEnabled": false,
+      "profiles": [
+        "original"
+      ]
     },
     {
       "id": "duel-sparse-links",
@@ -4444,7 +4725,9 @@
     },
     {
       "id": "holy-water-miss-feedback",
-      "sourceLibraries": ["gameenhancement/holywaternomiss/holywaternomiss.dll"],
+      "sourceLibraries": [
+        "gameenhancement/holywaternomiss/holywaternomiss.dll"
+      ],
       "name": {
         "en": "Holy Water against undead enemies",
         "ru": "Святая вода против нежити"
@@ -4464,7 +4747,9 @@
     },
     {
       "id": "startup-artwork",
-      "sourceLibraries": ["cronosrework/splash/cronossplash.dll"],
+      "sourceLibraries": [
+        "cronosrework/splash/cronossplash.dll"
+      ],
       "name": {
         "en": "Cronos startup artwork",
         "ru": "Заставка Cronos"
@@ -4484,7 +4769,9 @@
     },
     {
       "id": "magazine-page-line-spacing",
-      "sourceLibraries": ["cronosrework/mngrprework/booklinespacing.dll"],
+      "sourceLibraries": [
+        "cronosrework/mngrprework/booklinespacing.dll"
+      ],
       "name": {
         "en": "Book line spacing",
         "ru": "Межстрочный интервал в книгах"
@@ -4553,6 +4840,9 @@
     },
     {
       "id": "garden-hall-reward-message",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "Garden hall reward message",
         "ru": "Сообщение о награде в коридоре Сада"
@@ -4631,7 +4921,12 @@
     },
     {
       "id": "status-immunity-feedback",
-      "sourceLibraries": ["qualityoflife/immunemessage/immunemessagesync.dll"],
+      "profiles": [
+        "original"
+      ],
+      "sourceLibraries": [
+        "qualityoflife/immunemessage/immunemessagesync.dll"
+      ],
       "name": {
         "en": "Status immunity feedback",
         "ru": "Сообщения об иммунитете к эффектам"
@@ -4758,7 +5053,10 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         }
       ],
       "mount": [],
@@ -4838,12 +5136,17 @@
         "en": "Reaper gains magic power as its target loses HP. Its base power is 22 and reaches 40 when the target has 10% HP left.",
         "ru": "Чем меньше HP осталось у цели, тем сильнее Reaper. Базовая сила равна 22 и достигает 40 при остатке в 10% HP."
       },
-      "sourceLibraries": ["gameenhancement/missinghppower/missinghppower.dll"],
+      "sourceLibraries": [
+        "gameenhancement/missinghppower/missinghppower.dll"
+      ],
       "requiresAll": [],
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         }
       ],
       "mount": [
@@ -4856,7 +5159,9 @@
     },
     {
       "id": "counted-field-item-transfers",
-      "sourceLibraries": ["cronosrework/additemcount/additemcount.dll"],
+      "sourceLibraries": [
+        "cronosrework/additemcount/additemcount.dll"
+      ],
       "name": {
         "en": "Counted field item transfers",
         "ru": "Количество переданных предметов в поле"
@@ -4907,7 +5212,10 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         }
       ],
       "mount": [
@@ -4920,7 +5228,9 @@
     },
     {
       "id": "protected-common-cards",
-      "sourceLibraries": ["cronosrework/tripletriadprotectlevel1/tripletriadprotectlevel1.dll"],
+      "sourceLibraries": [
+        "cronosrework/tripletriadprotectlevel1/tripletriadprotectlevel1.dll"
+      ],
       "name": {
         "en": "Level 1 card protection",
         "ru": "Защита карт 1-го уровня"
@@ -4940,7 +5250,9 @@
     },
     {
       "id": "triple-triad-turn-clock",
-      "sourceLibraries": ["cronosrework/tripletriadclock/tripletriadclock.dll"],
+      "sourceLibraries": [
+        "cronosrework/tripletriadclock/tripletriadclock.dll"
+      ],
       "name": {
         "en": "Triple Triad turn clock",
         "ru": "Таймер ходов Triple Triad"
@@ -4960,7 +5272,9 @@
     },
     {
       "id": "triple-triad-random-level",
-      "sourceLibraries": ["cronosrework/tripletriadrandomlevel/tripletriadrandomlevel.dll"],
+      "sourceLibraries": [
+        "cronosrework/tripletriadrandomlevel/tripletriadrandomlevel.dll"
+      ],
       "name": {
         "en": "Level-based Random",
         "ru": "Случайный уровень карт"
@@ -4999,7 +5313,9 @@
     },
     {
       "id": "return-damage-routing",
-      "sourceLibraries": ["gameenhancement/returndamageignoresdefense/returndamageignoresdefense.dll"],
+      "sourceLibraries": [
+        "gameenhancement/returndamageignoresdefense/returndamageignoresdefense.dll"
+      ],
       "name": {
         "en": "Return Damage before mitigation",
         "ru": "Возврат урона до снижения защитой"
@@ -5019,7 +5335,9 @@
     },
     {
       "id": "poison-elemental-affinity",
-      "sourceLibraries": ["gameenhancement/elementalpoison/elementalpoison.dll"],
+      "sourceLibraries": [
+        "gameenhancement/elementalpoison/elementalpoison.dll"
+      ],
       "name": {
         "en": "Elemental Poison damage",
         "ru": "Стихийный урон от яда"
@@ -5035,11 +5353,16 @@
           "path": "rules/poison-elemental-affinity.json"
         }
       ],
-      "defaultEnabled": true
+      "defaultEnabled": true,
+      "profiles": [
+        "original"
+      ]
     },
     {
       "id": "signed-elemental-defense",
-      "sourceLibraries": ["gameenhancement/negativeelemdef/negativeelemdef.dll"],
+      "sourceLibraries": [
+        "gameenhancement/negativeelemdef/negativeelemdef.dll"
+      ],
       "name": {
         "en": "Elemental defense and weaknesses",
         "ru": "Стихийная защита и уязвимости"
@@ -5065,7 +5388,9 @@
     },
     {
       "id": "refinement-unlock-notice",
-      "sourceLibraries": ["qualityoflife/refineunlockmessage/refineunlockmessage.dll"],
+      "sourceLibraries": [
+        "qualityoflife/refineunlockmessage/refineunlockmessage.dll"
+      ],
       "name": {
         "en": "Refinement unlock notices",
         "ru": "Уведомления о новых рецептах"
@@ -5078,15 +5403,24 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         },
         {
           "path": "menu/mngrp.bin",
-          "sha256": "9f7bd609744e8c7eab03e530e937e2f5d1bddefa680a6fac4b86847ed19aa595"
+          "sha256": "9f7bd609744e8c7eab03e530e937e2f5d1bddefa680a6fac4b86847ed19aa595",
+          "alternateSha256": [
+            "005b17805773b1e4f3bb36b62743c566cb320358b91ea4500d481949ae37352b"
+          ]
         },
         {
           "path": "menu/mngrphd.bin",
-          "sha256": "30949200effcfa37f9417f4d83f657368c4af0fde8d24965324bb0a2d4e8bc65"
+          "sha256": "30949200effcfa37f9417f4d83f657368c4af0fde8d24965324bb0a2d4e8bc65",
+          "alternateSha256": [
+            "e911b1bd75a999fc586f15d7e2057ca63b4cf3a7dc82c29654936e134e5ca14b"
+          ]
         }
       ],
       "mount": [
@@ -5099,7 +5433,12 @@
     },
     {
       "id": "shiny-enemy-variants",
-      "sourceLibraries": ["cronosrework/shiny/shiny.dll"],
+      "profiles": [
+        "original"
+      ],
+      "sourceLibraries": [
+        "cronosrework/shiny/shiny.dll"
+      ],
       "name": {
         "en": "Shiny monsters",
         "ru": "Редкая окраска монстров"
@@ -5129,7 +5468,12 @@
     },
     {
       "id": "guardian-force-boost-tuning",
-      "sourceLibraries": ["difficultybalance/gfboosttuning/gfboosttuning.dll"],
+      "profiles": [
+        "original"
+      ],
+      "sourceLibraries": [
+        "difficultybalance/gfboosttuning/gfboosttuning.dll"
+      ],
       "name": {
         "en": "Guardian Force Boost timing",
         "ru": "Параметры Boost для GF"
@@ -5155,7 +5499,12 @@
     },
     {
       "id": "quistis-devour",
-      "sourceLibraries": ["gameenhancement/quistisdevour/quistisdevour.dll"],
+      "profiles": [
+        "original"
+      ],
+      "sourceLibraries": [
+        "gameenhancement/quistisdevour/quistisdevour.dll"
+      ],
       "name": {
         "en": "Quistis’s Devour Limit",
         "ru": "Лимит Квистис Devour"
@@ -5200,6 +5549,9 @@
     },
     {
       "id": "gf-junction-lesson-unavailable",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "GF Junction lesson notice",
         "ru": "Сообщение об уроке привязки GF"
@@ -5225,6 +5577,9 @@
     },
     {
       "id": "guardian-force-ability-identities",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "GF ability identities",
         "ru": "Идентификаторы умений GF"
@@ -5267,6 +5622,9 @@
     },
     {
       "id": "consumable-reflect",
+      "profiles": [
+        "original"
+      ],
       "sourceLibraries": [
         "gameenhancement/oneshotreflect/oneshotreflect.dll"
       ],
@@ -5318,7 +5676,10 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         }
       ],
       "mount": [
@@ -5335,7 +5696,9 @@
     },
     {
       "id": "multi-item-command",
-      "sourceLibraries": ["gameenhancement/witemsplit/witemsplit.dll"],
+      "sourceLibraries": [
+        "gameenhancement/witemsplit/witemsplit.dll"
+      ],
       "name": {
         "en": "W-Item and split item actions",
         "ru": "W-Item и раздельное применение предметов"
@@ -5348,7 +5711,10 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         }
       ],
       "mount": [
@@ -5361,6 +5727,9 @@
     },
     {
       "id": "stock-identities",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "Saved item and spell stock",
         "ru": "Запасы предметов и магии"
@@ -5402,7 +5771,10 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         },
         {
           "path": "fujineffects/effect_350.fxprog",
@@ -5435,7 +5807,10 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         },
         {
           "path": "magic/smokegr.tim",
@@ -5468,7 +5843,10 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         },
         {
           "path": "fujineffects/effect_355.fxprog",
@@ -5497,11 +5875,17 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         },
         {
           "path": "magic/curesq.tim",
-          "sha256": "af485fc7237e933beaac7a33af3b752410c8459b218d7574064c068f5ec3cc8e"
+          "sha256": "af485fc7237e933beaac7a33af3b752410c8459b218d7574064c068f5ec3cc8e",
+          "alternateSha256": [
+            "00bd0453706e9b92895782e6332f1090462bb66cbb26d28afcc13e4907fc5300"
+          ]
         },
         {
           "path": "fujineffects/effect_353.fxprog",
@@ -5538,7 +5922,10 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         },
         {
           "path": "magic/curasq.tim",
@@ -5583,11 +5970,17 @@
       "requiresResources": [
         {
           "path": "main/kernel.bin",
-          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931"
+          "sha256": "d2fc1779c9f44fb37a23c42778633e733b30d047e5e0ae87b26ebbb960c6c931",
+          "alternateSha256": [
+            "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+          ]
         },
         {
           "path": "magic/mag348_b.00",
-          "sha256": "b6cec6c63f27d5f98902ed1231b1574d10154e19f46250f2831883c409b7309d"
+          "sha256": "b6cec6c63f27d5f98902ed1231b1574d10154e19f46250f2831883c409b7309d",
+          "alternateSha256": [
+            "989383b23f6e640faf5d106181e6eb5c530c6b87333b9bd0b87e1514af4717a2"
+          ]
         },
         {
           "path": "magic/mag348_b.01",
@@ -5604,6 +5997,9 @@
     },
     {
       "id": "ice-spell-effects",
+      "profiles": [
+        "original"
+      ],
       "name": {
         "en": "Shiva spell effects",
         "ru": "Эффекты заклинаний Шивы"
@@ -5644,6 +6040,966 @@
         }
       ],
       "defaultEnabled": true
+    },
+    {
+      "id": "average-element-defense-expanded",
+      "name": {
+        "en": "Mixed-element defense",
+        "ru": "Защита от нескольких стихий"
+      },
+      "description": {
+        "en": "Attacks with several elements use the target's average defense against those elements. Applies to physical, magic and GF attacks.",
+        "ru": "Атаки нескольких стихий используют среднюю защиту цели от этих стихий. Правило применяется к физическим атакам, магии и атакам GF."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/average-element-defense.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ],
+      "sourceLibraries": [
+        "gameenhancement/multielementaverage/multielementaverage.dll"
+      ]
+    },
+    {
+      "id": "duel-finisher-flag-expanded",
+      "name": {
+        "en": "Duel finisher flags",
+        "ru": "Флаги завершения Duel"
+      },
+      "description": {
+        "en": "A flagged ordinary Duel move finishes the combo after hitting its selected target. Cronos applies this rule to Meteor Strike.",
+        "ru": "Обычный приём Duel с флагом завершает серию после удара по выбранной цели. В Cronos это правило применяется к Meteor Strike."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/duel-finisher-flag.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "requiresResources": [
+        {
+          "path": "kernel.bin",
+          "sha256": "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+        }
+      ],
+      "profiles": [
+        "expanded"
+      ],
+      "sourceLibraries": [
+        "gameenhancement/duelfinisherflag/duelfinisherflag.dll"
+      ]
+    },
+    {
+      "id": "escape-by-enemy-health-expanded",
+      "name": {
+        "en": "Escape by enemy health",
+        "ru": "Побег с учётом здоровья противников"
+      },
+      "description": {
+        "en": "Escape becomes easier as enemies lose HP. The minimum, out of 255, is 5 for difficult escapes, 11 for standard escapes and 23 for easier escapes. Encounter restrictions still apply.",
+        "ru": "По мере потери HP противниками сбежать становится легче. Минимальный порог из 255 равен 5 для сложного побега, 11 для обычного и 23 для лёгкого. Запреты отдельных боёв сохраняются."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/escape-health.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ],
+      "sourceLibraries": [
+        "gameenhancement/escapebyenemyhp/escapebyenemyhp.dll"
+      ]
+    },
+    {
+      "id": "ai-add-random-expanded",
+      "name": {
+        "en": "Random addition in enemy AI",
+        "ru": "Случайное сложение в ИИ противников"
+      },
+      "description": {
+        "en": "The enemy AI's Add Variable instruction consumes one battle random byte when its operand is 203.",
+        "ru": "Команда сложения переменной в ИИ противника использует один байт боевого RNG при операнде 203."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/ai-add-random.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ],
+      "sourceLibraries": [
+        "devsetup/addrandomvar/addrandomvar.dll"
+      ]
+    },
+    {
+      "id": "blind-and-silence-duration-expanded",
+      "name": {
+        "en": "Timed Blind and Silence",
+        "ru": "Длительность Слепоты и Молчания"
+      },
+      "description": {
+        "en": "When an action applies Blind or Silence, the status lasts for 25 base duration units on party members and 20 on enemies. Enemies also receive the reviewed durations for other timed statuses. Blind and Silence clear when the party leaves battle.",
+        "ru": "Когда действие накладывает Слепоту или Молчание, статус длится 25 базовых единиц у группы и 20 у противников. У противников также действует проверенная таблица длительностей других временных статусов. Слепота и Молчание у группы снимаются после боя."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-status-timing-v1",
+          "path": "rules/status-duration.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ],
+      "sourceLibraries": [
+        "gameenhancement/timedsilenceblind/timedsilenceblind.dll"
+      ],
+      "requiresResources": [
+        {
+          "path": "cronos/timed_silence_blind.csv",
+          "sha256": "e7450a4d3b8d7aa7a5cec335b8061014e7185162c7da268b7e4484ac3f26e836"
+        }
+      ]
+    },
+    {
+      "id": "true-wait-battle-clocks-expanded",
+      "name": {
+        "en": "Wait during battle selection",
+        "ru": "Ожидание при выборе в бою"
+      },
+      "description": {
+        "en": "Uses Wait for the battle clocks. Target selection and action lists freeze ATB, GF charge and the escape clock. Selphie's Slots and the main command list allow them to advance. Escape rolls once per completed hold interval. Opening Config records Wait in the saved battle-mode setting and locks that control.",
+        "ru": "В бою действует режим ожидания. Выбор цели и списки действий останавливают ATB, заряд GF и отсчёт побега. Слоты Селфи и основной список команд пропускают время. За каждый полный интервал удержания выполняется один бросок побега. При открытии настроек режим ожидания записывается в параметры боя, и это поле блокируется."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-status-timing-v1",
+          "path": "rules/battle-wait.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ],
+      "sourceLibraries": [
+        "gameenhancement/truewaitmode/truewaitmode.dll"
+      ]
+    },
+    {
+      "id": "status-immunity-feedback-expanded",
+      "sourceLibraries": [
+        "qualityoflife/immunemessage/immunemessagesync.dll"
+      ],
+      "name": {
+        "en": "Status immunity feedback",
+        "ru": "Сообщения об иммунитете к эффектам"
+      },
+      "description": {
+        "en": "Shows the selected kernel’s status immunity text alongside physical, magic and GF contacts and the eater’s Devour status miss. Each Double or Triple cast can show its own message.",
+        "ru": "Показывает выбранный текст иммунитета при физическом попадании, магии, атаке GF и промахе эффекта Devour у применившего его персонажа. Каждый каст Double или Triple может показать своё сообщение."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/status-immunity-feedback.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ]
+    },
+    {
+      "id": "shiny-enemy-variants-expanded",
+      "sourceLibraries": [
+        "cronosrework/shiny/shiny.dll"
+      ],
+      "name": {
+        "en": "Shiny monsters",
+        "ru": "Редкая окраска монстров"
+      },
+      "description": {
+        "en": "Uses the party’s Luck to roll once per species in random encounters. Shiny monsters use the selected palettes and reward rules.",
+        "ru": "В случайном бою для каждого вида монстров один раз разыгрывается редкая окраска с учётом удачи отряда. Для таких монстров действуют выбранные палитры и правила наград."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "cronos/shiny.csv",
+          "sha256": "bbddb850d2f95abb2269d50750334ee8ed157bec42629333ecd7cb73284b73a8"
+        },
+        {
+          "path": "cronos/shiny_palettes.bin",
+          "sha256": "b2928d020c1f1bfdbd930c2e3c3615bf4e30dd3ae62fcd2c682ec2d52ceb6c98"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-enemy-variants-v1",
+          "path": "rules/shiny-enemy-variants-194.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ]
+    },
+    {
+      "id": "gf-junction-lesson-unavailable-expanded",
+      "name": {
+        "en": "GF Junction lesson notice",
+        "ru": "Сообщение об уроке привязки GF"
+      },
+      "description": {
+        "en": "Shows a dismissible notice in the GF Junction lesson because the selected kernel changes its demonstration abilities.",
+        "ru": "Показывает сообщение вместо урока привязки GF, поскольку выбранный kernel изменяет умения из демонстрации."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "native-tutorial-unavailability-v1",
+          "path": "tables/tutorial-unavailability-194.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ]
+    },
+    {
+      "id": "guardian-force-ability-identities-expanded",
+      "name": {
+        "en": "GF ability identities",
+        "ru": "Идентификаторы умений GF"
+      },
+      "description": {
+        "en": "Preserves original GF ability identities in Memoria and translates the reviewed kernel, New Game and teaching item references.",
+        "ru": "Сохраняет исходные идентификаторы умений GF в Memoria и переводит проверенные ссылки в kernel, новой игре и предметах обучения."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gf-ability-identities-v1",
+          "path": "tables/gf-ability-identities-194.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ]
+    },
+    {
+      "id": "stock-identities-expanded",
+      "name": {
+        "en": "Saved item and spell stock",
+        "ru": "Запасы предметов и магии"
+      },
+      "description": {
+        "en": "When changing profiles, preserve the quantities of items and spells that keep their role. Remove the stock of replaced entries.",
+        "ru": "При смене профиля сохраняет количество предметов и заклинаний с прежним назначением и сбрасывает запас заменённых."
+      },
+      "requiresAll": [],
+      "requiresResources": [
+        {
+          "path": "main/kernel.bin",
+          "sha256": "c49377a73d65c43808f0409ba450406d3b3a022bc04af7bacf79d8dc321ef4ee"
+        },
+        {
+          "path": "menu/mitem.bin",
+          "sha256": "053a2fae6a107c5128b179909ebd4be46e3c8cb0b41545b485631ccba0f4bcaa"
+        }
+      ],
+      "mount": [
+        {
+          "contract": "saved-stock-identities-v1",
+          "path": "tables/saved-stock-identities-194.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ]
+    },
+    {
+      "id": "ice-spell-effects-expanded",
+      "name": {
+        "en": "Shiva spell effects",
+        "ru": "Эффекты заклинаний Шивы"
+      },
+      "description": {
+        "en": "Three new ice spells use the Blizzard, Blizzara and Blizzaga animations with the alternate textures supplied by Cronos.",
+        "ru": "Три новых ледяных заклинания используют анимации Blizzard, Blizzara и Blizzaga с текстурами из Cronos."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/346-native-program-alias.json"
+        },
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/347-native-program-alias.json"
+        },
+        {
+          "contract": "native-effect-program-alias-v1",
+          "path": "tables/effect-presentation/348-native-program-alias.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ],
+      "sourceLibraries": [
+        "cronosrework/shivamagic/shivamagic.dll"
+      ]
+    },
+    {
+      "id": "draw-cast-scale",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Draw and cast",
+        "ru": "Вытянуть и применить"
+      },
+      "description": {
+        "en": "Casting a spell directly from an enemy multiplies its damage by 138/150 without an extra random roll. Casting from stock is unchanged.",
+        "ru": "При использовании магии прямо с противника урон умножается на 138/150 без дополнительного случайного броска. На магию из запаса это не влияет."
+      },
+      "requiresAll": [
+        "draw-cast-fixed-roll"
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-draw-v1",
+          "path": "rules/draw-cast.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "damage-variance",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Damage and healing variance",
+        "ru": "Разброс урона и лечения"
+      },
+      "description": {
+        "en": "Narrows the random multiplier for physical attacks, spells, Guardian Forces and healing to 246/256 through 266/256.",
+        "ru": "Сужает диапазон случайного множителя для физических атак, магии, GF и лечения до 246/256…266/256."
+      },
+      "requiresAll": [
+        "variance-gunblade",
+        "variance-magic",
+        "variance-guardian",
+        "variance-physical",
+        "variance-critical",
+        "variance-curative"
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/damage-variance.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "field-line-height",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Field triggers on slopes",
+        "ru": "Сценарные линии на склонах"
+      },
+      "description": {
+        "en": "Checks the height of the proposed step when crossing a field script line on a slope.",
+        "ru": "При пересечении сценарной линии на склоне учитывается высота поверхности в точке предполагаемого шага."
+      },
+      "notice": {
+        "en": "Memoria already checks the proposed floor height. LineTriggerZ is unnecessary.",
+        "ru": "Memoria уже учитывает высоту поверхности в конце шага. Патч LineTriggerZ не требуется."
+      },
+      "reviewedEquivalent": true,
+      "requiresAll": [
+        "line-trigger-height"
+      ],
+      "mount": [],
+      "defaultEnabled": false
+    },
+    {
+      "id": "named-damage",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Additional damage types",
+        "ru": "Дополнительные типы урона"
+      },
+      "description": {
+        "en": "Applies strength and target vitality to the selected grenades and enemy actions.",
+        "ru": "Учитывает силу атакующего и выносливость цели для гранат и соответствующих атак противников."
+      },
+      "sourceLibraries": [
+        "gameenhancement/attacktypes/attacktypes.dll"
+      ],
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-combat-formulas-v1",
+          "path": "tables/combat-formulas/attacks.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "cover-tuning",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Cover at any HP",
+        "ru": "Прикрытие при любом запасе HP"
+      },
+      "description": {
+        "en": "Cover depends on the protector’s vitality and the missing HP of the ally. The protector takes 90% damage.",
+        "ru": "Вероятность прикрытия зависит от выносливости защитника и потерянных HP союзника. Защитник получает 90% урона."
+      },
+      "sourceLibraries": [
+        "difficultybalance/covertuning/covertuning.dll"
+      ],
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-combat-formulas-v1",
+          "path": "tables/combat-formulas/cover.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "requiresResources": [
+        {
+          "path": "cronos/cover_tuning.csv",
+          "sha256": "3b3f441bed009a1861e5ef59fcf2f2db310ad5408138ddf301e657c63b3a898d"
+        }
+      ]
+    },
+    {
+      "id": "evasion",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Character evasion",
+        "ru": "Уклонение персонажей"
+      },
+      "description": {
+        "en": "Combines level, speed and luck in the evasion stat. Avoids adding the target’s luck a second time during the hit check.",
+        "ru": "Учитывает уровень, скорость и удачу в уклонении. Удача цели больше не учитывается повторно при проверке попадания."
+      },
+      "sourceLibraries": [
+        "difficultybalance/evaformula/evaformula.dll"
+      ],
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-combat-formulas-v1",
+          "path": "tables/combat-formulas/evasion.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "white-wind",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "White Wind healing",
+        "ru": "Лечение «Белым ветром»"
+      },
+      "description": {
+        "en": "Spirit and spell power increase healing based on the caster’s missing HP.",
+        "ru": "Дух и сила заклинания усиливают лечение, зависящее от потерянных HP заклинателя."
+      },
+      "sourceLibraries": [
+        "gameenhancement/whitewindformula/whitewindformula.dll"
+      ],
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-combat-formulas-v1",
+          "path": "tables/combat-formulas/missing-hp.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "revival",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Revival percentages",
+        "ru": "Проценты воскрешения"
+      },
+      "description": {
+        "en": "Reads the restored share of maximum HP from spells and items in battle and in the menu.",
+        "ru": "Читает долю восстанавливаемых HP из параметров заклинаний и предметов в бою и в меню."
+      },
+      "sourceLibraries": [
+        "gameenhancement/revivepercent/revivepercent.dll"
+      ],
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-combat-formulas-v1",
+          "path": "tables/combat-formulas/revival.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "poison-elemental-affinity",
+      "sourceLibraries": [
+        "gameenhancement/elementalpoison/elementalpoison.dll"
+      ],
+      "name": {
+        "en": "Elemental Poison damage",
+        "ru": "Стихийный урон от яда"
+      },
+      "description": {
+        "en": "Enemy Poison has a 67% chance to deal 3–6% of maximum HP per action before elemental defenses. Party damage stays at 5–9%.",
+        "ru": "После действия врага Яд с вероятностью 67% отнимает 3–6% максимальных HP до учёта стихийной защиты. Для отряда сохраняется урон 5–9%."
+      },
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/poison-elemental-affinity.json"
+        },
+        {
+          "contract": "native-combat-formulas-v1",
+          "path": "tables/combat-formulas/poison.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ],
+      "requiresResources": [
+        {
+          "path": "cronos/poison_tuning.csv",
+          "sha256": "f8a56fae55519f2b5c34532f23f0a8de6c6b71ae8cc0ed1316819a2b04a74e0f"
+        }
+      ]
+    },
+    {
+      "id": "battle-stage-pacing",
+      "sourceLibraries": [
+        "battle30fps/8_battlecode/ff8battle30.dll"
+      ],
+      "name": {
+        "en": "Battle presentation and stage pacing",
+        "ru": "Темп отображения боя и движения арен"
+      },
+      "description": {
+        "en": "Runs battle logic at 15 Hz and presentation at 30 Hz. Applies the authored sky and texture steps, camera shake, color fades, wind and geometry. Uses the matching gunblade trigger windows.",
+        "ru": "Запускает логику боя с частотой 15 Гц, а отображение — 30 Гц. Применяет заданные авторами шаги неба и текстур, тряску камеры, переходы цвета, ветер и геометрию. Применяет соответствующие интервалы нажатия курка ганблейда."
+      },
+      "requiresAll": [
+        "battle-stage-pacing-501070",
+        "battle-stage-pacing-50cb5b",
+        "battle-stage-pacing-50cb64",
+        "battle-stage-pacing-50cb71",
+        "battle-stage-pacing-51a006",
+        "battle-stage-pacing-5181a7",
+        "battle-stage-pacing-51835f",
+        "battle-stage-pacing-518527",
+        "battle-stage-pacing-518ca8",
+        "battle-stage-pacing-518d1d",
+        "battle-stage-pacing-518cdd",
+        "battle-stage-pacing-518e56",
+        "battle-stage-pacing-518ebc",
+        "battle-stage-pacing-518e8d",
+        "battle-stage-pacing-518fa5",
+        "battle-stage-pacing-519023",
+        "battle-stage-pacing-51272b",
+        "battle-stage-pacing-5127a0",
+        "battle-stage-pacing-512760",
+        "battle-stage-pacing-5128e9",
+        "battle-stage-pacing-51294e",
+        "battle-stage-pacing-51291f",
+        "battle-stage-pacing-512a15",
+        "battle-stage-pacing-512a93",
+        "battle-stage-pacing-50e088",
+        "battle-stage-pacing-50e319",
+        "battle-stage-pacing-50e348",
+        "battle-stage-pacing-50e183",
+        "battle-stage-pacing-50e295",
+        "battle-stage-pacing-50e1f5",
+        "battle-stage-pacing-50e1fa",
+        "battle-stage-pacing-50e22a",
+        "battle-stage-pacing-50e244",
+        "battle-stage-pacing-50e2aa",
+        "battle-stage-pacing-515805",
+        "battle-stage-pacing-515765",
+        "battle-stage-pacing-51576a",
+        "battle-stage-pacing-51579a",
+        "battle-stage-pacing-5157b4",
+        "battle-stage-pacing-51581a"
+      ],
+      "mount": [
+        {
+          "contract": "native-battle-presentation-30hz-v1",
+          "path": "tables/battle-presentation-rate.json"
+        },
+        {
+          "contract": "native-battle-stage-motion-v1",
+          "path": "tables/battle-stage-motion.json"
+        },
+        {
+          "contract": "native-gunblade-triggers-v1",
+          "path": "tables/gunblade-triggers.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "profiles": [
+        "expanded"
+      ]
+    },
+    {
+      "id": "guardian-force-boost-tuning",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Guardian Force Boost",
+        "ru": "Усиление стражей"
+      },
+      "description": {
+        "en": "Uses the selected rates, warning intervals and penalties for Boost.",
+        "ru": "Применяет настройки темпа, предупреждений и штрафов при усилении стражей."
+      },
+      "sourceLibraries": [
+        "difficultybalance/gfboosttuning/gfboosttuning.dll"
+      ],
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-guardian-boost-v1",
+          "path": "rules/guardian-boost-194.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "requiresResources": [
+        {
+          "path": "cronos/gf_boost_tuning.csv",
+          "sha256": "68ed8057b641f197b99bd98a1057b8c2978c59cde8ad5d0f3119c036a8a1c34e"
+        }
+      ]
+    },
+    {
+      "id": "quistis-devour",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Blue Magic and Devour",
+        "ru": "Синяя магия и Поглощение"
+      },
+      "description": {
+        "en": "Selects commands by learned Blue Magic and offers stronger casts when the required stock is available.",
+        "ru": "Список команд зависит от изученной синей магии. При достаточном запасе доступны усиленные заклинания."
+      },
+      "sourceLibraries": [
+        "gameenhancement/quistisdevour/quistisdevour.dll"
+      ],
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-devour-rules-v1",
+          "path": "rules/devour-194.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "requiresResources": [
+        {
+          "path": "cronos/quistis_devour.csv",
+          "sha256": "ca5dd065f921704dcd424390036afb55c086437078e6eb90be187ee74a4df9ba"
+        }
+      ]
+    },
+    {
+      "id": "consumable-reflect",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Barrier charges",
+        "ru": "Заряды барьеров"
+      },
+      "description": {
+        "en": "Reflect has one charge. Protect and Shell have three each. A depleted barrier shatters.",
+        "ru": "У Отражения один заряд, у Защиты и Оболочки по три. Когда заряды заканчиваются, барьер разбивается."
+      },
+      "sourceLibraries": [
+        "gameenhancement/barriercharges/barriercharges.dll"
+      ],
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/reflect-charges.json"
+        },
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/protect-charges.json"
+        },
+        {
+          "contract": "native-battle-damage-stages-v1",
+          "path": "tables/damage-stages/shell-charges.json"
+        },
+        {
+          "contract": "native-battle-status-barriers-v1",
+          "path": "tables/battle-status-barriers/reflect-charges.json"
+        },
+        {
+          "contract": "native-battle-status-barriers-v1",
+          "path": "tables/battle-status-barriers/protect-charges.json"
+        },
+        {
+          "contract": "native-battle-status-barriers-v1",
+          "path": "tables/battle-status-barriers/shell-charges.json"
+        },
+        {
+          "contract": "native-effect-presentation-v1",
+          "path": "tables/effect-presentation/359-entity-shatter.json"
+        },
+        {
+          "contract": "native-effect-presentation-v1",
+          "path": "tables/effect-presentation/361-entity-shatter.json"
+        },
+        {
+          "contract": "native-effect-presentation-v1",
+          "path": "tables/effect-presentation/362-entity-shatter.json"
+        }
+      ],
+      "defaultEnabled": true,
+      "requiresResources": [
+        {
+          "path": "cronos/barrier_charges.csv",
+          "sha256": "b5de84e74f38a09c0d6f38dab705b45b7f417b84151a4544f731a9c1ce3b0d8f"
+        }
+      ]
+    },
+    {
+      "id": "duel-chords",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Duel button pairs",
+        "ru": "Парные кнопки Дуэли"
+      },
+      "description": {
+        "en": "Accepts overlapping button presses within three input polls.",
+        "ru": "Принимает пару кнопок, нажатых с перекрытием в пределах трёх опросов ввода."
+      },
+      "sourceLibraries": [
+        "gameenhancement/dueldoublebutton/dueldoublebutton.dll"
+      ],
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-gameplay-rules-v1",
+          "path": "rules/duel-chords.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "battle-item-arrangement",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Battle item order",
+        "ru": "Порядок боевых предметов"
+      },
+      "description": {
+        "en": "Arrange regular and extra battle items together in the item menu.",
+        "ru": "Настройка общего порядка обычных и дополнительных боевых предметов в меню предметов."
+      },
+      "sourceLibraries": [
+        "qualityoflife/battleitempack/battleitempack.dll"
+      ],
+      "requiresAll": [],
+      "mount": [
+        {
+          "contract": "native-menu-rules-v1",
+          "path": "rules/battle-item-arrangement.json"
+        }
+      ],
+      "defaultEnabled": true
+    },
+    {
+      "id": "duel-pad-bindings",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Duel controls",
+        "ru": "Управление Дуэлью"
+      },
+      "description": {
+        "en": "Duel follows the action bindings unless a separate binding is selected.",
+        "ru": "Дуэль учитывает настройки кнопок действий, если для неё не выбраны отдельные кнопки."
+      },
+      "sourceLibraries": [
+        "gameenhancement/duelpadbuttons/duelpadbuttons.dll"
+      ],
+      "requiresAll": [],
+      "mount": [],
+      "defaultEnabled": false,
+      "notice": {
+        "en": "Handled by the engine without loading the external library.",
+        "ru": "Движок обрабатывает это самостоятельно без загрузки внешней библиотеки."
+      },
+      "reviewedEquivalent": true
+    },
+    {
+      "id": "target-fallback",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Enemy target selection",
+        "ru": "Выбор цели противником"
+      },
+      "description": {
+        "en": "The engine resolves an empty status-based target selection using eligible targets.",
+        "ru": "Если выбор по статусу не дал результата, движок ищет подходящую цель среди доступных."
+      },
+      "sourceLibraries": [
+        "gameenhancement/aitargetfallback/aitargetfallback.dll"
+      ],
+      "requiresAll": [],
+      "mount": [],
+      "defaultEnabled": false,
+      "notice": {
+        "en": "Handled by the engine without loading the external library.",
+        "ru": "Движок обрабатывает это самостоятельно без загрузки внешней библиотеки."
+      },
+      "reviewedEquivalent": true
+    },
+    {
+      "id": "escape-feedback",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Escape feedback",
+        "ru": "Сообщение о побеге"
+      },
+      "description": {
+        "en": "Shows a message when the party cannot escape.",
+        "ru": "Выводит сообщение при невозможности побега."
+      },
+      "sourceLibraries": [
+        "qualityoflife/cantescapemessage/cantescapemessage.dll"
+      ],
+      "requiresAll": [],
+      "mount": [],
+      "defaultEnabled": false,
+      "notice": {
+        "en": "Handled by the engine without loading the external library.",
+        "ru": "Движок обрабатывает это самостоятельно без загрузки внешней библиотеки."
+      },
+      "reviewedEquivalent": true
+    },
+    {
+      "id": "menu-fade-encounters",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "Encounters during menu transitions",
+        "ru": "Встречи при открытии меню"
+      },
+      "description": {
+        "en": "Opening the menu does not discard a pending encounter.",
+        "ru": "Открытие меню сохраняет ожидающую случайную встречу."
+      },
+      "sourceLibraries": [
+        "speedrunnerhell/menufadeencounters/menufadeencounters.dll"
+      ],
+      "requiresAll": [],
+      "mount": [],
+      "defaultEnabled": false,
+      "notice": {
+        "en": "Handled by the engine without loading the external library.",
+        "ru": "Движок обрабатывает это самостоятельно без загрузки внешней библиотеки."
+      },
+      "reviewedEquivalent": true
+    },
+    {
+      "id": "host-warnings",
+      "profiles": [
+        "expanded"
+      ],
+      "name": {
+        "en": "External loader warnings",
+        "ru": "Предупреждения внешнего загрузчика"
+      },
+      "description": {
+        "en": "FFNx setup warnings do not apply to Memoria. Save compatibility is checked by the engine.",
+        "ru": "Предупреждения о настройках FFNx к Memoria неприменимы. Совместимость сохранений проверяет движок."
+      },
+      "sourceLibraries": [
+        "qualityoflife/cronoswarnings/cronoswarnings.dll"
+      ],
+      "requiresAll": [],
+      "mount": [],
+      "defaultEnabled": false,
+      "notice": {
+        "en": "Handled by the engine without loading the external library.",
+        "ru": "Движок обрабатывает это самостоятельно без загрузки внешней библиотеки."
+      },
+      "reviewedEquivalent": true
     }
   ]
 }

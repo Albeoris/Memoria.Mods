@@ -35,14 +35,16 @@ COMPATIBILITY_FILE = "compatibility.json"
 COMPATIBILITY_METADATA = {"parent", "targetProfile", "executableSha256", "fingerprintFormat", "requiredCapabilities", "sections"}
 COMPATIBILITY_OPTIONAL_METADATA = {"profileAdmission"}
 PROFILE_ADMISSION_CAPABILITY = "junction-profile-admission-v1"
+SOURCE_PROFILES_CAPABILITY = "junction-source-profiles-v1"
 SOURCE_LIBRARIES_CAPABILITY = "junction-source-libraries-v1"
 SOURCE_ATTRIBUTION_CAPABILITY = "junction-source-attribution-v1"
+UNUSED_ENEMY_OPCODE_CAPABILITY = "junction-unused-enemy-opcode-v1"
 DRAW_POINT_DATA_CONTRACT = "native-draw-point-data-v1"
 GUID = re.compile(r"[a-fA-F0-9]{8}(?:-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}")
 COMPATIBILITY_DECODERS = {"native-angel-wing-v1", "native-battle-action-formulas-v1", "native-battle-damage-stages-v1", DRAW_POINT_DATA_CONTRACT, "native-draw-point-definition-v1", "native-effect-particle-script-v1", "native-scan-text-v1", "native-seed-salary-v1", "native-weapon-damage-v1",
                           "native-triple-triad-definitions-v1", "native-triple-triad-text-v1"}
-COMPATIBILITY_CONTRACTS = COMPATIBILITY_DECODERS | {"native-battle-command-variants-v1", "native-battle-status-barriers-v1", "native-elemental-defense-v1", "native-devour-rules-v1", "native-guardian-boost-v1", "native-battle-enemy-variants-v1", "native-battle-damage-preparation-v1", "native-battle-draw-v1", "native-battle-presentation-30hz-v1", "native-battle-stage-motion-v1", "native-command-selection-v1", "native-effect-presentation-v1", "native-effect-program-alias-v1", "native-healing-program-alias-v1", "native-cannon-smoke-alias-v1", "native-ice-wind-alias-v1", "native-cinematic-program-alias-v1", "native-enemy-fixed-level-v1", "native-field-script-v1", "native-gf-ability-identities-v1", "native-gf-rules-v1", "native-gameplay-rules-v1", "native-menu-rules-v1", "native-post-action-hp-cost-v1", "native-primary-damage-limit-v1", "native-startup-slides-v1", "native-status-timing-v1", "native-tutorial-unavailability-v1", "saved-stock-identities-v1"}
-COMPATIBILITY_CAPABILITIES = COMPATIBILITY_CONTRACTS | {"native-battle-ai-slot-pairs-v1", "native-battle-model-tables-v1", "native-rear-facing-commands-v1", "native-consumable-reflect-v1", "native-summon-item-guardian-recovery-v1", "native-entity-shatter-v1", "native-refinement-unlock-notices-v1", "native-poison-elemental-affinity-v1", PROFILE_ADMISSION_CAPABILITY, SOURCE_LIBRARIES_CAPABILITY, SOURCE_ATTRIBUTION_CAPABILITY, "native-battle-multi-item-v1", "native-classic-wait-config-v1", "native-experience-distribution-v1", "native-counted-field-items-v1", "native-healing-stat-v1", "native-limit-turn-policy-v1", "native-card-protection-v1", "native-magazine-line-spacing-v1", "native-triple-triad-turn-clock-v1", "native-triple-triad-random-level-v1", "native-target-missing-hp-power-v1", "native-innate-status-miss-feedback-v1", "native-targetless-action-failure-v1", "native-enemy-status-protection-v1", "native-duel-sparse-links-v1", "native-return-damage-routing-v1"}
+COMPATIBILITY_CONTRACTS = COMPATIBILITY_DECODERS | {"native-combat-formulas-v1", "native-gunblade-triggers-v1", "native-battle-command-variants-v1", "native-battle-status-barriers-v1", "native-elemental-defense-v1", "native-devour-rules-v1", "native-guardian-boost-v1", "native-battle-enemy-variants-v1", "native-battle-damage-preparation-v1", "native-battle-draw-v1", "native-battle-presentation-30hz-v1", "native-battle-stage-motion-v1", "native-command-selection-v1", "native-effect-presentation-v1", "native-effect-program-alias-v1", "native-healing-program-alias-v1", "native-cannon-smoke-alias-v1", "native-ice-wind-alias-v1", "native-cinematic-program-alias-v1", "native-enemy-fixed-level-v1", "native-field-script-v1", "native-gf-ability-identities-v1", "native-gf-rules-v1", "native-gameplay-rules-v1", "native-menu-rules-v1", "native-post-action-hp-cost-v1", "native-primary-damage-limit-v1", "native-startup-slides-v1", "native-status-timing-v1", "native-tutorial-unavailability-v1", "saved-stock-identities-v1"}
+COMPATIBILITY_CAPABILITIES = COMPATIBILITY_CONTRACTS | {"native-battle-barrier-charges-v1", "native-extended-battle-item-arrangement-v1", "native-duel-chords-v1", "native-duel-button-bindings-v1", "native-guardian-boost-warning-v1", "native-battle-damage-variance-v1", "native-battle-draw-fixed-roll-v1", "native-battle-ai-slot-pairs-v1", "native-battle-model-tables-v1", "native-rear-facing-commands-v1", "native-consumable-reflect-v1", "native-summon-item-guardian-recovery-v1", "native-entity-shatter-v1", "native-refinement-unlock-notices-v1", "native-poison-elemental-affinity-v1", PROFILE_ADMISSION_CAPABILITY, SOURCE_PROFILES_CAPABILITY, SOURCE_LIBRARIES_CAPABILITY, SOURCE_ATTRIBUTION_CAPABILITY, UNUSED_ENEMY_OPCODE_CAPABILITY, "native-battle-multi-item-v1", "native-classic-wait-config-v1", "native-experience-distribution-v1", "native-counted-field-items-v1", "native-healing-stat-v1", "native-limit-turn-policy-v1", "native-card-protection-v1", "native-magazine-line-spacing-v1", "native-triple-triad-turn-clock-v1", "native-triple-triad-random-level-v1", "native-target-missing-hp-power-v1", "native-innate-status-miss-feedback-v1", "native-targetless-action-failure-v1", "native-enemy-status-protection-v1", "native-duel-sparse-links-v1", "native-return-damage-routing-v1"}
 JUNCTION_VERSION = r"[0-9]{1,19}(?:\.[0-9]{1,9})?"
 MAX_COMPATIBILITY_ARCHIVE = 16 * 1024**2
 MAX_COMPATIBILITY_UNPACKED = 32 * 1024**2
@@ -265,6 +267,36 @@ def valid_digest(value):
     return isinstance(value, str) and re.fullmatch(r"[a-fA-F0-9]{64}", value) is not None
 
 
+def validate_substituted_requirements(substitutions, parent_id):
+    require(isinstance(substitutions, list) and len(substitutions) <= 64
+            and all(isinstance(item, str) and GUID.fullmatch(item) and UUID(item).int != 0
+                    and item.lower() != parent_id.lower() for item in substitutions)
+            and len(substitutions) == len({item.lower() for item in substitutions}),
+            "Invalid compatibility profile substitute requirements")
+
+
+def validate_source_profiles(profiles, parent_id):
+    require(isinstance(profiles, list) and 1 <= len(profiles) <= 16, "Invalid compatibility source profiles")
+    ids = set()
+    selections = set()
+    for profile in profiles:
+        require(isinstance(profile, dict) and set(profile) == {"id", "hextSha256", "librarySha256", "substitutedRequirements"}
+                and valid_compatibility_id(profile["id"]) and profile["id"] not in ids, "Invalid or duplicate compatibility source profile")
+        ids.add(profile["id"])
+        digests = profile["hextSha256"]
+        require(isinstance(digests, list) and 1 <= len(digests) <= 128 and all(valid_digest(item) for item in digests),
+                "A source profile requires valid HEXT digests")
+        selection = frozenset(item.lower() for item in digests)
+        require(len(selection) == len(digests) and selection not in selections, "Duplicate HEXT digest or ambiguous source profile")
+        selections.add(selection)
+        libraries = profile["librarySha256"]
+        require(isinstance(libraries, dict) and len(libraries) <= 128, "Invalid source profile library map")
+        for path, digest in libraries.items():
+            compatibility_path(path)
+            require(path.endswith(".dll") and valid_digest(digest), "Invalid source profile library or digest")
+        validate_substituted_requirements(profile["substitutedRequirements"], parent_id)
+
+
 def validate_compatibility_metadata(metadata):
     target_profile = metadata.get("targetProfile")
     require(valid_compatibility_id(target_profile) and valid_digest(metadata.get("executableSha256"))
@@ -275,26 +307,26 @@ def validate_compatibility_metadata(metadata):
     require(isinstance(parent_id, str) and GUID.fullmatch(parent_id)
             and UUID(parent_id).int != 0, "Invalid compatibility parent ID")
     parent_range = parent["versionRange"]
-    match = re.fullmatch(rf"\[({JUNCTION_VERSION}),({JUNCTION_VERSION})\]", parent_range) if isinstance(parent_range, str) else None
-    require(match is not None and Decimal(match[1]) <= Decimal(match[2]), "Invalid compatibility parent version range")
+    match = re.fullmatch(rf"\[({JUNCTION_VERSION}),(?:({JUNCTION_VERSION})\]|\))", parent_range) if isinstance(parent_range, str) else None
+    require(match is not None and (match[2] is None or Decimal(match[1]) <= Decimal(match[2])), "Invalid compatibility parent version range")
     capabilities = metadata.get("requiredCapabilities")
     require(isinstance(capabilities, list) and 0 < len(capabilities) <= 128 and all(valid_compatibility_id(item) for item in capabilities)
             and len(capabilities) == len(set(capabilities)), "Invalid compatibility capabilities")
     require((PROFILE_ADMISSION_CAPABILITY in capabilities) == ("profileAdmission" in metadata),
             "The profile admission metadata and capability must be declared together")
+    admission = metadata.get("profileAdmission")
+    has_profiles = isinstance(admission, dict) and "sourceProfiles" in admission
+    require((SOURCE_PROFILES_CAPABILITY in capabilities) == has_profiles, "Source profiles and their capability must be declared together")
     if "profileAdmission" in metadata:
-        require(match[1] == match[2]
-                and metadata.get("target") == {"game": "FFVIII", "editions": ["Classic"], "languages": ["en"]},
-                "A profile admission requires an exact Classic English parent version")
-        admission = metadata["profileAdmission"]
-        require(isinstance(admission, dict) and set(admission) == {"parentArchiveSha256", "substitutedRequirements"}
-                and valid_digest(admission["parentArchiveSha256"]), "Invalid compatibility profile admission")
-        substitutions = admission["substitutedRequirements"]
-        require(isinstance(substitutions, list) and len(substitutions) <= 64
-                and all(isinstance(item, str) and GUID.fullmatch(item) and UUID(item).int != 0
-                        and item.lower() != parent_id.lower() for item in substitutions)
-                and len(substitutions) == len({item.lower() for item in substitutions}),
-                "Invalid compatibility profile substitute requirements")
+        classic_english = metadata.get("target") == {"game": "FFVIII", "editions": ["Classic"], "languages": ["en"]}
+        if has_profiles:
+            require(classic_english and set(admission) == {"sourceProfiles"}, "Source profiles require a Classic English target and a separate admission")
+            validate_source_profiles(admission["sourceProfiles"], parent_id)
+        else:
+            require(classic_english and match[1] == match[2], "A profile admission requires an exact Classic English parent version")
+            require(isinstance(admission, dict) and set(admission) == {"parentArchiveSha256", "substitutedRequirements"}
+                    and valid_digest(admission["parentArchiveSha256"]), "Invalid compatibility profile admission")
+            validate_substituted_requirements(admission["substitutedRequirements"], parent_id)
     sections = metadata.get("sections")
     require(isinstance(sections, list) and 0 < len(sections) <= 1024, "Invalid compatibility sections")
     seen = set()
@@ -347,22 +379,36 @@ def read_compatibility(paths, component_id, version):
     features = source["features"]
     require(isinstance(features, list) and 0 < len(features) <= 1024, "Invalid compatibility features")
     feature_ids = set()
-    claimed_libraries = set()
+    feature_owners = {}
+    profile_libraries = {profile["id"]: profile["librarySha256"] for profile in source.get("profileAdmission", {}).get("sourceProfiles", [])}
+    profile_ids = set(profile_libraries)
+    claimed_libraries = {}
     mounts = {}
     for feature in features:
         fields = {"id", "name", "description", "requiresAll", "mount", "defaultEnabled"}
-        require(isinstance(feature, dict) and fields <= feature.keys() <= fields | {"requiresResources", "decode", "covers", "notice", "reviewedEquivalent", "sourceLibraries"}
-                and valid_compatibility_id(feature["id"]) and feature["id"] not in feature_ids and type(feature["defaultEnabled"]) is bool,
+        require(isinstance(feature, dict) and fields <= feature.keys() <= fields | {"requiresResources", "decode", "covers", "notice", "reviewedEquivalent", "sourceLibraries", "profiles", "unusedEnemyOpcode"}
+                and valid_compatibility_id(feature["id"]) and type(feature["defaultEnabled"]) is bool,
                 "Invalid or duplicate compatibility feature")
         feature_ids.add(feature["id"])
+        if "profiles" in feature:
+            profiles = feature["profiles"]
+            require(isinstance(profiles, list) and 0 < len(profiles) <= len(profile_ids)
+                    and all(isinstance(item, str) and item in profile_ids for item in profiles)
+                    and len(profiles) == len(set(profiles)), "A feature requires distinct declared source profiles")
+        scope = feature.get("profiles", profile_ids or {None})
+        claimed = feature_owners.setdefault(feature["id"], set())
+        require(claimed.isdisjoint(scope), "Invalid or duplicate compatibility feature")
+        claimed.update(scope)
         if "sourceLibraries" in feature:
             libraries = feature["sourceLibraries"]
             require("profileAdmission" in source and SOURCE_LIBRARIES_CAPABILITY in capabilities
-                    and isinstance(libraries, list) and 0 < len(libraries) <= 64, "Source libraries require exact profile admission and the source library capability")
+                    and isinstance(libraries, list) and 0 < len(libraries) <= 64, "Source libraries require profile admission and the source library capability")
             for path in libraries:
                 compatibility_path(path)
-                require(path.endswith(".dll") and path not in claimed_libraries, "Each source library must identify a distinct parent DLL")
-                claimed_libraries.add(path)
+                claimed_profiles = claimed_libraries.setdefault(path, set())
+                require(path.endswith(".dll") and claimed_profiles.isdisjoint(scope), "Each source library must identify a distinct parent DLL in its profile")
+                require(not profile_libraries or all(path in profile_libraries[key] for key in scope), "Each selected profile must pin the source library digest")
+                claimed_profiles.update(scope)
         validate_compatibility_translations(feature["name"], "name")
         validate_compatibility_translations(feature["description"], "description")
         requirements = feature["requiresAll"]
@@ -385,6 +431,16 @@ def read_compatibility(paths, component_id, version):
             compatibility_path(resource["path"])
         feature_mounts = feature["mount"]
         decoders = feature.get("decode")
+        if "unusedEnemyOpcode" in feature:
+            check = feature["unusedEnemyOpcode"]
+            require(UNUSED_ENEMY_OPCODE_CAPABILITY in capabilities and feature.get("reviewedEquivalent") is True
+                    and not feature["requiresAll"] and not feature.get("requiresResources") and "sourceLibraries" not in feature
+                    and isinstance(check, dict) and set(check) == {"documentSha256", "opcode"}
+                    and valid_digest(check["documentSha256"]) and type(check["opcode"]) is int and 1 <= check["opcode"] <= 61,
+                    "An unused enemy opcode requires a reviewed notice, document digest and valid opcode")
+            require(profile_ids and all(check["documentSha256"].lower() in {digest.lower() for digest in profile["hextSha256"]}
+                                        for profile in source["profileAdmission"]["sourceProfiles"] if profile["id"] in scope),
+                    "Every selected source profile must pin the reviewed enemy opcode document")
         require("reviewedEquivalent" not in feature or ("notice" in feature and type(feature["reviewedEquivalent"]) is bool), "Reviewed equivalence requires a compatibility notice")
         require(isinstance(feature_mounts, list), "Invalid compatibility mounts")
         if "notice" in feature:
@@ -441,8 +497,15 @@ def read_compatibility(paths, component_id, version):
             else:
                 require(name in {"FFNx ff8_fps_limiter=2", "FFNx use_external_sfx=true"}, "Unsupported FFNx source attribution")
     require(set(paths) == set(mounts) | {COMPATIBILITY_FILE, "mod.json"}, "Compatibility payload contains unmounted files")
-    for path in mounts:
-        require(isinstance(read_json(paths[path]), dict), f"{path}: a native compatibility payload must be a JSON object")
+    for path, contract in mounts.items():
+        payload = read_json(paths[path])
+        require(isinstance(payload, dict), f"{path}: a native compatibility payload must be a JSON object")
+        if contract == "native-battle-damage-stages-v1" and payload.get("stage") in ("ProtectCharges", "ReflectCharges", "ShellCharges"):
+            require("native-battle-barrier-charges-v1" in capabilities, f"{path}: missing native-battle-barrier-charges-v1")
+        if contract == "native-battle-damage-stages-v1" and payload.get("stage") == "DamageVarianceRadius":
+            require("native-battle-damage-variance-v1" in capabilities, f"{path}: missing native-battle-damage-variance-v1")
+        if contract == "native-battle-draw-v1" and isinstance(payload.get("cast"), dict) and payload["cast"].get("consumeRandom") is False:
+            require("native-battle-draw-fixed-roll-v1" in capabilities, f"{path}: missing native-battle-draw-fixed-roll-v1")
     metadata = {key: source[key] for key in sorted(COMPATIBILITY_METADATA | (COMPATIBILITY_OPTIONAL_METADATA & source.keys()))}
     return target, metadata, json_bytes({**source, "version": version})
 

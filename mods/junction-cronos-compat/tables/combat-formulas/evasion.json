@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "rules": {
+    "evasion": {
+      "baseEvasion": "base + floor(sqrt(level / scaling)) + floor((speed * 6 + luck * 4 + 50) / 100)",
+      "ignoreTargetLuck": true
+    }
+  }
+}

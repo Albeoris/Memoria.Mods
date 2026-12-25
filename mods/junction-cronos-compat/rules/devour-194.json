@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "sourcePath": "cronos/quistis_devour.csv",
+  "sourceSha256": "ca5dd065f921704dcd424390036afb55c086437078e6eb90be187ee74a4df9ba",
+  "limitMenu": {
+    "actorModel": 3,
+    "branches": [
+      { "command": 15, "condition": "learned" },
+      { "command": 7 }
+    ]
+  },
+  "teachingActorModel": 3,
+  "levels": { "actorModel": 3, "maximum": 3 }
+}

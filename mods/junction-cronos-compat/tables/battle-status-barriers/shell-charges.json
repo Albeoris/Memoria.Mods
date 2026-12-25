@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "barrier": {
+    "battleStatusBit": 6,
+    "modelStatusBit": 28,
+    "impactResource": 40,
+    "meshVariant": 2,
+    "scale": 5120,
+    "rotationStep": 24,
+    "impactEffect": 362,
+    "showDome": false,
+    "impactOnBreakOnly": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "modelId": 0,
+    "attackPoseDivisor": 2,
+    "normalizeAllPoseClocks": true,
+    "attack": { "start": 16, "end": 23 },
+    "barLead": 6,
+    "promptLead": 2,
+    "effects": [
+      { "magicId": 160, "windows": [{ "start": 23, "end": 34, "contactPoseFrame": 6 }, { "start": 23, "end": 34, "contactPoseFrame": 6 }, { "start": 19, "end": 34, "contactPoseFrame": 6 }, { "start": 23, "end": 38, "contactPoseFrame": 7 }] },
+      { "magicId": 141, "windows": [{ "start": 15, "end": 34, "contactPoseFrame": 6 }, { "start": 23, "end": 30 }, { "start": 7, "end": 26 }, { "start": 15, "end": 30 }, { "start": 11, "end": 26 }] },
+      { "magicId": 259, "windows": [{ "start": 15, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 30 }, { "start": 11, "end": 26 }, { "start": 11, "end": 30 }, { "start": 19, "end": 26 }] },
+      { "magicId": 332, "windows": [{ "start": 15, "end": 30 }, { "start": 15, "end": 26 }, { "start": 15, "end": 30 }, { "start": 7, "end": 26 }, { "start": 15, "end": 30 }, { "start": 7, "end": 26 }, { "start": 23, "end": 34, "contactPoseFrame": 6 }] },
+      { "magicId": 333, "windows": [{ "start": 15, "end": 30 }, { "start": 11, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 26 }, { "start": 11, "end": 30 }, { "start": 23, "end": 34, "contactPoseFrame": 6 }] },
+      { "magicId": 159, "windows": [{ "start": 24, "end": 34, "contactPoseFrame": 6 }, { "start": 23, "end": 34, "contactPoseFrame": 6 }, { "start": 23, "end": 30 }, { "start": 23, "end": 34, "contactPoseFrame": 6 }] },
+      { "magicId": 161, "windows": [{ "start": 11, "end": 26 }, { "start": 19, "end": 26 }, { "start": 15, "end": 26 }, { "start": 19, "end": 26 }, { "start": 7, "end": 22 }, { "start": 11, "end": 22 }] },
+      { "magicId": 334, "windows": [{ "start": 15, "end": 34, "contactPoseFrame": 6 }, { "start": 15, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 30 }, { "start": 15, "end": 34, "contactPoseFrame": 6 }, { "start": 15, "end": 30 }] },
+      { "magicId": 335, "windows": [{ "start": 15, "end": 26 }, { "start": 11, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 30 }, { "start": 19, "end": 30 }, { "start": 19, "end": 26 }] },
+      { "magicId": 336, "windows": [{ "start": 15, "end": 30 }, { "start": 15, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 26 }, { "start": 15, "end": 26 }, { "start": 23, "end": 30 }, { "start": 19, "end": 26 }] },
+      { "magicId": 337, "windows": [{ "start": 11, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 30 }, { "start": 19, "end": 30 }, { "start": 11, "end": 30 }, { "start": 19, "end": 30 }, { "start": 23, "end": 30 }] },
+      { "magicId": 339, "windows": [{ "start": 23, "end": 34, "contactPoseFrame": 6 }, { "start": 15, "end": 34, "contactPoseFrame": 6 }, { "start": 19, "end": 34, "contactPoseFrame": 6 }, { "start": 23, "end": 30 }, { "start": 15, "end": 34, "contactPoseFrame": 6 }, { "start": 11, "end": 30 }] },
+      { "magicId": 340, "windows": [{ "start": 15, "end": 30 }, { "start": 11, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 30 }, { "start": 15, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 30 }] },
+      { "magicId": 341, "windows": [{ "start": 19, "end": 32 }, { "start": 23, "end": 32 }, { "start": 23, "end": 32 }, { "start": 23, "end": 32 }, { "start": 15, "end": 32 }, { "start": 23, "end": 32 }, { "start": 23, "end": 32 }] },
+      { "magicId": 342, "windows": [{ "start": 23, "end": 30 }, { "start": 11, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 30 }, { "start": 15, "end": 30 }, { "start": 11, "end": 30 }, { "start": 11, "end": 30 }, { "start": 11, "end": 30 }] },
+      { "magicId": 343, "windows": [{ "start": 11, "end": 30 }, { "start": 11, "end": 30 }, { "start": 23, "end": 30 }, { "start": 11, "end": 30 }, { "start": 23, "end": 30 }] }
+    ]
+  }
+}

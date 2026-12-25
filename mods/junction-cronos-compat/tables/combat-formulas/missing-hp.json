@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "rules": {
+    "missingHpHealing": "min(9999, max(0, actor.maxHp - actor.hp) * (1020 + actor.rawSpr + 4 * min(255, max(0, power))) / 1020)"
+  }
+}

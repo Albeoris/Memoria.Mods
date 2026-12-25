@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "rules": {
+    "cover": {
+      "chancePercent": "10 + actor.vit / 20 * (0.25 + 0.75 * min(1, (1 - target.hp / target.maxHp) * 4 / 3))",
+      "damage": "amount * 90 / 100"
+    }
+  }
+}

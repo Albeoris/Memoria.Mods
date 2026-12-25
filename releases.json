@@ -37,8 +37,8 @@
     "releaseNotes": "Adapted FFRTT opening movie and matching camera."
   },
   "junction-cronos-compat": {
-    "version": "1.0.1",
-    "engineVersionRange": "[0.9.39,)",
-    "releaseNotes": "Starts all Guardian Forces with the learned abilities and current learning targets from the selected Cronos 1.1 data. Requires support for paired battle AI targets used by X-ATM092."
+    "version": "1.2.1",
+    "engineVersionRange": "[0.9.43,)",
+    "releaseNotes": "Adds the reviewed battle formulas, command branches, barrier charges, trigger windows, Boost, Duel and inventory rules for Cronos Demo 1.94. Keeps the 1.1 rules on Classic English. Checks the selected enemy scripts for reachable SetAddr commands and reports the affected enemy and instruction if found. Cronos 1.94 also needs Uncensored 1.1 or later."
   }
 }

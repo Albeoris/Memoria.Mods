@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "extensions": [
+    {
+      "id": "cronos.physical-item",
+      "kind": "Physical",
+      "expression": "max(0, 3 * power + floor(9 * (actor.str - 2) / 5)) * (285 - target.vit) * (246 + roll % 21) / 65536"
+    },
+    {
+      "id": "cronos.max-hp",
+      "kind": "Magic",
+      "expression": "target.maxHp * power / 100"
+    }
+  ],
+  "bindings": [
+    {
+      "family": "item",
+      "id": 18,
+      "recordSha256": "a8fdefac1697201341790d988b829e8bdc1f19e86857119377826a9b7f7ad7a0",
+      "extension": "cronos.physical-item"
+    },
+    {
+      "family": "item",
+      "id": 19,
+      "recordSha256": "283e1572ba43a8656c68ee763ce278048c76351a5438f375d4eb6ccb18bdb2d6",
+      "extension": "cronos.physical-item"
+    },
+    {
+      "family": "item",
+      "id": 200,
+      "recordSha256": "1d5bfd643da2eef50ee449f7c8612f85c6f461e78515dfb1c1881e04f78c3e20",
+      "extension": "cronos.physical-item"
+    },
+    {
+      "family": "enemy",
+      "id": 392,
+      "recordSha256": "0c18feaba925436e3e1c7a0db93dcc57b4290adf165c65a585238fd357af82e5",
+      "extension": "cronos.physical-item"
+    },
+    {
+      "family": "enemy",
+      "id": 393,
+      "recordSha256": "099f281a7d17125dfa4ddced07f395ab358ecbeab4c63595d0cce9a3cce20f3a",
+      "extension": "cronos.physical-item"
+    }
+  ]
+}

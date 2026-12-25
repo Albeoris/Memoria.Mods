@@ -24,8 +24,10 @@ from build import (COMPATIBILITY_METADATA, COMPATIBILITY_OPTIONAL_METADATA, MAX_
 CATALOG_BRANCH = "catalog"
 CATALOG_FILE = "catalog-v1.json"
 LANGUAGE_FILE = "languages-v1.json"
-COMPATIBILITY_FILE = "compatibility-v1.json"
-CATALOG_FILES = (CATALOG_FILE, LANGUAGE_FILE, COMPATIBILITY_FILE)
+LEGACY_COMPATIBILITY_FILE = "compatibility-v1.json"
+COMPATIBILITY_FILE = "compatibility-v2.json"
+COMPATIBILITY_FILES = (LEGACY_COMPATIBILITY_FILE, COMPATIBILITY_FILE)
+CATALOG_FILES = (CATALOG_FILE, LANGUAGE_FILE, *COMPATIBILITY_FILES)
 RELEASE_MARKER = "<!-- memoria-official-v1:"
 RELEASE_SUFFIX = " -->"
 DIGEST = re.compile(r"[a-f0-9]{64}")
@@ -145,6 +147,35 @@ class GitHub:
         retry(verify, f"Verify {url}", delays=(0, 2, 4, 8, 16, 32, 64, 128, 256))
 
 
+def supports_legacy_index(component):
+    return component["parent"]["versionRange"].endswith("]") and "sourceProfiles" not in component.get("profileAdmission", {})
+
+
+def validate_compatibility_indexes(catalogs):
+    legacy = catalogs[LEGACY_COMPATIBILITY_FILE]
+    complete = catalogs[COMPATIBILITY_FILE]
+    legacy_entries = {(entry["id"], entry["latest"]["version"]): entry for entry in legacy["components"]}
+    compatible = {(entry["id"], entry["latest"]["version"]): entry for entry in complete["components"] if supports_legacy_index(entry)}
+    require(legacy_entries == compatible, "Compatibility indexes disagree on legacy releases")
+    require(complete["revision"] > legacy["revision"] or complete == legacy, "The complete compatibility index must advance beyond a different legacy revision")
+
+
+def read_catalogs(folder, repository):
+    catalogs = {filename: read_catalog(folder, repository, filename) for filename in CATALOG_FILES}
+    if not catalogs[COMPATIBILITY_FILE]["revision"]:
+        # Seed the complete history before resolving the next release for any companion.
+        legacy = catalogs[LEGACY_COMPATIBILITY_FILE]
+        previous = git(folder, "log", "-1", "--diff-filter=AM", "--format=%H", "--", COMPATIBILITY_FILE)
+        if previous:
+            require(json.loads(git(folder, "show", f"{previous}:{COMPATIBILITY_FILE}")) == legacy,
+                    "The complete compatibility index is missing and cannot be recovered from the legacy index")
+        catalogs[COMPATIBILITY_FILE] = legacy
+    else:
+        require(catalogs[LEGACY_COMPATIBILITY_FILE]["revision"], "The legacy compatibility index is missing")
+    validate_compatibility_indexes(catalogs)
+    return catalogs
+
+
 def read_catalog(folder, repository, filename=CATALOG_FILE):
     path = folder / filename
     if not path.exists():
@@ -156,7 +187,7 @@ def read_catalog(folder, repository, filename=CATALOG_FILE):
             "Unsupported existing catalog")
     dependencies = catalog.get("dependencies", [])
     require(isinstance(dependencies, list) and len(dependencies) <= 128 and (filename == LANGUAGE_FILE or "dependencies" not in catalog), "Invalid hidden dependency pool")
-    if filename == COMPATIBILITY_FILE:
+    if filename in COMPATIBILITY_FILES:
         require(set(catalog) == {"schemaVersion", "sourceId", "revision", "publishedAt", "components"}
                 and isinstance(catalog["components"], list) and len(catalog["components"]) <= 256, "Invalid compatibility index")
         versions = set()
@@ -166,6 +197,7 @@ def read_catalog(folder, repository, filename=CATALOG_FILE):
                     and component["kind"] == "compatibility" and valid_compatibility_id(component["id"]) and valid_digest(component["manifestSha256"]),
                     "Invalid compatibility catalog release")
             validate_compatibility_metadata(component)
+            require(filename != LEGACY_COMPATIBILITY_FILE or supports_legacy_index(component), "Unsupported release in legacy compatibility index")
             validate_target(component["target"])
             validate_catalog_release(component, repository)
             key = (component["id"], component["latest"]["version"])
@@ -298,10 +330,11 @@ def validate_pins(roots, dependencies):
 
 def write_catalogs(folder, catalogs, source, component=None):
     changes = {}
+    published_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     for filename, catalog in catalogs.items():
-        if filename == COMPATIBILITY_FILE:
+        if filename in COMPATIBILITY_FILES:
             components = {(entry["id"], version_key(entry["latest"]["version"])): entry for entry in catalog_entries(catalog)}
-            if component is not None and filename == catalog_filename(component):
+            if component is not None and catalog_filename(component) == COMPATIBILITY_FILE and (filename == COMPATIBILITY_FILE or supports_legacy_index(component)):
                 key = (component["id"], version_key(component["latest"]["version"]))
                 require(key not in components or components[key] == component, f"Published compatibility release is immutable: {key}")
                 components[key] = component
@@ -330,13 +363,21 @@ def write_catalogs(folder, catalogs, source, component=None):
                 "schemaVersion": 1,
                 "sourceId": SOURCE_ID,
                 "revision": catalog["revision"] + 1,
-                "publishedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+                "publishedAt": published_at,
                 "components": roots,
             }
             if filename == LANGUAGE_FILE:
                 updated["dependencies"] = dependencies
             changes[filename] = updated
+        elif filename == COMPATIBILITY_FILE and not (folder / filename).exists():
+            changes[filename] = catalog
     if changes:
+        updated_catalogs = {**catalogs, **changes}
+        legacy = updated_catalogs[LEGACY_COMPATIBILITY_FILE]
+        complete = updated_catalogs[COMPATIBILITY_FILE]
+        if COMPATIBILITY_FILE in changes and complete["components"] != legacy["components"]:
+            complete["revision"] = max(complete["revision"], legacy["revision"] + 1)
+        validate_compatibility_indexes(updated_catalogs)
         for filename, updated in changes.items():
             (folder / filename).write_bytes(json_bytes(updated))
         message = f"Publish {component['latest']['releaseTag']}" if component is not None else "Initialize publication catalogs"
@@ -485,8 +526,8 @@ def publish(root, host, resolve_minimum=latest_engine_range):
             "A retired component ID cannot be authored beside its replacement")
     require(configuration.keys() <= component_ids, "Release configuration references an unknown component ID")
     with TemporaryDirectory(prefix="memoria-mods-") as temporary, checkout_catalog(root, Path(temporary)) as catalog_folder:
-        catalogs = {filename: read_catalog(catalog_folder, host.repository, filename) for filename in CATALOG_FILES}
-        advertised = [entry for filename, catalog in catalogs.items() if filename != COMPATIBILITY_FILE for entry in catalog_entries(catalog)]
+        catalogs = read_catalogs(catalog_folder, host.repository)
+        advertised = [entry for filename, catalog in catalogs.items() if filename not in COMPATIBILITY_FILES for entry in catalog_entries(catalog)]
         validate_unique(advertised)
         compatibility_releases = catalog_entries(catalogs[COMPATIBILITY_FILE])
         require(not {entry["id"] for entry in compatibility_releases} & {entry["id"] for entry in advertised}, "A compatibility release cannot share an ordinary catalog ID")
@@ -557,11 +598,16 @@ def publish(root, host, resolve_minimum=latest_engine_range):
             archive.unlink()
             catalogs = write_catalogs(catalog_folder, catalogs, origin, component)
             if compatibility:
-                host.verify_catalog(catalogs[COMPATIBILITY_FILE], COMPATIBILITY_FILE)
+                for filename in COMPATIBILITY_FILES:
+                    host.verify_catalog(catalogs[filename], filename)
             else:
                 prune(host, component, keep, catalogs)
             report_publication(origin, component, catalogs[catalog_filename(component)])
-        write_catalogs(catalog_folder, catalogs, source)
+        initialize_compatibility = not (catalog_folder / COMPATIBILITY_FILE).exists()
+        initialized = write_catalogs(catalog_folder, catalogs, source)
+        if initialize_compatibility:
+            for filename in COMPATIBILITY_FILES:
+                host.verify_catalog(initialized[filename], filename)
 
 
 def main():
