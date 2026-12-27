@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceId": "memoria-official",
-  "revision": 12,
-  "publishedAt": "2026-12-25T03:57:59Z",
+  "revision": 13,
+  "publishedAt": "2026-12-27T21:23:20Z",
   "components": [
     {
       "id": "ff7-russian-ffrtt",
@@ -112,7 +112,7 @@
       "runtimePackageId": "Memoria/memoria-extended-guardians",
       "settingsKey": "memoria-extended-guardians",
       "name": "Extended Guardian Forces",
-      "description": "Junction Odin, Gilgamesh, Phoenix, Boko, MiniMog, Moomba and Angelo as you meet them. Summon them in battle and manage their automatic abilities in the GF menu. Only Rinoa can junction Angelo.",
+      "description": "Junction Odin, Gilgamesh, Phoenix, Boko, MiniMog, Moomba and Angelo as you unlock them. Only Rinoa can junction Angelo. Manage automatic summons in the GF menu. The GF command and auto-summon share one Phoenix summon per battle. Phoenix Pinions don't count toward that limit. Use as many as you have.",
       "category": "Memoria",
       "format": "memoria-native",
       "delivery": "download",
@@ -128,15 +128,15 @@
         ]
       },
       "latest": {
-        "version": "1.0.0",
-        "engineVersionRange": "[0.9.44,)",
-        "releaseTag": "memoria-extended-guardians-v1.0.0",
-        "releaseNotes": "Adds seven junctionable guardians using the existing story, battle and Chocobo World unlocks. Includes per-guardian automatic summon toggles and a damage-based Zantetsuken.",
+        "version": "1.0.1",
+        "engineVersionRange": "[0.9.48,)",
+        "releaseTag": "memoria-extended-guardians-v1.0.1",
+        "releaseNotes": "Requires engine compatibility 0.9.48 or later. If you use Memoria FFVIII 1.0.31, keep Extended Guardian Forces 1.0.0 installed until you update Memoria.\n\nName each GF when it joins. All seven have distinct abilities, and Gilgamesh inherits Odin's training. Only Odin, Gilgamesh, Phoenix and Boko learn SumMag and Boost, with Boost timing matched to each attack. The GF command and automatic Phoenix share one summon per battle. You can still use as many Phoenix Pinions as you have.",
         "artifact": {
-          "url": "https://github.com/Albeoris/Memoria.Mods/releases/download/memoria-extended-guardians-v1.0.0/memoria-extended-guardians-1.0.0.zip",
-          "size": 5232,
-          "unpackedSize": 4844,
-          "sha256": "b218a1fdf3cb76f6a0ea926eefd4b2cb4ee01503d9c21bb16e768656ab685b49"
+          "url": "https://github.com/Albeoris/Memoria.Mods/releases/download/memoria-extended-guardians-v1.0.1/memoria-extended-guardians-1.0.1.zip",
+          "size": 8677,
+          "unpackedSize": 8289,
+          "sha256": "33ff8f8120a76469adc28c5edf4612f70f921358b57d919f40c4d51cae042000"
         }
       }
     },
