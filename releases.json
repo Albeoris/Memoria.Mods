@@ -1,8 +1,8 @@
 {
   "memoria-extended-guardians": {
     "editions": ["Classic", "Remastered"],
-    "engineVersionRange": "[0.9.44,)",
-    "releaseNotes": "Adds seven junctionable guardians using the existing story, battle and Chocobo World unlocks. Includes per-guardian automatic summon toggles and a damage-based Zantetsuken."
+    "engineVersionRange": "[0.9.48,)",
+    "releaseNotes": "Requires engine compatibility 0.9.48 or later. If you use Memoria FFVIII 1.0.31, keep Extended Guardian Forces 1.0.0 installed until you update Memoria.\n\nName each GF when it joins. All seven have distinct abilities, and Gilgamesh inherits Odin's training. Only Odin, Gilgamesh, Phoenix and Boko learn SumMag and Boost, with Boost timing matched to each attack. The GF command and automatic Phoenix share one summon per battle. You can still use as many Phoenix Pinions as you have."
   },
   "memoria-rare-item-fix": {
     "editions": ["Classic", "Remastered"],
